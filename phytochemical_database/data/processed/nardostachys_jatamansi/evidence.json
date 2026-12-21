@@ -1,0 +1,312 @@
+[
+  {
+    "chemical_name": "Desoxo-Narchinol A",
+    "application": "Anti-inflammatory activity",
+    "evidence": "These findings demonstrate that WENJ and its active constituent desoxo-narchinol A exert anti-inflammatory and skin-protective effects through activation of the Nrf2/HO-1 pathway, highlighting their potential as promising therapeutic candidates for AD and related inflammatory skin conditions.",
+    "evidence_type": "Background mention",
+    "doi": "10.1016/j.fitote.2026.107536",
+    "pmid": "42946094",
+    "extraction_method": "heuristic",
+    "evidence_verified": true
+  },
+  {
+    "chemical_name": "Narchinol A",
+    "application": "Anti-inflammatory activity",
+    "evidence": "These findings demonstrate that WENJ and its active constituent desoxo-narchinol A exert anti-inflammatory and skin-protective effects through activation of the Nrf2/HO-1 pathway, highlighting their potential as promising therapeutic candidates for AD and related inflammatory skin conditions.",
+    "evidence_type": "Background mention",
+    "doi": "10.1016/j.fitote.2026.107536",
+    "pmid": "42946094",
+    "extraction_method": "heuristic",
+    "evidence_verified": true
+  },
+  {
+    "chemical_name": "Nardostachysin",
+    "application": "Antidiabetic activity",
+    "evidence": "jatamansi extract demonstrated experimentally superior enzyme inhibition compared to acarbose, while computational analysis identified Virolin and Nardostachysin as promising drug candidates, establishing a validated integrative approach for accelerating natural product antidiabetic lead discovery.",
+    "evidence_type": "Background mention",
+    "doi": "10.3389/fphar.2025.1713452",
+    "pmid": "41601970",
+    "extraction_method": "heuristic",
+    "evidence_verified": true
+  },
+  {
+    "chemical_name": "Virolin",
+    "application": "Antidiabetic activity",
+    "evidence": "jatamansi extract demonstrated experimentally superior enzyme inhibition compared to acarbose, while computational analysis identified Virolin and Nardostachysin as promising drug candidates, establishing a validated integrative approach for accelerating natural product antidiabetic lead discovery.",
+    "evidence_type": "Background mention",
+    "doi": "10.3389/fphar.2025.1713452",
+    "pmid": "41601970",
+    "extraction_method": "heuristic",
+    "evidence_verified": true
+  },
+  {
+    "chemical_name": "Nardosinone",
+    "application": "Neuroprotective activity",
+    "evidence": "Nardostachys jatamansi Extract and Nardosinone Exert Neuroprotective Effects by Suppressing Glucose Metabolic Reprogramming and Modulating T Cell Infiltration.",
+    "evidence_type": "Background mention",
+    "doi": "10.3390/cells14090644",
+    "pmid": "40358168",
+    "extraction_method": "heuristic",
+    "evidence_verified": true
+  },
+  {
+    "chemical_name": "jatamansone",
+    "application": "Antidiabetic activity",
+    "evidence": "Pharmacological reports on Nardostachys jatamansi revealed its antifungal activity, hepatoprotective activity, central nervous system activity, anticonvulsant activity, neuroprotective activity, antiparkinson's activity, antioxidant activity, antidiabetic activity, tranquilizing activity, antiestrogenic activity furthermore, Jatamansone has also been linked to anti-hypertensive, anti-arrhythmic, anti-asthmatic, nematicidal, and antibacterial effects.",
+    "evidence_type": "Background mention",
+    "doi": "10.1016/j.fitote.2023.105764",
+    "pmid": "38042505",
+    "extraction_method": "heuristic",
+    "evidence_verified": true
+  },
+  {
+    "chemical_name": "jatamansone",
+    "application": "Antioxidant activity",
+    "evidence": "Pharmacological reports on Nardostachys jatamansi revealed its antifungal activity, hepatoprotective activity, central nervous system activity, anticonvulsant activity, neuroprotective activity, antiparkinson's activity, antioxidant activity, antidiabetic activity, tranquilizing activity, antiestrogenic activity furthermore, Jatamansone has also been linked to anti-hypertensive, anti-arrhythmic, anti-asthmatic, nematicidal, and antibacterial effects.",
+    "evidence_type": "Background mention",
+    "doi": "10.1016/j.fitote.2023.105764",
+    "pmid": "38042505",
+    "extraction_method": "heuristic",
+    "evidence_verified": true
+  },
+  {
+    "chemical_name": "jatamansone",
+    "application": "Antimicrobial activity",
+    "evidence": "Pharmacological reports on Nardostachys jatamansi revealed its antifungal activity, hepatoprotective activity, central nervous system activity, anticonvulsant activity, neuroprotective activity, antiparkinson's activity, antioxidant activity, antidiabetic activity, tranquilizing activity, antiestrogenic activity furthermore, Jatamansone has also been linked to anti-hypertensive, anti-arrhythmic, anti-asthmatic, nematicidal, and antibacterial effects.",
+    "evidence_type": "Background mention",
+    "doi": "10.1016/j.fitote.2023.105764",
+    "pmid": "38042505",
+    "extraction_method": "heuristic",
+    "evidence_verified": true
+  },
+  {
+    "chemical_name": "jatamansone",
+    "application": "Anticonvulsant activity",
+    "evidence": "Pharmacological reports on Nardostachys jatamansi revealed its antifungal activity, hepatoprotective activity, central nervous system activity, anticonvulsant activity, neuroprotective activity, antiparkinson's activity, antioxidant activity, antidiabetic activity, tranquilizing activity, antiestrogenic activity furthermore, Jatamansone has also been linked to anti-hypertensive, anti-arrhythmic, anti-asthmatic, nematicidal, and antibacterial effects.",
+    "evidence_type": "Background mention",
+    "doi": "10.1016/j.fitote.2023.105764",
+    "pmid": "38042505",
+    "extraction_method": "heuristic",
+    "evidence_verified": true
+  },
+  {
+    "chemical_name": "jatamansone",
+    "application": "Neuroprotective activity",
+    "evidence": "Pharmacological reports on Nardostachys jatamansi revealed its antifungal activity, hepatoprotective activity, central nervous system activity, anticonvulsant activity, neuroprotective activity, antiparkinson's activity, antioxidant activity, antidiabetic activity, tranquilizing activity, antiestrogenic activity furthermore, Jatamansone has also been linked to anti-hypertensive, anti-arrhythmic, anti-asthmatic, nematicidal, and antibacterial effects.",
+    "evidence_type": "Background mention",
+    "doi": "10.1016/j.fitote.2023.105764",
+    "pmid": "38042505",
+    "extraction_method": "heuristic",
+    "evidence_verified": true
+  },
+  {
+    "chemical_name": "jatamansone",
+    "application": "Hepatoprotective activity",
+    "evidence": "Pharmacological reports on Nardostachys jatamansi revealed its antifungal activity, hepatoprotective activity, central nervous system activity, anticonvulsant activity, neuroprotective activity, antiparkinson's activity, antioxidant activity, antidiabetic activity, tranquilizing activity, antiestrogenic activity furthermore, Jatamansone has also been linked to anti-hypertensive, anti-arrhythmic, anti-asthmatic, nematicidal, and antibacterial effects.",
+    "evidence_type": "Background mention",
+    "doi": "10.1016/j.fitote.2023.105764",
+    "pmid": "38042505",
+    "extraction_method": "heuristic",
+    "evidence_verified": true
+  },
+  {
+    "chemical_name": "Nardosinone",
+    "application": "Anti-inflammatory activity",
+    "evidence": "Nardosinone, a predominant bioactive product from Nardostachys jatamansi DC, is well-known for its promising therapeutic applications, such as being used as a drug on anti-inflammatory, antidepressant, cardioprotective, anti-neuroinflammatory, anti-arrhythmic, anti-periodontitis, etc.",
+    "evidence_type": "Background mention",
+    "doi": "10.3390/molecules28145382",
+    "pmid": "37513256",
+    "extraction_method": "heuristic",
+    "evidence_verified": true
+  },
+  {
+    "chemical_name": "Nardosinone",
+    "application": "Cardioprotective activity",
+    "evidence": "Nardosinone, a predominant bioactive product from Nardostachys jatamansi DC, is well-known for its promising therapeutic applications, such as being used as a drug on anti-inflammatory, antidepressant, cardioprotective, anti-neuroinflammatory, anti-arrhythmic, anti-periodontitis, etc.",
+    "evidence_type": "Background mention",
+    "doi": "10.3390/molecules28145382",
+    "pmid": "37513256",
+    "extraction_method": "heuristic",
+    "evidence_verified": true
+  },
+  {
+    "chemical_name": "jatamansinol",
+    "application": "Neuroprotective activity",
+    "evidence": "Jatamansinol from Nardostachys jatamansi: a multi-targeted neuroprotective agent for Alzheimer's disease.",
+    "evidence_type": "Background mention",
+    "doi": "10.1080/07391102.2021.2005681",
+    "pmid": "34854369",
+    "extraction_method": "heuristic",
+    "evidence_verified": true
+  },
+  {
+    "chemical_name": "jatamansinol",
+    "application": "Neuroprotective activity",
+    "evidence": "The current study investigates the neuroprotective properties of jatamansinol against Tau-induced neurotoxicity in the AD Drosophila model.",
+    "evidence_type": "Background mention",
+    "doi": "10.1007/s12035-022-02964-7",
+    "pmid": "35864434",
+    "extraction_method": "heuristic",
+    "evidence_verified": true
+  },
+  {
+    "chemical_name": "jatamansinol",
+    "application": "Neuroprotective activity",
+    "evidence": "Here is an attempt to analyze the neuroprotective effect of jatamansinol isolated from N.",
+    "evidence_type": "Background mention",
+    "doi": "10.1016/j.neuro.2022.02.011",
+    "pmid": "35247505",
+    "extraction_method": "heuristic",
+    "evidence_verified": true
+  },
+  {
+    "chemical_name": "jatamansinol",
+    "application": "Antioxidant activity",
+    "evidence": "Oregon-K (OK) and AD flies were reared on regular or jatamansinol supplemented food and analyzed for their lifespan, locomotor activity, learning and memory, eye degeneration, oxidative stress levels, antioxidant activities, cholinesterase activities, Aβ42 protein, and Aβ42 gene expression.",
+    "evidence_type": "Background mention",
+    "doi": "10.1016/j.neuro.2022.02.011",
+    "pmid": "35247505",
+    "extraction_method": "heuristic",
+    "evidence_verified": true
+  },
+  {
+    "chemical_name": "Nardosinone",
+    "application": "Anti-inflammatory activity",
+    "evidence": "Previous studies have shown that nardosinone has anti-inflammatory effects, anti-hypertrophic effect in cardiomyocytes, enhances activity of the nerve growth factor and promotes neural stem cells to proliferate and differentiate.",
+    "evidence_type": "Background mention",
+    "doi": "10.1016/j.ejphar.2021.174343",
+    "pmid": "34265296",
+    "extraction_method": "heuristic",
+    "evidence_verified": true
+  },
+  {
+    "chemical_name": "Desoxo-Narchinol A",
+    "application": "Antioxidant activity",
+    "evidence": "Desoxo-narchinol A is one of the major active constituents from Nardostachys jatamansi, which has been reported to possess various pharmacological activities, including anti-inflammatory, antioxidant, and anticonvulsant activity.",
+    "evidence_type": "Background mention",
+    "doi": "10.3390/molecules24112037",
+    "pmid": "31141964",
+    "extraction_method": "heuristic",
+    "evidence_verified": true
+  },
+  {
+    "chemical_name": "Narchinol A",
+    "application": "Antioxidant activity",
+    "evidence": "Desoxo-narchinol A is one of the major active constituents from Nardostachys jatamansi, which has been reported to possess various pharmacological activities, including anti-inflammatory, antioxidant, and anticonvulsant activity.",
+    "evidence_type": "Background mention",
+    "doi": "10.3390/molecules24112037",
+    "pmid": "31141964",
+    "extraction_method": "heuristic",
+    "evidence_verified": true
+  },
+  {
+    "chemical_name": "Desoxo-Narchinol A",
+    "application": "Anti-inflammatory activity",
+    "evidence": "Desoxo-narchinol A is one of the major active constituents from Nardostachys jatamansi, which has been reported to possess various pharmacological activities, including anti-inflammatory, antioxidant, and anticonvulsant activity.",
+    "evidence_type": "Background mention",
+    "doi": "10.3390/molecules24112037",
+    "pmid": "31141964",
+    "extraction_method": "heuristic",
+    "evidence_verified": true
+  },
+  {
+    "chemical_name": "Narchinol A",
+    "application": "Anti-inflammatory activity",
+    "evidence": "Desoxo-narchinol A is one of the major active constituents from Nardostachys jatamansi, which has been reported to possess various pharmacological activities, including anti-inflammatory, antioxidant, and anticonvulsant activity.",
+    "evidence_type": "Background mention",
+    "doi": "10.3390/molecules24112037",
+    "pmid": "31141964",
+    "extraction_method": "heuristic",
+    "evidence_verified": true
+  },
+  {
+    "chemical_name": "Desoxo-Narchinol A",
+    "application": "Anticonvulsant activity",
+    "evidence": "Desoxo-narchinol A is one of the major active constituents from Nardostachys jatamansi, which has been reported to possess various pharmacological activities, including anti-inflammatory, antioxidant, and anticonvulsant activity.",
+    "evidence_type": "Background mention",
+    "doi": "10.3390/molecules24112037",
+    "pmid": "31141964",
+    "extraction_method": "heuristic",
+    "evidence_verified": true
+  },
+  {
+    "chemical_name": "Narchinol A",
+    "application": "Anticonvulsant activity",
+    "evidence": "Desoxo-narchinol A is one of the major active constituents from Nardostachys jatamansi, which has been reported to possess various pharmacological activities, including anti-inflammatory, antioxidant, and anticonvulsant activity.",
+    "evidence_type": "Background mention",
+    "doi": "10.3390/molecules24112037",
+    "pmid": "31141964",
+    "extraction_method": "heuristic",
+    "evidence_verified": true
+  },
+  {
+    "chemical_name": "Desoxo-Narchinol A",
+    "application": "Anti-inflammatory activity",
+    "evidence": "Desoxo-narchinol A possesses anti-inflammatory activity while ND exhibits anti-depressant and cardioprotective activities.",
+    "evidence_type": "Background mention",
+    "doi": "10.1016/j.jchromb.2018.10.003",
+    "pmid": "30391729",
+    "extraction_method": "heuristic",
+    "evidence_verified": true
+  },
+  {
+    "chemical_name": "Narchinol A",
+    "application": "Anti-inflammatory activity",
+    "evidence": "Desoxo-narchinol A possesses anti-inflammatory activity while ND exhibits anti-depressant and cardioprotective activities.",
+    "evidence_type": "Background mention",
+    "doi": "10.1016/j.jchromb.2018.10.003",
+    "pmid": "30391729",
+    "extraction_method": "heuristic",
+    "evidence_verified": true
+  },
+  {
+    "chemical_name": "Desoxo-Narchinol A",
+    "application": "Cardioprotective activity",
+    "evidence": "Desoxo-narchinol A possesses anti-inflammatory activity while ND exhibits anti-depressant and cardioprotective activities.",
+    "evidence_type": "Background mention",
+    "doi": "10.1016/j.jchromb.2018.10.003",
+    "pmid": "30391729",
+    "extraction_method": "heuristic",
+    "evidence_verified": true
+  },
+  {
+    "chemical_name": "Narchinol A",
+    "application": "Cardioprotective activity",
+    "evidence": "Desoxo-narchinol A possesses anti-inflammatory activity while ND exhibits anti-depressant and cardioprotective activities.",
+    "evidence_type": "Background mention",
+    "doi": "10.1016/j.jchromb.2018.10.003",
+    "pmid": "30391729",
+    "extraction_method": "heuristic",
+    "evidence_verified": true
+  },
+  {
+    "chemical_name": "Lupeol",
+    "application": "Anticancer activity",
+    "evidence": "Lupeol and β-sitosterol were identified as anticancer principles in NJM/fractions by HPTLC.",
+    "evidence_type": "Background mention",
+    "doi": "10.1186/s12906-015-0563-1",
+    "pmid": "25886964",
+    "extraction_method": "heuristic",
+    "evidence_verified": true
+  },
+  {
+    "chemical_name": "Valepotriate",
+    "application": "Antioxidant activity",
+    "evidence": "We aimed to study of antioxidant effect of Valeriana officinalis, Nardostachys jatamansi and Valeriana sisymbriifolia and comparing their content of valerenic acid and valepotriate.",
+    "evidence_type": "Background mention",
+    "doi": "",
+    "pmid": "23261727",
+    "extraction_method": "heuristic",
+    "evidence_verified": true
+  },
+  {
+    "chemical_name": "Valerenic acid",
+    "application": "Antioxidant activity",
+    "evidence": "We aimed to study of antioxidant effect of Valeriana officinalis, Nardostachys jatamansi and Valeriana sisymbriifolia and comparing their content of valerenic acid and valepotriate.",
+    "evidence_type": "Background mention",
+    "doi": "",
+    "pmid": "23261727",
+    "extraction_method": "heuristic",
+    "evidence_verified": true
+  }
+]

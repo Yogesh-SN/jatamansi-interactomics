@@ -1,0 +1,36 @@
+This file is for general instructions for OpenCode models
+
+This directory will be used for a network pharamcology study invovling Nardostachys jatamansi and its bioactives. 
+
+--> Keep separate sub directories for phytochemical_databases, diseases (genes), network (stringdb, cytoscape)
+
+--> Logging actions in activity_log.csv file is of importance.
+
+## Activity logging (mandatory for all agents working in this directory)
+
+- After each task/substantial step, and BEFORE reporting the task as done, append one row
+  per completed task/step to activity_log.csv in this directory (~/bioinfo/interactomics/).
+  Never skip logging because a task was small or ad-hoc (e.g. a one-off deduplication).
+- Use the helper (handles header, quoting, sequential Entry_ID, timestamp):
+    python3 log_activity.py --stage <stage> --task "<short task name>" \
+        --description "<what was done / key parameters>" \
+        --inputs "<in1; in2>" --outputs "<out1; out2>" --rows <output row count or NA> \
+        --status completed --verification "<how it was checked>" --notes "<optional>"
+- Columns: Entry_ID, DateTime (ISO local), Stage, Task, Description, Input_Files,
+  Output_Files, Rows_Affected, Status, Verification, Notes.
+- Stage vocabulary: setup, phytochemical_database, deduplication, admet, disease_genes,
+  network_string, cytoscape, documentation, other.
+- Paths are relative to interactomics/; separate multiple files with "; ".
+- Append-only: never edit or delete past rows unless specified. Corrections or re-runs get a NEW row
+  (mark the old one superseded only via that new row's Notes, do not rewrite history).
+- Auto-commit + push: after writing the row, log_activity.py commits and pushes to GitHub
+  (origin: Yogesh-SN/jatamansi-interactomics, as Yogesh Singh Negi <yogeshnegi987@gmail.com>).
+  It stages ONLY activity_log.csv plus the files listed in --inputs/--outputs — never `git add -A` —
+  skips missing/gitignored/.env/.venv/oversized files with a warning, and commits as
+  "log NNN: <stage> - <task>". Use --no-push for a local-only commit, --no-commit to skip git
+  (only when explicitly asked). If it reports a failed push (e.g. offline), the commit exists
+  locally: say so when reporting, do not claim it was pushed.
+- Because the commit covers only the files you list, ALWAYS pass complete --inputs/--outputs
+  paths (relative to interactomics/) so every file the task created/changed gets committed.
+- Verify before reporting done: the script prints "Pushed <hash>", plus check
+  `git -C ~/bioinfo/interactomics log -1 --oneline` and `git -C ~/bioinfo/interactomics status --short`.

@@ -1,0 +1,22 @@
+{
+  "plant_name": "Nardostachys jatamansi",
+  "impatt_records": 100,
+  "coconut_records": 241,
+  "literature_associations": 45,
+  "literature_articles_with_extractions": 20,
+  "source_entities": 299,
+  "unique_compounds_total": 314,
+  "multi_source_entities": 48,
+  "output_rows": 335,
+  "pubchem_resolved_total": 555,
+  "pubchem_matched": 548,
+  "pubchem_unresolved_or_ambiguous": 7,
+  "compounds_with_inchikey": 310,
+  "compounds_with_pubchem_cid": 310,
+  "compounds_with_impatt_id": 100,
+  "compounds_with_coconut_id": 241,
+  "discovered_new_compound_associations": 14,
+  "discovered_candidates_without_application": 549,
+  "pubmed_articles_processed": 191,
+  "pubmed_articles_with_abstract": 178
+}

@@ -1,0 +1,59 @@
+# Phytochemical database pipeline configuration.
+# Secrets belong in .env (see .env.example), never here.
+
+impatt:
+  # IMPPAT 3.0 official site (old imppat.res.in domain is dead). Bulk TSVs are
+  # downloaded once from <base_url>/images/Batch_Download/ into
+  # data/raw/impatt/ and reused (disable with --impatt-local-only).
+  base_url: "https://cb.imsc.res.in/imppat"
+
+coconut:
+  base_url: "https://coconut.naturalproducts.net"
+  page_size: 100          # /api/search page size
+  delay_seconds: 0.30     # polite rate limiting between requests
+  max_retries: 3
+
+europepmc:
+  # Free chemical annotations (no key) used by the --stage discover cascade
+  # to find compounds NOT already known for the plant.
+  base_url: "https://www.ebi.ac.uk/europepmc/annotations_api"
+  batch_size: 8   # Europe PMC Annotations API accepts at most 8 articleIds per request
+  delay_seconds: 0.20
+  max_retries: 3
+
+pubmed:
+  base_url: "https://eutils.ncbi.nlm.nih.gov/entrez/eutils"
+  page_size: 100          # efetch batch size / esearch retmax
+  delay_seconds: 0.35     # NCBI allows 3 req/s without key, 10/s with key
+  max_retries: 3
+  email_env: "NCBI_EMAIL"
+  api_key_env: "NCBI_API_KEY"
+
+pubchem:
+  base_url: "https://pubchem.ncbi.nlm.nih.gov/rest/pug"
+  delay_seconds: 0.25     # PubChem allows 5 req/s without an API key
+  max_retries: 3
+  user_agent: "phytochemical-database-pipeline/1.0"
+
+llm:
+  # provider: auto | openai | anthropic | ollama | heuristic | none
+  # "auto" = OpenAI key, else Anthropic key, else reachable Ollama,
+  # else the heuristic fallback (if enabled) with a loud warning.
+  # "auto" = free path by default: OpenAI key -> Anthropic key -> local Ollama
+  # -> heuristic fallback. Set explicitly to "ollama" once Ollama is installed
+  # locally (free, no key), or "openai"/"anthropic" with a key in .env.
+  provider: "auto"
+  openai_model: "gpt-4o-mini"
+  anthropic_model: "claude-sonnet-4-5"
+  ollama_model: "llama3.1"
+  ollama_base_url: "http://localhost:11434"
+  temperature: 0
+  timeout_seconds: 120
+  fallback_heuristic: true   # only used when no LLM provider is configured/reachable
+
+# Accepted scientific synonyms used to widen (never replace) the primary
+# scientific-name search in PubMed and COCONUT. Add plants as needed, or use
+# --synonyms on the command line.
+plant_synonyms:
+  "Withania somnifera":
+    - "Physalis somnifera"

@@ -1,0 +1,21 @@
+# Virtual environments (large, regenerable from requirements.txt)
+.venv/
+**/.venv/
+
+# Secrets (keep .env.example tracked as the template)
+.env
+.env.*
+!.env.example
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Log directories and regenerable API caches
+logs/
+**/cache_*.json
+
+# R / OS noise
+.Rhistory
+.DS_Store

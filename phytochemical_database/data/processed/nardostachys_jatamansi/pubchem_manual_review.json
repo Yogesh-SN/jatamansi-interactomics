@@ -1,0 +1,51 @@
+{
+  "ambiguous_or_unresolved_pubchem": [
+    {
+      "queried_name": "Tropine",
+      "status": "ambiguous",
+      "candidates": [
+        "449293",
+        "8424",
+        "6101956"
+      ],
+      "note": "3 PubChem candidates, 3 exact-synonym matches; manual review required."
+    },
+    {
+      "queried_name": "",
+      "status": "unresolved",
+      "candidates": [],
+      "note": "No chemical name available."
+    },
+    {
+      "queried_name": "",
+      "status": "unresolved",
+      "candidates": [],
+      "note": "No chemical name available."
+    },
+    {
+      "queried_name": "Narchinol A",
+      "status": "not_found",
+      "candidates": [],
+      "note": "No PubChem CID for this name."
+    },
+    {
+      "queried_name": "hormone",
+      "status": "not_found",
+      "candidates": [],
+      "note": "No PubChem CID for this name."
+    },
+    {
+      "queried_name": "gold nanoparticle",
+      "status": "not_found",
+      "candidates": [],
+      "note": "No PubChem CID for this name."
+    },
+    {
+      "queried_name": "lipopolysaccharide",
+      "status": "not_found",
+      "candidates": [],
+      "note": "No PubChem CID for this name."
+    }
+  ],
+  "count": 7
+}

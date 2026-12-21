@@ -1,0 +1,134 @@
+Chemical_Name,Duke_URL,PubChem_CIDs,InChIKeys,Resolution_Status
+ACETALDEHYDE,https://phytochem.nal.usda.gov/chemical-acetaldehyde,177,IKHGUXGNUITLKF-UHFFFAOYSA-N,resolved
+ACETONE,https://phytochem.nal.usda.gov/chemical-acetone,180,CSCPPACGZOOCGX-UHFFFAOYSA-N,resolved
+ALANINE,https://phytochem.nal.usda.gov/chemical-alanine,5950,QNAYBMKLOCPYGJ-REOHCLBHSA-N,resolved
+ALPHA-TOCOPHEROL,https://phytochem.nal.usda.gov/chemical-alpha-tocopherol,14985,GVJHHUAWPYXKBD-IEOSBIPESA-N,resolved
+ALUMINUM,https://phytochem.nal.usda.gov/chemical-aluminum,5359268,XAGFODPZIPBFFR-UHFFFAOYSA-N,resolved
+AMMONIA(NH3),https://phytochem.nal.usda.gov/chemical-ammonianh3,222,QGZKDVFQNNGYKY-UHFFFAOYSA-N,resolved
+ANTHOCYANINS,https://phytochem.nal.usda.gov/chemical-anthocyanins,145858,NWKFECICNXDNOQ-UHFFFAOYSA-N,resolved
+ARACHIDIC-ACID,https://phytochem.nal.usda.gov/chemical-arachidic-acid,10467,VKOBVWXKNCXXDE-UHFFFAOYSA-N,resolved
+ARACHIDONIC-ACID,https://phytochem.nal.usda.gov/chemical-arachidonic-acid,444899,YZXBAPSDXZZRGB-DOFZRALJSA-N,resolved
+ARGININE,https://phytochem.nal.usda.gov/chemical-arginine,6322,ODKSFYDXXFIFQN-BYPYZUCNSA-N,resolved
+ARSENIC,https://phytochem.nal.usda.gov/chemical-arsenic,5359596,RQNWIZPPADIBDY-UHFFFAOYSA-N,resolved
+ASCORBIC-ACID,https://phytochem.nal.usda.gov/chemical-ascorbic-acid,155903693;9888239,KRGQEOSDQHTZMX-IGCYCDGOSA-N;KRGQEOSDQHTZMX-TXQLHFEISA-N,resolved
+ASH,https://phytochem.nal.usda.gov/chemical-ash,,,unresolved (failed to fetch https://pubchem.ncbi.nlm.nih.gov/rest/pug/co)
+ASPARTIC-ACID,https://phytochem.nal.usda.gov/chemical-aspartic-acid,424,CKLJMWTZIZZHCS-UHFFFAOYSA-N,resolved
+BARIUM,https://phytochem.nal.usda.gov/chemical-barium,5355457,DSAJWYNOEDNPEQ-UHFFFAOYSA-N,resolved
+BEHENIC-ACID,https://phytochem.nal.usda.gov/chemical-behenic-acid,8215,UKMSUNONTOPOIO-UHFFFAOYSA-N,resolved
+BETA-CAROTENE,https://phytochem.nal.usda.gov/chemical-beta-carotene,5280489,OENHQHLEOONYIE-JLTXGRSLSA-N,resolved
+BETA-SITOSTEROL,https://phytochem.nal.usda.gov/chemical-beta-sitosterol,222284,KZJWDPNRJALLNS-VJSFXXLFSA-N,resolved
+BETA-SITOSTEROL-GLYCOSIDE,https://phytochem.nal.usda.gov/chemical-beta-sitosterol-glycoside,,,unresolved (failed to fetch https://pubchem.ncbi.nlm.nih.gov/rest/pug/co)
+BETA-TOCOPHEROL,https://phytochem.nal.usda.gov/chemical-beta-tocopherol,6857447,WGVKWNUPNGFDFJ-DQCZWYHMSA-N,resolved
+BORON,https://phytochem.nal.usda.gov/chemical-boron,5462311,ZOXJGFHDIHLPTG-UHFFFAOYSA-N,resolved
+BROMINE,https://phytochem.nal.usda.gov/chemical-bromine,24408,GDTBXPJZTBHREO-UHFFFAOYSA-N,resolved
+BUTYRIC-ACID,https://phytochem.nal.usda.gov/chemical-butyric-acid,264,FERIUCNNQQJTOY-UHFFFAOYSA-N,resolved
+CADMIUM,https://phytochem.nal.usda.gov/chemical-cadmium,23973,BDOSMKKIYDKNTQ-UHFFFAOYSA-N,resolved
+CALCIUM,https://phytochem.nal.usda.gov/chemical-calcium,5460341,OYPRJOBELJOOCE-UHFFFAOYSA-N,resolved
+CAPROIC-ACID,https://phytochem.nal.usda.gov/chemical-caproic-acid,8892,FUZZWVXGSFPDMH-UHFFFAOYSA-N,resolved
+CARBOHYDRATES,https://phytochem.nal.usda.gov/chemical-carbohydrates,,,unresolved (failed to fetch https://pubchem.ncbi.nlm.nih.gov/rest/pug/co)
+CELLULOSE,https://phytochem.nal.usda.gov/chemical-cellulose,,,unresolved (failed to fetch https://pubchem.ncbi.nlm.nih.gov/rest/pug/co)
+CHLORINE,https://phytochem.nal.usda.gov/chemical-chlorine,24526,KZBUYRJDOAKODT-UHFFFAOYSA-N,resolved
+CHLOROPHYLL,https://phytochem.nal.usda.gov/chemical-chlorophyll,156620228,KPJIJGZVAWIZMG-LEGXGVPYSA-P,resolved
+CHOLESTEROL,https://phytochem.nal.usda.gov/chemical-cholesterol,5997,HVYWMOMLDIMFJA-DPAQBDIFSA-N,resolved
+CHOLINE,https://phytochem.nal.usda.gov/chemical-choline,305,OEYIOHPDSNJKLS-UHFFFAOYSA-N,resolved
+CHROMIUM,https://phytochem.nal.usda.gov/chemical-chromium,23976,VYZAMTAEIAYCRO-UHFFFAOYSA-N,resolved
+CITRIC-ACID,https://phytochem.nal.usda.gov/chemical-citric-acid,311,KRKNYBCHXYNGOX-UHFFFAOYSA-N,resolved
+COBALT,https://phytochem.nal.usda.gov/chemical-cobalt,104730,GUTLYIVDDKVIGB-UHFFFAOYSA-N,resolved
+COPPER,https://phytochem.nal.usda.gov/chemical-copper,23978,RYGMFSIKBFXOCR-UHFFFAOYSA-N,resolved
+CYSTEINE,https://phytochem.nal.usda.gov/chemical-cysteine-0,5862,XUJNEKJLAYXESH-REOHCLBHSA-N,resolved
+CYSTINE,https://phytochem.nal.usda.gov/chemical-cystine,67678,LEVWYRKDKASIDU-IMJSIDKUSA-N,resolved
+DOCOSAHEXAENOIC-ACID,https://phytochem.nal.usda.gov/chemical-docosahexaenoic-acid,,,unresolved (failed to fetch https://pubchem.ncbi.nlm.nih.gov/rest/pug/co)
+EICOSAPENTAENOIC-ACID,https://phytochem.nal.usda.gov/chemical-eicosapentaenoic-acid,5282847,JAZBEHYOTPTENJ-RCHUDCCISA-N,resolved
+EO,https://phytochem.nal.usda.gov/chemical-eo,,,unresolved (failed to fetch https://pubchem.ncbi.nlm.nih.gov/rest/pug/co)
+ERUCIC-ACID,https://phytochem.nal.usda.gov/chemical-erucic-acid,5281116,DPUOLQHDNGRHBS-KTKRTIGZSA-N,resolved
+ETHANOL,https://phytochem.nal.usda.gov/chemical-ethanol,702,LFQSCWFLJHTTHZ-UHFFFAOYSA-N,resolved
+FAT,https://phytochem.nal.usda.gov/chemical-fat,985,IPCSVZSSVZVIGE-UHFFFAOYSA-N,resolved
+FIBER,https://phytochem.nal.usda.gov/chemical-fiber,,,unresolved (failed to fetch https://pubchem.ncbi.nlm.nih.gov/rest/pug/co)
+FLUORINE,https://phytochem.nal.usda.gov/chemical-fluorine,24524,PXGOKWXKJXAPGV-UHFFFAOYSA-N,resolved
+FOLACIN,https://phytochem.nal.usda.gov/chemical-folacin,135398658,OVBPIULPVIDEAO-LBPRGKRZSA-N,resolved
+FRUCTOSE,https://phytochem.nal.usda.gov/chemical-fructose,2723872,LKDRXBCSQODPBY-VRPWFDPXSA-N,resolved
+GADOLEIC-ACID,https://phytochem.nal.usda.gov/chemical-gadoleic-acid,5282767,LQJBNNIYVWPHFW-QXMHVHEDSA-N,resolved
+GALACTOSE,https://phytochem.nal.usda.gov/chemical-galactose,6036,WQZGKKKJIJFFOK-SVZMEOIVSA-N,resolved
+GLUCOSE,https://phytochem.nal.usda.gov/chemical-glucose,5793,WQZGKKKJIJFFOK-GASJEMHNSA-N,resolved
+GLUTAMIC-ACID,https://phytochem.nal.usda.gov/chemical-glutamic-acid,33032,WHUUTDBJXJRKMK-VKHMYHEASA-N,resolved
+GLUTAMINE,https://phytochem.nal.usda.gov/chemical-glutamine,5961,ZDXPYRJPNDTMRX-VKHMYHEASA-N,resolved
+GLYCINE,https://phytochem.nal.usda.gov/chemical-glycine,750,DHMQDGOQFOQNFH-UHFFFAOYSA-N,resolved
+GOLD,https://phytochem.nal.usda.gov/chemical-gold,23985,PCHJSUWPFVWCPO-UHFFFAOYSA-N,resolved
+HISTIDINE,https://phytochem.nal.usda.gov/chemical-histidine,6274,HNDVDQJCIGZPNO-YFKPBYRVSA-N,resolved
+INDOLE-ACETIC-ACID,https://phytochem.nal.usda.gov/chemical-indole-acetic-acid,802,SEOVTRFCIGRIMH-UHFFFAOYSA-N,resolved
+IODINE,https://phytochem.nal.usda.gov/chemical-iodine,807,PNDPGZBMCMUPRI-UHFFFAOYSA-N,resolved
+IRON,https://phytochem.nal.usda.gov/chemical-iron,23925,XEEYBQQBJWHFJM-UHFFFAOYSA-N,resolved
+ISOLEUCINE,https://phytochem.nal.usda.gov/chemical-isoleucine,6306,AGPKZVBTJJNPAG-WHFBIAKZSA-N,resolved
+KILOCALORIES,https://phytochem.nal.usda.gov/chemical-kilocalories,,,unresolved (failed to fetch https://pubchem.ncbi.nlm.nih.gov/rest/pug/co)
+LAURIC-ACID,https://phytochem.nal.usda.gov/chemical-lauric-acid,3893,POULHZVOKOAJMA-UHFFFAOYSA-N,resolved
+LEAD,https://phytochem.nal.usda.gov/chemical-lead,5352425,WABPQHHGFIMREM-UHFFFAOYSA-N,resolved
+LECITHIN,https://phytochem.nal.usda.gov/chemical-lecithin,16213884,JLPULHDHAOZNQI-JLOPVYAASA-N,resolved
+LEUCINE,https://phytochem.nal.usda.gov/chemical-leucine,6106,ROHFNLRQFUQHCH-YFKPBYRVSA-N,resolved
+LIGNOCERIC-ACID,https://phytochem.nal.usda.gov/chemical-lignoceric-acid,11197,QZZGJDVWLFXDLK-UHFFFAOYSA-N,resolved
+LINOLEIC-ACID,https://phytochem.nal.usda.gov/chemical-linoleic-acid,5280450,OYHQOLUKZRVURQ-HZJYTTRNSA-N,resolved
+LINOLENIC-ACID,https://phytochem.nal.usda.gov/chemical-linolenic-acid,5280934,DTOSIQBPPRVQHS-PDBXOOCHSA-N,resolved
+LITHIUM,https://phytochem.nal.usda.gov/chemical-lithium,3028194,WHXSMMKQMYFTQS-UHFFFAOYSA-N,resolved
+LYSINE,https://phytochem.nal.usda.gov/chemical-lysine,5962,KDXKERNSBIXSRK-YFKPBYRVSA-N,resolved
+MAGNESIUM,https://phytochem.nal.usda.gov/chemical-magnesium,5462224,FYYHWMGAXLPEAU-UHFFFAOYSA-N,resolved
+MANGANESE,https://phytochem.nal.usda.gov/chemical-manganese,23930,PWHULOQIROXLJO-UHFFFAOYSA-N,resolved
+MERCURY,https://phytochem.nal.usda.gov/chemical-mercury,23931,QSHDDOUJBYECFT-UHFFFAOYSA-N,resolved
+METHIONINE,https://phytochem.nal.usda.gov/chemical-methionine,6137,FFEARJCKVFRZRR-BYPYZUCNSA-N,resolved
+MOLYBDENUM,https://phytochem.nal.usda.gov/chemical-molybdenum,23932,ZOKXTWBITQBERF-UHFFFAOYSA-N,resolved
+MUFA,https://phytochem.nal.usda.gov/chemical-mufa,,,unresolved (failed to fetch https://pubchem.ncbi.nlm.nih.gov/rest/pug/co)
+MYRISTIC-ACID,https://phytochem.nal.usda.gov/chemical-myristic-acid,11005,TUNFSRHWOTWDNC-UHFFFAOYSA-N,resolved
+NIACIN,https://phytochem.nal.usda.gov/chemical-niacin,938,PVNIIMVLHYAWGP-UHFFFAOYSA-N,resolved
+NICKEL,https://phytochem.nal.usda.gov/chemical-nickel,935,PXHVJJICTQNCMI-UHFFFAOYSA-N,resolved
+NITROGEN,https://phytochem.nal.usda.gov/chemical-nitrogen,947,IJGRMHOSHXDMSA-UHFFFAOYSA-N,resolved
+OCTADECATETRAENOIC-ACID,https://phytochem.nal.usda.gov/chemical-octadecatetraenoic-acid,11778225,LGHXTTIAZFVCCU-SSVNFBSYSA-N,resolved
+OLEIC-ACID,https://phytochem.nal.usda.gov/chemical-oleic-acid,445639,ZQPPMHVWECSIRJ-KTKRTIGZSA-N,resolved
+PALMITIC-ACID,https://phytochem.nal.usda.gov/chemical-palmitic-acid,985,IPCSVZSSVZVIGE-UHFFFAOYSA-N,resolved
+PALMITOLEIC-ACID,https://phytochem.nal.usda.gov/chemical-palmitoleic-acid,445638,SECPZKHBENQXJG-FPLPWBNLSA-N,resolved
+PANTOTHENIC-ACID,https://phytochem.nal.usda.gov/chemical-pantothenic-acid,6613,GHOKWGTUZJEAQD-ZETCQYMHSA-N,resolved
+PECTIN,https://phytochem.nal.usda.gov/chemical-pectin,441476,AEMOLEFTQBMNLQ-DTEWXJGMSA-N,resolved
+PEROXIDASE,https://phytochem.nal.usda.gov/chemical-peroxidase,9865515,HRNLUBSXIHFDHP-UHFFFAOYSA-N,resolved
+PHENYLALANINE,https://phytochem.nal.usda.gov/chemical-phenylalanine,6140,COLNVLDHVKWLRT-QMMMGPOBSA-N,resolved
+PHOSPHORUS,https://phytochem.nal.usda.gov/chemical-phosphorus,5462309,OAICVXFJPJFONN-UHFFFAOYSA-N,resolved
+POTASSIUM,https://phytochem.nal.usda.gov/chemical-potassium,5462222,ZLMJMSJWJFRBEC-UHFFFAOYSA-N,resolved
+PROLINE,https://phytochem.nal.usda.gov/chemical-proline,145742,ONIBWKKTOPOVIA-BYPYZUCNSA-N,resolved
+PROTEIN,https://phytochem.nal.usda.gov/chemical-protein,,,unresolved (failed to fetch https://pubchem.ncbi.nlm.nih.gov/rest/pug/co)
+PUFA,https://phytochem.nal.usda.gov/chemical-pufa,,,unresolved (failed to fetch https://pubchem.ncbi.nlm.nih.gov/rest/pug/co)
+RESIN,https://phytochem.nal.usda.gov/chemical-resin,133110026,SPCXZDDGSGTVAW-GXWLMAPZSA-N,resolved
+RHAMNOSE,https://phytochem.nal.usda.gov/chemical-rhamnose,25310,SHZGCJCMOBCMKK-JFNONXLTSA-N,resolved
+RIBOFLAVIN,https://phytochem.nal.usda.gov/chemical-riboflavin,493570,AUNGANRZJHBGPY-SCRDCRAPSA-N,resolved
+RIBONUCLEASE,https://phytochem.nal.usda.gov/chemical-ribonuclease,9369,CQOVPNPJLQNMDC-UHFFFAOYSA-N,resolved
+RUBIDIUM,https://phytochem.nal.usda.gov/chemical-rubidium,5357696,IGLNJRXAVVLDKE-UHFFFAOYSA-N,resolved
+SELENIUM,https://phytochem.nal.usda.gov/chemical-selenium,6326970,BUGBHKTXTAQXES-UHFFFAOYSA-N,resolved
+SERINE,https://phytochem.nal.usda.gov/chemical-serine,5951,MTCFGRXMJLQNBG-REOHCLBHSA-N,resolved
+SFA,https://phytochem.nal.usda.gov/chemical-sfa,5388925,ONJZYZYZIKTIEG-CFBQITSMSA-N,resolved
+SHIKIMIC-ACID,https://phytochem.nal.usda.gov/chemical-shikimic-acid,8742,JXOHGGNKMLTUBP-HSUXUTPPSA-N,resolved
+SILICON,https://phytochem.nal.usda.gov/chemical-silicon,5461123,XUIMIQQOPSSXEZ-UHFFFAOYSA-N,resolved
+SITOSTEROL,https://phytochem.nal.usda.gov/chemical-sitosterol,222284,KZJWDPNRJALLNS-VJSFXXLFSA-N,resolved
+SODIUM,https://phytochem.nal.usda.gov/chemical-sodium,5360545,KEAYESYHFKHZAL-UHFFFAOYSA-N,resolved
+STARCH,https://phytochem.nal.usda.gov/chemical-starch,,,unresolved (failed to fetch https://pubchem.ncbi.nlm.nih.gov/rest/pug/co)
+STEARIC-ACID,https://phytochem.nal.usda.gov/chemical-stearic-acid,5281,QIQXTHQIDYTFRH-UHFFFAOYSA-N,resolved
+STIGMASTEROL,https://phytochem.nal.usda.gov/chemical-stigmasterol,5280794,HCXVJBMSMIARIN-PHZDYDNGSA-N,resolved
+STRONTIUM,https://phytochem.nal.usda.gov/chemical-strontium,5359327,CIOAGBVUUVVLOB-UHFFFAOYSA-N,resolved
+SUCCINIC-ACID,https://phytochem.nal.usda.gov/chemical-succinic-acid,1110,KDYFGRWQOYBRFD-UHFFFAOYSA-N,resolved
+SUCROSE,https://phytochem.nal.usda.gov/chemical-sucrose,5988,CZMRCDWAGMRECN-UGDNZRGBSA-N,resolved
+SULFUR,https://phytochem.nal.usda.gov/chemical-sulfur,5362487,NINIDFKCEFEMDL-UHFFFAOYSA-N,resolved
+SYRINGIC-ACID,https://phytochem.nal.usda.gov/chemical-syringic-acid,10742,JMSVCTWVEWCHDZ-UHFFFAOYSA-N,resolved
+TANNIN,https://phytochem.nal.usda.gov/chemical-tannin,,,unresolved (failed to fetch https://pubchem.ncbi.nlm.nih.gov/rest/pug/co)
+TARTARIC-ACID,https://phytochem.nal.usda.gov/chemical-tartaric-acid-0,444305,FEWJPZIEWOKRBE-JCYAYHJZSA-N,resolved
+THIAMIN,https://phytochem.nal.usda.gov/chemical-thiamin,1130,JZRWCGZRTZMZEH-UHFFFAOYSA-N,resolved
+THREONINE,https://phytochem.nal.usda.gov/chemical-threonine,6288,AYFVYJQAPQTCCC-GBXIJSLDSA-N,resolved
+TIN,https://phytochem.nal.usda.gov/chemical-tin,5352426,ATJFFYVFTNAWJD-UHFFFAOYSA-N,resolved
+TITANIUM,https://phytochem.nal.usda.gov/chemical-titanium,23963,RTAQQCXQSZGOHL-UHFFFAOYSA-N,resolved
+TOCOPHEROL,https://phytochem.nal.usda.gov/chemical-tocopherol,14986,QUEDXNHFTDJVIY-UHFFFAOYSA-N,resolved
+TRYPTOPHAN,https://phytochem.nal.usda.gov/chemical-tryptophan,6305,QIVBCDIJIAJPQS-VIFPVBQESA-N,resolved
+TYROSINE,https://phytochem.nal.usda.gov/chemical-tyrosine,6057,OUYCCCASQSFEME-QMMMGPOBSA-N,resolved
+URONIC-ACID,https://phytochem.nal.usda.gov/chemical-uronic-acid,,,unresolved (failed to fetch https://pubchem.ncbi.nlm.nih.gov/rest/pug/co)
+VALINE,https://phytochem.nal.usda.gov/chemical-valine-0,6287,KZSNJWFQEVHDMF-BYPYZUCNSA-N,resolved
+VANADIUM,https://phytochem.nal.usda.gov/chemical-vanadium,23990,LEONUFNNVUYDNQ-UHFFFAOYSA-N,resolved
+VIT-B12,https://phytochem.nal.usda.gov/chemical-vit-b12,73415824,ASARMUCNOOHMLO-WLORSUFZSA-L,resolved
+VIT-D,https://phytochem.nal.usda.gov/chemical-vit-d,,,unresolved (failed to fetch https://pubchem.ncbi.nlm.nih.gov/rest/pug/co)
+VIT-E,https://phytochem.nal.usda.gov/chemical-vit-e,,,unresolved (failed to fetch https://pubchem.ncbi.nlm.nih.gov/rest/pug/co)
+WATER,https://phytochem.nal.usda.gov/chemical-water,962,XLYOFNOQVPJJNP-UHFFFAOYSA-N,resolved
+XANTHOPHYLLS,https://phytochem.nal.usda.gov/chemical-xanthophylls,,,unresolved (failed to fetch https://pubchem.ncbi.nlm.nih.gov/rest/pug/co)
+XYLOSE,https://phytochem.nal.usda.gov/chemical-xylose,135191,SRBFZHDQGSBBOR-IOVATXLUSA-N,resolved
+ZINC,https://phytochem.nal.usda.gov/chemical-zinc,23994,HCHKCACWOHOZIP-UHFFFAOYSA-N,resolved
+ZIRCONIUM,https://phytochem.nal.usda.gov/chemical-zirconium,23995,QCWXUUIWCKQGHC-UHFFFAOYSA-N,resolved

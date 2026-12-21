@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+# downloaded data / caches / outputs (regenerable, potentially large)
+data/raw/coconut/*.zip
+data/raw/coconut/*.csv
+data/raw/impatt/*.csv
+data/raw/impatt/*.xlsx
+data/raw/impatt/*.tsv
+data/processed/cache_pubchem.json
+logs/

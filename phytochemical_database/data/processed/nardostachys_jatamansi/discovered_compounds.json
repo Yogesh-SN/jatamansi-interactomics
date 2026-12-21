@@ -1,0 +1,3991 @@
+{
+  "associations": [
+    {
+      "chemical_name": "glucose",
+      "application": "Neuroprotective activity",
+      "evidence": "Nardostachys jatamansi Extract and Nardosinone Exert Neuroprotective Effects by Suppressing Glucose Metabolic Reprogramming and Modulating T Cell Infiltration.",
+      "evidence_type": "Background mention",
+      "doi": "10.3390/cells14090644",
+      "pmid": "40358168",
+      "extraction_method": "europepmc_annotations+keyword_heuristic",
+      "evidence_verified": true
+    },
+    {
+      "chemical_name": "cycloolivil",
+      "application": "Anti-inflammatory activity",
+      "evidence": "Further mechanistic evaluations confirmed that the anti-inflammatory effects of cycloolivil were mediated by blockage of the NF-κB and JAK/STAT signaling pathways.",
+      "evidence_type": "Background mention",
+      "doi": "10.3390/ijms25063342",
+      "pmid": "38542316",
+      "extraction_method": "europepmc_annotations+keyword_heuristic",
+      "evidence_verified": true
+    },
+    {
+      "chemical_name": "hormone",
+      "application": "Antioxidant activity",
+      "evidence": "Charged Gold Nanoparticles Promote In Vitro Proliferation in Nardostachys jatamansi by Differentially Regulating Chlorophyll Content, Hormone Concentration, and Antioxidant Activity.",
+      "evidence_type": "Background mention",
+      "doi": "10.3390/antiox11101962",
+      "pmid": "36290684",
+      "extraction_method": "europepmc_annotations+keyword_heuristic",
+      "evidence_verified": true
+    },
+    {
+      "chemical_name": "gold nanoparticle",
+      "application": "Antioxidant activity",
+      "evidence": "Charged Gold Nanoparticles Promote In Vitro Proliferation in Nardostachys jatamansi by Differentially Regulating Chlorophyll Content, Hormone Concentration, and Antioxidant Activity.",
+      "evidence_type": "Background mention",
+      "doi": "10.3390/antiox11101962",
+      "pmid": "36290684",
+      "extraction_method": "europepmc_annotations+keyword_heuristic",
+      "evidence_verified": true
+    },
+    {
+      "chemical_name": "gold",
+      "application": "Antioxidant activity",
+      "evidence": "Charged Gold Nanoparticles Promote In Vitro Proliferation in Nardostachys jatamansi by Differentially Regulating Chlorophyll Content, Hormone Concentration, and Antioxidant Activity.",
+      "evidence_type": "Background mention",
+      "doi": "10.3390/antiox11101962",
+      "pmid": "36290684",
+      "extraction_method": "europepmc_annotations+keyword_heuristic",
+      "evidence_verified": true
+    },
+    {
+      "chemical_name": "secosterol-a",
+      "application": "Cardioprotective activity",
+      "evidence": "Desoxo-narchinol A possesses anti-inflammatory activity while ND exhibits anti-depressant and cardioprotective activities.",
+      "evidence_type": "Background mention",
+      "doi": "10.1016/j.jchromb.2018.10.003",
+      "pmid": "30391729",
+      "extraction_method": "europepmc_annotations+keyword_heuristic",
+      "evidence_verified": true
+    },
+    {
+      "chemical_name": "carbon monosulfide",
+      "application": "Hepatoprotective activity",
+      "evidence": "Pharmacological safety evaluation of a traditional herbal medicine \"Zereshk-e-Saghir\" and assessment of its hepatoprotective effects on carbon tetrachloride induced hepatic damage in rats.",
+      "evidence_type": "Background mention",
+      "doi": "10.1016/j.jep.2016.07.043",
+      "pmid": "27426508",
+      "extraction_method": "europepmc_annotations+keyword_heuristic",
+      "evidence_verified": true
+    },
+    {
+      "chemical_name": "a-norpregn-3(5)-ene-2,20-dione",
+      "application": "Anti-inflammatory activity",
+      "evidence": "Anti-inflammatory effect of desoxo-narchinol-A isolated from Nardostachys jatamansi against lipopolysaccharide.",
+      "evidence_type": "Background mention",
+      "doi": "10.1016/j.intimp.2015.09.002",
+      "pmid": "26371857",
+      "extraction_method": "europepmc_annotations+keyword_heuristic",
+      "evidence_verified": true
+    },
+    {
+      "chemical_name": "lipopolysaccharide",
+      "application": "Anti-inflammatory activity",
+      "evidence": "Anti-inflammatory effect of desoxo-narchinol-A isolated from Nardostachys jatamansi against lipopolysaccharide.",
+      "evidence_type": "Background mention",
+      "doi": "10.1016/j.intimp.2015.09.002",
+      "pmid": "26371857",
+      "extraction_method": "europepmc_annotations+keyword_heuristic",
+      "evidence_verified": true
+    },
+    {
+      "chemical_name": "crocetin",
+      "application": "Neuroprotective activity",
+      "evidence": "Neuroprotective efficacy of Nardostachys jatamansi and crocetin in conjunction with selenium in cognitive impairment.",
+      "evidence_type": "Background mention",
+      "doi": "10.1007/s10072-011-0880-1",
+      "pmid": "22170092",
+      "extraction_method": "europepmc_annotations+keyword_heuristic",
+      "evidence_verified": true
+    },
+    {
+      "chemical_name": "selenium",
+      "application": "Neuroprotective activity",
+      "evidence": "Neuroprotective efficacy of Nardostachys jatamansi and crocetin in conjunction with selenium in cognitive impairment.",
+      "evidence_type": "Background mention",
+      "doi": "10.1007/s10072-011-0880-1",
+      "pmid": "22170092",
+      "extraction_method": "europepmc_annotations+keyword_heuristic",
+      "evidence_verified": true
+    },
+    {
+      "chemical_name": "glutathione",
+      "application": "Antioxidant activity",
+      "evidence": "NCSe pretreatment markedly improved the performance of animals in passive avoidance test and Morris water maze (MWM) tasks, significantly reduced the level of TBARS, and elevated the content of glutathione and activities of antioxidant enzymes (glutathione peroxidase, glutathione-S-transferase and catalase).",
+      "evidence_type": "Background mention",
+      "doi": "10.1007/s10072-011-0880-1",
+      "pmid": "22170092",
+      "extraction_method": "europepmc_annotations+keyword_heuristic",
+      "evidence_verified": true
+    },
+    {
+      "chemical_name": "haloperidol",
+      "application": "Antioxidant activity",
+      "evidence": "Evaluation of toxicological and antioxidant potential of Nardostachys jatamansi in reversing haloperidol-induced catalepsy in rats.",
+      "evidence_type": "Background mention",
+      "doi": "10.2147/ijgm.s9156",
+      "pmid": "20531975",
+      "extraction_method": "europepmc_annotations+keyword_heuristic",
+      "evidence_verified": true
+    },
+    {
+      "chemical_name": "ether",
+      "application": "Hepatoprotective activity",
+      "evidence": "and petroleum ether and ethanol extracts of Nardostachys jatamansi) demonstrated significant hepatoprotective activity, that might be due to combined effect of all these extracts.",
+      "evidence_type": "Background mention",
+      "doi": "10.4103/0250-474X.41474",
+      "pmid": "20046731",
+      "extraction_method": "europepmc_annotations+keyword_heuristic",
+      "evidence_verified": true
+    }
+  ],
+  "candidates_without_application": [
+    {
+      "pmid": "43137995",
+      "doi": "10.1080/14786419.2026.2772856",
+      "chemical_name": "paclitaxel",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_45863",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "43137995",
+      "doi": "10.1080/14786419.2026.2772856",
+      "chemical_name": "riluzole",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_8863",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "43007878",
+      "doi": "10.1080/10286020.2026.2754184",
+      "chemical_name": "terpene glycoside",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_61777",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "43007878",
+      "doi": "10.1080/10286020.2026.2754184",
+      "chemical_name": "monoterpenoid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_25409",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "43007878",
+      "doi": "10.1080/10286020.2026.2754184",
+      "chemical_name": "sesquiterpenoid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_26658",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "43007878",
+      "doi": "10.1080/10286020.2026.2754184",
+      "chemical_name": "prenylated and related xanthones",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_166966",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "43007878",
+      "doi": "10.1080/10286020.2026.2754184",
+      "chemical_name": "sesquiterpene",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_35189",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "43007878",
+      "doi": "10.1080/10286020.2026.2754184",
+      "chemical_name": "monoterpene",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_35187",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "42946094",
+      "doi": "10.1016/j.fitote.2026.107536",
+      "chemical_name": "secosterol-a",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_166812",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "42946094",
+      "doi": "10.1016/j.fitote.2026.107536",
+      "chemical_name": "monodictyochromone a",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_66396",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "43071926",
+      "doi": "10.1080/14786419.2026.2765381",
+      "chemical_name": "ethyl",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_62801",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "43071926",
+      "doi": "10.1080/14786419.2026.2765381",
+      "chemical_name": "acetate",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_30089",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "43071926",
+      "doi": "10.1080/14786419.2026.2765381",
+      "chemical_name": "lipopolysaccharide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16412",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "43071926",
+      "doi": "10.1080/14786419.2026.2765381",
+      "chemical_name": "nitric oxide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16480",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "43071926",
+      "doi": "10.1080/14786419.2026.2765381",
+      "chemical_name": "polyketide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_26188",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "43071926",
+      "doi": "10.1080/14786419.2026.2765381",
+      "chemical_name": "polyunsaturated fatty acid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_26208",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "43071926",
+      "doi": "10.1080/14786419.2026.2765381",
+      "chemical_name": "peptide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16670",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "42446772",
+      "doi": "10.1007/s12010-026-05821-8",
+      "chemical_name": "rotenone",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_28201",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "41135085",
+      "doi": "10.1080/14786419.2025.2575764",
+      "chemical_name": "sesquiterpenoid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_26658",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "41135085",
+      "doi": "10.1080/14786419.2025.2575764",
+      "chemical_name": "isopropyl methylphosphonofluoridate",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_75873",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "41135085",
+      "doi": "10.1080/14786419.2025.2575764",
+      "chemical_name": "methyl",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_29309",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "41135085",
+      "doi": "10.1080/14786419.2025.2575764",
+      "chemical_name": "dihydroxy mycolate",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_87706",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "41135085",
+      "doi": "10.1080/14786419.2025.2575764",
+      "chemical_name": "eudesmane",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_36522",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "42685542",
+      "doi": "10.1016/j.plaphy.2026.111694",
+      "chemical_name": "pectolinarin",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_156327",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "42617387",
+      "doi": "10.1016/j.plaphy.2026.111668",
+      "chemical_name": "brassinosteroid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_22921",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "42617387",
+      "doi": "10.1016/j.plaphy.2026.111668",
+      "chemical_name": "brassinolide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_28277",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "42617387",
+      "doi": "10.1016/j.plaphy.2026.111668",
+      "chemical_name": "lignin",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_6457",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "42617387",
+      "doi": "10.1016/j.plaphy.2026.111668",
+      "chemical_name": "brassinazole",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_73177",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "42542647",
+      "doi": "10.1007/s13205-026-04995-6",
+      "chemical_name": "etravirine",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_63589",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "42494279",
+      "doi": "10.1002/jssc.70494",
+      "chemical_name": "iridoid monoterpenoid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_50563",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "42494279",
+      "doi": "10.1002/jssc.70494",
+      "chemical_name": "lignan",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_25036",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "42494279",
+      "doi": "10.1002/jssc.70494",
+      "chemical_name": "sesquiterpenoid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_26658",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "42494279",
+      "doi": "10.1002/jssc.70494",
+      "chemical_name": "monoterpenoid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_25409",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "42494279",
+      "doi": "10.1002/jssc.70494",
+      "chemical_name": "polyunsaturated fatty acid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_26208",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "42494279",
+      "doi": "10.1002/jssc.70494",
+      "chemical_name": "metabolite",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_25212",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "42494279",
+      "doi": "10.1002/jssc.70494",
+      "chemical_name": "silicate ion",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_48123",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "42257573",
+      "doi": "10.1080/10286020.2026.2676941",
+      "chemical_name": "ancistrotanzanine b",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_65407",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "42257573",
+      "doi": "10.1080/10286020.2026.2676941",
+      "chemical_name": "camphoratin d",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_70303",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "42257573",
+      "doi": "10.1080/10286020.2026.2676941",
+      "chemical_name": "sesquiterpenoid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_26658",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "42257573",
+      "doi": "10.1080/10286020.2026.2676941",
+      "chemical_name": "leonuriside a",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_169679",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "42257573",
+      "doi": "10.1080/10286020.2026.2676941",
+      "chemical_name": "triptobenzene k",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_132482",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "42257573",
+      "doi": "10.1080/10286020.2026.2676941",
+      "chemical_name": "yanuthone l",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_133034",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "42257573",
+      "doi": "10.1080/10286020.2026.2676941",
+      "chemical_name": "tetrahydrofolyl glutamate",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_26908",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "42257565",
+      "doi": "10.1080/10286020.2026.2664044",
+      "chemical_name": "iridoid monoterpenoid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_50563",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "42257565",
+      "doi": "10.1080/10286020.2026.2664044",
+      "chemical_name": "acetyl",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_46887",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "42257565",
+      "doi": "10.1080/10286020.2026.2664044",
+      "chemical_name": "deoxy oligosaccharide derivative",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_63339",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "42257565",
+      "doi": "10.1080/10286020.2026.2664044",
+      "chemical_name": "loganic acid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_30632",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "42160836",
+      "doi": "10.1016/j.plaphy.2026.111401",
+      "chemical_name": "sesquiterpene",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_35189",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "42160836",
+      "doi": "10.1016/j.plaphy.2026.111401",
+      "chemical_name": "germacrene",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_36743",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "42160836",
+      "doi": "10.1016/j.plaphy.2026.111401",
+      "chemical_name": "cyclohexane",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_29005",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "42160836",
+      "doi": "10.1016/j.plaphy.2026.111401",
+      "chemical_name": "aristolane",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_35784",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "42160836",
+      "doi": "10.1016/j.plaphy.2026.111401",
+      "chemical_name": "alpha-cmbhc",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_193504",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "42160836",
+      "doi": "10.1016/j.plaphy.2026.111401",
+      "chemical_name": "aromatic annulene",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_33842",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "42160836",
+      "doi": "10.1016/j.plaphy.2026.111401",
+      "chemical_name": "amyloid-beta",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_64645",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "42160836",
+      "doi": "10.1016/j.plaphy.2026.111401",
+      "chemical_name": "alpha-neu5ac-(2->8)-neu5ac",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_62078",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "42160836",
+      "doi": "10.1016/j.plaphy.2026.111401",
+      "chemical_name": "sesquiterpenoid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_26658",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "42160836",
+      "doi": "10.1016/j.plaphy.2026.111401",
+      "chemical_name": "alcohol",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_30879",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "42160836",
+      "doi": "10.1016/j.plaphy.2026.111401",
+      "chemical_name": "pogostole",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_167356",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "42160836",
+      "doi": "10.1016/j.plaphy.2026.111401",
+      "chemical_name": "geranyl diphosphate",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_17211",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "42160836",
+      "doi": "10.1016/j.plaphy.2026.111401",
+      "chemical_name": "cinnamyl alcohol",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_17177",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "42160836",
+      "doi": "10.1016/j.plaphy.2026.111401",
+      "chemical_name": "linalool",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_17580",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "41886171",
+      "doi": "10.1007/s12010-026-05647-4",
+      "chemical_name": "sesquiterpene",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_35189",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "41886171",
+      "doi": "10.1007/s12010-026-05647-4",
+      "chemical_name": "macrocyclic lactone",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_63944",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "41886171",
+      "doi": "10.1007/s12010-026-05647-4",
+      "chemical_name": "tau-cadinol",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_138042",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "41886171",
+      "doi": "10.1007/s12010-026-05647-4",
+      "chemical_name": "patchoulane",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_167348",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "41886171",
+      "doi": "10.1007/s12010-026-05647-4",
+      "chemical_name": "alcohol",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_30879",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "41852677",
+      "doi": "10.3389/fnut.2026.1764021",
+      "chemical_name": "acid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_37527",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "41852677",
+      "doi": "10.3389/fnut.2026.1764021",
+      "chemical_name": "aromatic compound",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_33655",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "41852677",
+      "doi": "10.3389/fnut.2026.1764021",
+      "chemical_name": "phenyl n-(methylsulfonyl)imidoformate",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_53193",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "41852677",
+      "doi": "10.3389/fnut.2026.1764021",
+      "chemical_name": "carbopolycyclic compound",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_35294",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "41852677",
+      "doi": "10.3389/fnut.2026.1764021",
+      "chemical_name": "superoxide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_18421",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "41852677",
+      "doi": "10.3389/fnut.2026.1764021",
+      "chemical_name": "ascorbic acid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_22652",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "41699080",
+      "doi": "10.1038/s41598-026-39135-w",
+      "chemical_name": "dopamine",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_18243",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "41699080",
+      "doi": "10.1038/s41598-026-39135-w",
+      "chemical_name": "n(2)-(3-hydroxy-3-methylhexanoyl)-l-glutaminate",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_143556",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "41699080",
+      "doi": "10.1038/s41598-026-39135-w",
+      "chemical_name": "asteriidoside l",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_187210",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "41699080",
+      "doi": "10.1038/s41598-026-39135-w",
+      "chemical_name": "l-dopa",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_15765",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "41699080",
+      "doi": "10.1038/s41598-026-39135-w",
+      "chemical_name": "rotenone",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_28201",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "41699080",
+      "doi": "10.1038/s41598-026-39135-w",
+      "chemical_name": "benserazide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_64187",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "41699080",
+      "doi": "10.1038/s41598-026-39135-w",
+      "chemical_name": "haematoxylin",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_51686",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "41699080",
+      "doi": "10.1038/s41598-026-39135-w",
+      "chemical_name": "n-[(2r,3r,4r,5s,6r)-2-[[(2r,3r,4r,5r,6s)-5-acetamido-6-[(2r,3r,4s,5s,6r)-2-[(2r,3r,4r,5r,6s)-4,5-dihydroxy-2-(hydroxymethyl)-6-[(2r,3s,4r,5r,6r)-4,5,6-trihydroxy-2-(hydroxymethyl)oxan-3-yl]oxyoxan-3-yl]oxy-3,5-dihydroxy-6-(hydroxymethyl)oxan-4-yl]oxy-3-hydroxy-4-[(2r,3r,4s,5r,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxyoxan-2-yl]methoxy]-4,5-dihydroxy-6-(hydroxymethyl)oxan-3-yl]acetamide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_152189",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "41699080",
+      "doi": "10.1038/s41598-026-39135-w",
+      "chemical_name": "melevodopa",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_134880",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "41264969",
+      "doi": "10.1016/j.jpba.2025.117254",
+      "chemical_name": "melanin",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_89634",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "41264969",
+      "doi": "10.1016/j.jpba.2025.117254",
+      "chemical_name": "secosterol-a",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_166812",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "41264969",
+      "doi": "10.1016/j.jpba.2025.117254",
+      "chemical_name": "coriandrinonediol",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_191971",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "41602531",
+      "doi": "10.3389/fpls.2025.1718102",
+      "chemical_name": "sesquiterpenoid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_26658",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "41602531",
+      "doi": "10.3389/fpls.2025.1718102",
+      "chemical_name": "sesquiterpene",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_35189",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "41602531",
+      "doi": "10.3389/fpls.2025.1718102",
+      "chemical_name": "silicate ion",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_48123",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "41602531",
+      "doi": "10.3389/fpls.2025.1718102",
+      "chemical_name": "terpene glycoside",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_61777",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "41601970",
+      "doi": "10.3389/fphar.2025.1713452",
+      "chemical_name": "carbohydrate",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16646",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "41601970",
+      "doi": "10.3389/fphar.2025.1713452",
+      "chemical_name": "acarbose",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_2376",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "41601970",
+      "doi": "10.3389/fphar.2025.1713452",
+      "chemical_name": "punaglandin 3",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_169744",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "41601970",
+      "doi": "10.3389/fphar.2025.1713452",
+      "chemical_name": "kanzonol p",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_69097",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "41349259",
+      "doi": "10.1016/j.chroma.2025.466573",
+      "chemical_name": "sesquiterpenoid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_26658",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "41349259",
+      "doi": "10.1016/j.chroma.2025.466573",
+      "chemical_name": "sesquiterpene",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_35189",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "41349259",
+      "doi": "10.1016/j.chroma.2025.466573",
+      "chemical_name": "aristolodione",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_174938",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "41349259",
+      "doi": "10.1016/j.chroma.2025.466573",
+      "chemical_name": "triptobenzene h",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_132351",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "41342982",
+      "doi": "10.1007/s11655-025-4218-x",
+      "chemical_name": "cortisol",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_17650",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "41342982",
+      "doi": "10.1007/s11655-025-4218-x",
+      "chemical_name": "melanin",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_89634",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "41342982",
+      "doi": "10.1007/s11655-025-4218-x",
+      "chemical_name": "l-phenylalanine",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_17295",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "40609847",
+      "doi": "10.1016/j.phytochem.2025.114607",
+      "chemical_name": "sesquiterpenoid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_26658",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "40727810",
+      "doi": "10.1021/acsomega.5c00085",
+      "chemical_name": "monosaccharide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_35381",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "40727810",
+      "doi": "10.1021/acsomega.5c00085",
+      "chemical_name": "glucose",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_17234",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "40727810",
+      "doi": "10.1021/acsomega.5c00085",
+      "chemical_name": "arabinose",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_22599",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "40727810",
+      "doi": "10.1021/acsomega.5c00085",
+      "chemical_name": "galactose",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_28260",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "40727810",
+      "doi": "10.1021/acsomega.5c00085",
+      "chemical_name": "glucan",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_37163",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "40727810",
+      "doi": "10.1021/acsomega.5c00085",
+      "chemical_name": "alpha-d-glucan",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_22385",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "40364704",
+      "doi": "10.1096/fj.202500429R",
+      "chemical_name": "haematoxylin",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_51686",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "40054786",
+      "doi": "10.1016/j.bbagen.2025.130788",
+      "chemical_name": "mevalonate",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_25350",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "40054786",
+      "doi": "10.1016/j.bbagen.2025.130788",
+      "chemical_name": "hydroxyacetone phosphate",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_15362",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "40358168",
+      "doi": "10.3390/cells14090644",
+      "chemical_name": "ethyl",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_62801",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "40358168",
+      "doi": "10.3390/cells14090644",
+      "chemical_name": "acetate",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_30089",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "40358168",
+      "doi": "10.3390/cells14090644",
+      "chemical_name": "methyl",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_29309",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "40358168",
+      "doi": "10.3390/cells14090644",
+      "chemical_name": "phenyl n-(methylsulfonyl)imidoformate",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_53193",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "40358168",
+      "doi": "10.3390/cells14090644",
+      "chemical_name": "probenecid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_8426",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "40358168",
+      "doi": "10.3390/cells14090644",
+      "chemical_name": "lipopolysaccharide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16412",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "40358168",
+      "doi": "10.3390/cells14090644",
+      "chemical_name": "ethyl acetate",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_27750",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "40358168",
+      "doi": "10.3390/cells14090644",
+      "chemical_name": "n-[(2r,3r,4r,5s,6r)-2-[[(2r,3r,4r,5r,6s)-5-acetamido-6-[(2r,3r,4s,5s,6r)-2-[(2r,3r,4r,5r,6s)-4,5-dihydroxy-2-(hydroxymethyl)-6-[(2r,3s,4r,5r,6r)-4,5,6-trihydroxy-2-(hydroxymethyl)oxan-3-yl]oxyoxan-3-yl]oxy-3,5-dihydroxy-6-(hydroxymethyl)oxan-4-yl]oxy-3-hydroxy-4-[(2r,3r,4s,5r,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxyoxan-2-yl]methoxy]-4,5-dihydroxy-6-(hydroxymethyl)oxan-3-yl]acetamide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_152189",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "39929620",
+      "doi": "10.19540/j.cnki.cjcmm.20241011.102",
+      "chemical_name": "brassinolide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_28277",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "39929620",
+      "doi": "10.19540/j.cnki.cjcmm.20241011.102",
+      "chemical_name": "brassinosteroid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_22921",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "39929620",
+      "doi": "10.19540/j.cnki.cjcmm.20241011.102",
+      "chemical_name": "brassinazole",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_73177",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "39874651",
+      "doi": "10.1016/j.jaim.2024.101069",
+      "chemical_name": "estrogen",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_50114",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "39874651",
+      "doi": "10.1016/j.jaim.2024.101069",
+      "chemical_name": "progesterone",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_17026",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "39447789",
+      "doi": "10.1016/j.ijbiomac.2024.136806",
+      "chemical_name": "hydroperoxide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_35923",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "39766806",
+      "doi": "10.3390/genes15121539",
+      "chemical_name": "sesquiterpene",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_35189",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "39766806",
+      "doi": "10.3390/genes15121539",
+      "chemical_name": "terpene glycoside",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_61777",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "39074762",
+      "doi": "10.1016/j.phytochem.2024.114228",
+      "chemical_name": "pectolinarin",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_156327",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "39074762",
+      "doi": "10.1016/j.phytochem.2024.114228",
+      "chemical_name": "myricetin",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_18152",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "39303382",
+      "doi": "10.1016/j.jaim.2024.100956",
+      "chemical_name": "salt",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_24866",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "38785406",
+      "doi": "10.1096/fj.202400080R",
+      "chemical_name": "paclitaxel",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_45863",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "38785406",
+      "doi": "10.1096/fj.202400080R",
+      "chemical_name": "iridoid monoterpenoid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_50563",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "38785406",
+      "doi": "10.1096/fj.202400080R",
+      "chemical_name": "sophoroside",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_145470",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "38785406",
+      "doi": "10.1096/fj.202400080R",
+      "chemical_name": "patrinoside",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_7941",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "38522241",
+      "doi": "10.1016/j.biopha.2024.116448",
+      "chemical_name": "melevodopa",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_134880",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "38522241",
+      "doi": "10.1016/j.biopha.2024.116448",
+      "chemical_name": "haematoxylin",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_51686",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "38522241",
+      "doi": "10.1016/j.biopha.2024.116448",
+      "chemical_name": "rotenone",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_28201",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "38522241",
+      "doi": "10.1016/j.biopha.2024.116448",
+      "chemical_name": "5-methoxypodophyllotoxin",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_188507",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "38522241",
+      "doi": "10.1016/j.biopha.2024.116448",
+      "chemical_name": "dopamine",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_18243",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "38522241",
+      "doi": "10.1016/j.biopha.2024.116448",
+      "chemical_name": "palmitic acid, 4-hydroxybutyl ester",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_183298",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "38522241",
+      "doi": "10.1016/j.biopha.2024.116448",
+      "chemical_name": "homovanillic acid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_545959",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "38542316",
+      "doi": "10.3390/ijms25063342",
+      "chemical_name": "methoxy mycolate",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_87709",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "38542316",
+      "doi": "10.3390/ijms25063342",
+      "chemical_name": "acid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_37527",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "38542316",
+      "doi": "10.3390/ijms25063342",
+      "chemical_name": "hydroxyl",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_29191",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "38542316",
+      "doi": "10.3390/ijms25063342",
+      "chemical_name": "methyl phenylglyoxalate",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_84256",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "38542316",
+      "doi": "10.3390/ijms25063342",
+      "chemical_name": "polymethylene polyphenyl isocyanate",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_82567",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "38542316",
+      "doi": "10.3390/ijms25063342",
+      "chemical_name": "decane",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_41808",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "38542316",
+      "doi": "10.3390/ijms25063342",
+      "chemical_name": "ethyl",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_62801",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "38542316",
+      "doi": "10.3390/ijms25063342",
+      "chemical_name": "n-[(2r,3r,4r,5s,6r)-2-[[(2r,3r,4r,5r,6s)-5-acetamido-6-[(2r,3r,4s,5s,6r)-2-[(2r,3r,4r,5r,6s)-4,5-dihydroxy-2-(hydroxymethyl)-6-[(2r,3s,4r,5r,6r)-4,5,6-trihydroxy-2-(hydroxymethyl)oxan-3-yl]oxyoxan-3-yl]oxy-3,5-dihydroxy-6-(hydroxymethyl)oxan-4-yl]oxy-3-hydroxy-4-[(2r,3r,4s,5r,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxyoxan-2-yl]methoxy]-4,5-dihydroxy-6-(hydroxymethyl)oxan-3-yl]acetamide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_152189",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "38542316",
+      "doi": "10.3390/ijms25063342",
+      "chemical_name": "carboxylic acid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_33575",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "38542316",
+      "doi": "10.3390/ijms25063342",
+      "chemical_name": "methyl",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_29309",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "38552438",
+      "doi": "10.1016/j.jaim.2024.100900",
+      "chemical_name": "dichloromethane",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_15767",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "38552438",
+      "doi": "10.1016/j.jaim.2024.100900",
+      "chemical_name": "chlorocyclohexane",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_39154",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "38552438",
+      "doi": "10.1016/j.jaim.2024.100900",
+      "chemical_name": "phytoceramides",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_84403",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "37559448",
+      "doi": "10.1080/13880209.2023.2244176",
+      "chemical_name": "rotenone",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_28201",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "37559448",
+      "doi": "10.1080/13880209.2023.2244176",
+      "chemical_name": "melevodopa",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_134880",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "37780989",
+      "doi": "10.3389/fchem.2023.1260165",
+      "chemical_name": "pectin",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_17309",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "37780989",
+      "doi": "10.3389/fchem.2023.1260165",
+      "chemical_name": "carboxymethylcellulose",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_85146",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "37780989",
+      "doi": "10.3389/fchem.2023.1260165",
+      "chemical_name": "gellan gum",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_85248",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "37780989",
+      "doi": "10.3389/fchem.2023.1260165",
+      "chemical_name": "isoscoparin 2''-o-ferulate",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_168547",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "37780989",
+      "doi": "10.3389/fchem.2023.1260165",
+      "chemical_name": "octacosanoic acid methyl ester",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_192290",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "37780989",
+      "doi": "10.3389/fchem.2023.1260165",
+      "chemical_name": "hydroxyl",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_29191",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "37780989",
+      "doi": "10.3389/fchem.2023.1260165",
+      "chemical_name": "amide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_32988",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "37780989",
+      "doi": "10.3389/fchem.2023.1260165",
+      "chemical_name": "methyl ester",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_25248",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "37780989",
+      "doi": "10.3389/fchem.2023.1260165",
+      "chemical_name": "decanoic acid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_30813",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "37780989",
+      "doi": "10.3389/fchem.2023.1260165",
+      "chemical_name": "methyl",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_29309",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "37780989",
+      "doi": "10.3389/fchem.2023.1260165",
+      "chemical_name": "hexadecanoic acid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_15756",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "37780989",
+      "doi": "10.3389/fchem.2023.1260165",
+      "chemical_name": "ethyl ester",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_23990",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "37780989",
+      "doi": "10.3389/fchem.2023.1260165",
+      "chemical_name": "ethyl",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_62801",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "37780989",
+      "doi": "10.3389/fchem.2023.1260165",
+      "chemical_name": "nanofibrillar cellulose",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_133349",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "37780989",
+      "doi": "10.3389/fchem.2023.1260165",
+      "chemical_name": "glycine amide residue",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_145906",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "37780989",
+      "doi": "10.3389/fchem.2023.1260165",
+      "chemical_name": "methyl cellulose",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_53448",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "37513256",
+      "doi": "10.3390/molecules28145382",
+      "chemical_name": "secosterol-a",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_166812",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "37513256",
+      "doi": "10.3390/molecules28145382",
+      "chemical_name": "coriandrinonediol",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_191971",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "37513256",
+      "doi": "10.3390/molecules28145382",
+      "chemical_name": "isopropyl methylphosphonofluoridate",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_75873",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "37513256",
+      "doi": "10.3390/molecules28145382",
+      "chemical_name": "keto mycolate",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_87711",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "37513256",
+      "doi": "10.3390/molecules28145382",
+      "chemical_name": "enol",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_33823",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "37513256",
+      "doi": "10.3390/molecules28145382",
+      "chemical_name": "monodictyochromone a",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_66396",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "37513256",
+      "doi": "10.3390/molecules28145382",
+      "chemical_name": "hydroperoxyl",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_25935",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "37513256",
+      "doi": "10.3390/molecules28145382",
+      "chemical_name": "yanuthone l",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_133034",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "37513256",
+      "doi": "10.3390/molecules28145382",
+      "chemical_name": "nebrosteroid m",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_166795",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "37513256",
+      "doi": "10.3390/molecules28145382",
+      "chemical_name": "phytochelatin 2",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_64744",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "36813245",
+      "doi": "10.1016/j.jep.2023.116280",
+      "chemical_name": "lithium",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_33298",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "36813245",
+      "doi": "10.1016/j.jep.2023.116280",
+      "chemical_name": "pilocarpine",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_39462",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "35962465",
+      "doi": "10.1111/cbdd.14127",
+      "chemical_name": "dichloroacetate",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_28240",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "34854369",
+      "doi": "10.1080/07391102.2021.2005681",
+      "chemical_name": "coumarins",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_23403",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "36084676",
+      "doi": "10.1016/j.envres.2022.114257",
+      "chemical_name": "chromium oxide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_48235",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "36523614",
+      "doi": "10.3389/fpls.2022.1041321",
+      "chemical_name": "sesquiterpenoid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_26658",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "36523614",
+      "doi": "10.3389/fpls.2022.1041321",
+      "chemical_name": "aromatic compound",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_33655",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "36523614",
+      "doi": "10.3389/fpls.2022.1041321",
+      "chemical_name": "trigonelloside c",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_9718",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "36523614",
+      "doi": "10.3389/fpls.2022.1041321",
+      "chemical_name": "trans-resveratrol 4'-o-glucuronide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_175992",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "36364317",
+      "doi": "10.3390/molecules27217490",
+      "chemical_name": "n-[(2r,3r,4r,5s,6r)-2-[[(2r,3r,4r,5r,6s)-5-acetamido-6-[(2r,3r,4s,5s,6r)-2-[(2r,3r,4r,5r,6s)-4,5-dihydroxy-2-(hydroxymethyl)-6-[(2r,3s,4r,5r,6r)-4,5,6-trihydroxy-2-(hydroxymethyl)oxan-3-yl]oxyoxan-3-yl]oxy-3,5-dihydroxy-6-(hydroxymethyl)oxan-4-yl]oxy-3-hydroxy-4-[(2r,3r,4s,5r,6r)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxyoxan-2-yl]methoxy]-4,5-dihydroxy-6-(hydroxymethyl)oxan-3-yl]acetamide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_152189",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "36388547",
+      "doi": "10.3389/fpls.2022.987986",
+      "chemical_name": "sesquiterpene",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_35189",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "36388547",
+      "doi": "10.3389/fpls.2022.987986",
+      "chemical_name": "ergosterol",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16933",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "36388547",
+      "doi": "10.3389/fpls.2022.987986",
+      "chemical_name": "acetylcholine",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_15355",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "35973611",
+      "doi": "10.1016/j.phytochem.2022.113375",
+      "chemical_name": "iridoid monoterpenoid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_50563",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "35973611",
+      "doi": "10.1016/j.phytochem.2022.113375",
+      "chemical_name": "patrinoside",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_7941",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "36296442",
+      "doi": "10.3390/molecules27206849",
+      "chemical_name": "gemcitabine",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_175901",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "36296442",
+      "doi": "10.3390/molecules27206849",
+      "chemical_name": "exiguaflavanone l",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_185924",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "36296442",
+      "doi": "10.3390/molecules27206849",
+      "chemical_name": "sesquiterpenoid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_26658",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "36290684",
+      "doi": "10.3390/antiox11101962",
+      "chemical_name": "diethylcarbamazine citrate",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_4528",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "36290684",
+      "doi": "10.3390/antiox11101962",
+      "chemical_name": "phytosterols",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_26125",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "36290684",
+      "doi": "10.3390/antiox11101962",
+      "chemical_name": "phytochelatin 2",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_64744",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "36290684",
+      "doi": "10.3390/antiox11101962",
+      "chemical_name": "chlorophyll a",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_18230",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "36290684",
+      "doi": "10.3390/antiox11101962",
+      "chemical_name": "phenol",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_15882",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "35892288",
+      "doi": "10.1002/cmdc.202200300",
+      "chemical_name": "coumarin",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_28794",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "35892288",
+      "doi": "10.1002/cmdc.202200300",
+      "chemical_name": "donepezil",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_53289",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "35892288",
+      "doi": "10.1002/cmdc.202200300",
+      "chemical_name": "coumarins",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_23403",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "35892288",
+      "doi": "10.1002/cmdc.202200300",
+      "chemical_name": "acetyl",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_46887",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "35892288",
+      "doi": "10.1002/cmdc.202200300",
+      "chemical_name": "hydroxycoumarin",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_37912",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "35892288",
+      "doi": "10.1002/cmdc.202200300",
+      "chemical_name": "chloromethyl thiocyanate",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_192414",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "35892288",
+      "doi": "10.1002/cmdc.202200300",
+      "chemical_name": "chalcone",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_27618",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "36037596",
+      "doi": "10.1016/j.ultsonch.2022.106133",
+      "chemical_name": "glutathione",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16856",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "36037596",
+      "doi": "10.1016/j.ultsonch.2022.106133",
+      "chemical_name": "acetylcholine",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_15355",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "36037596",
+      "doi": "10.1016/j.ultsonch.2022.106133",
+      "chemical_name": "ester",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_35701",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "35738117",
+      "doi": "10.1016/j.phymed.2022.154257",
+      "chemical_name": "aristolodione",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_174938",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "35738117",
+      "doi": "10.1016/j.phymed.2022.154257",
+      "chemical_name": "ethyl",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_62801",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "35738117",
+      "doi": "10.1016/j.phymed.2022.154257",
+      "chemical_name": "acetate",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_30089",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "35738117",
+      "doi": "10.1016/j.phymed.2022.154257",
+      "chemical_name": "triptobenzene h",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_132351",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "35738117",
+      "doi": "10.1016/j.phymed.2022.154257",
+      "chemical_name": "tolbutamide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_27999",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "35561851",
+      "doi": "10.1016/j.phytochem.2022.113228",
+      "chemical_name": "aristolane",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_35784",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "35561851",
+      "doi": "10.1016/j.phytochem.2022.113228",
+      "chemical_name": "2,3,4,5,6,7-hexahydroxyheptanoic acid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_192118",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "35561851",
+      "doi": "10.1016/j.phytochem.2022.113228",
+      "chemical_name": "triptobenzene k",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_132482",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "35561851",
+      "doi": "10.1016/j.phytochem.2022.113228",
+      "chemical_name": "epoxide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_32955",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "35561851",
+      "doi": "10.1016/j.phytochem.2022.113228",
+      "chemical_name": "sesquiterpene",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_35189",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "35561851",
+      "doi": "10.1016/j.phytochem.2022.113228",
+      "chemical_name": "withaperuvin f",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_176194",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "35561851",
+      "doi": "10.1016/j.phytochem.2022.113228",
+      "chemical_name": "hydroxy steroid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_35350",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "35561851",
+      "doi": "10.1016/j.phytochem.2022.113228",
+      "chemical_name": "5beta-1,3,7(11)-eudesmatrien-8-one",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_169152",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "35561851",
+      "doi": "10.1016/j.phytochem.2022.113228",
+      "chemical_name": "isovaltrate",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_80745",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "35561851",
+      "doi": "10.1016/j.phytochem.2022.113228",
+      "chemical_name": "vanadium monoxide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_30044",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "35268839",
+      "doi": "10.3390/molecules27051735",
+      "chemical_name": "dimethyl ethynylboronate",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_50983",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "35268839",
+      "doi": "10.3390/molecules27051735",
+      "chemical_name": "ether",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_25698",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "35268839",
+      "doi": "10.3390/molecules27051735",
+      "chemical_name": "potassium",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_26217",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "35268839",
+      "doi": "10.3390/molecules27051735",
+      "chemical_name": "sodium",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_26712",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "35178995",
+      "doi": "10.19540/j.cnki.cjcmm.20210922.701",
+      "chemical_name": "melevodopa",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_134880",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "35178995",
+      "doi": "10.19540/j.cnki.cjcmm.20210922.701",
+      "chemical_name": "rotenone",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_28201",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "33326231",
+      "doi": "10.1021/acs.joc.0c02446",
+      "chemical_name": "sesquiterpene lactone",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_37667",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "33326231",
+      "doi": "10.1021/acs.joc.0c02446",
+      "chemical_name": "sesquiterpenoid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_26658",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "33326231",
+      "doi": "10.1021/acs.joc.0c02446",
+      "chemical_name": "acetate",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_30089",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "33326231",
+      "doi": "10.1021/acs.joc.0c02446",
+      "chemical_name": "cyclopropane",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_30365",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "34426745",
+      "doi": "10.1155/2021/6686965",
+      "chemical_name": "dopamine",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_18243",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "33976703",
+      "doi": "10.1155/2021/5901653",
+      "chemical_name": "secosterol-a",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_166812",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "33976703",
+      "doi": "10.1155/2021/5901653",
+      "chemical_name": "lipopolysaccharide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16412",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "33976703",
+      "doi": "10.1155/2021/5901653",
+      "chemical_name": "nitric oxide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16480",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "33976703",
+      "doi": "10.1155/2021/5901653",
+      "chemical_name": "prostaglandins e",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_26338",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "33976703",
+      "doi": "10.1155/2021/5901653",
+      "chemical_name": "monodictyochromone a",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_66396",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "33976703",
+      "doi": "10.1155/2021/5901653",
+      "chemical_name": "prostaglandin e2",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_15551",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "33220358",
+      "doi": "10.1016/j.jep.2020.113601",
+      "chemical_name": "secosterol-a",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_166812",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "33220358",
+      "doi": "10.1016/j.jep.2020.113601",
+      "chemical_name": "fluoxetine",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_5118",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "33220358",
+      "doi": "10.1016/j.jep.2020.113601",
+      "chemical_name": "panaquinquecol 7",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_169056",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "33220358",
+      "doi": "10.1016/j.jep.2020.113601",
+      "chemical_name": "aurantricholide b",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_174228",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "33220358",
+      "doi": "10.1016/j.jep.2020.113601",
+      "chemical_name": "tanariflavanone b",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_66189",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "33220358",
+      "doi": "10.1016/j.jep.2020.113601",
+      "chemical_name": "coriandrinonediol",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_191971",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "33220358",
+      "doi": "10.1016/j.jep.2020.113601",
+      "chemical_name": "leonuriside a",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_169679",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "33220358",
+      "doi": "10.1016/j.jep.2020.113601",
+      "chemical_name": "triptobenzene h",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_132351",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "33220358",
+      "doi": "10.1016/j.jep.2020.113601",
+      "chemical_name": "aristolodione",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_174938",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "33220358",
+      "doi": "10.1016/j.jep.2020.113601",
+      "chemical_name": "aristolane",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_35784",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "33220358",
+      "doi": "10.1016/j.jep.2020.113601",
+      "chemical_name": "minutissamide a",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_69901",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "33220358",
+      "doi": "10.1016/j.jep.2020.113601",
+      "chemical_name": "deoxy oligosaccharide derivative",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_63339",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "33220358",
+      "doi": "10.1016/j.jep.2020.113601",
+      "chemical_name": "loganic acid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_30632",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "33220358",
+      "doi": "10.1016/j.jep.2020.113601",
+      "chemical_name": "16(s)-glutathionyl-17(r)-hydroxy-(4z,7z,10,12,14,19z)-docosahexaenoic acid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_140262",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "33220358",
+      "doi": "10.1016/j.jep.2020.113601",
+      "chemical_name": "acetate",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_30089",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "33236160",
+      "doi": "10.3892/mmr.2020.11720",
+      "chemical_name": "lipopolysaccharide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16412",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "33236160",
+      "doi": "10.3892/mmr.2020.11720",
+      "chemical_name": "nitric oxide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16480",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "33236160",
+      "doi": "10.3892/mmr.2020.11720",
+      "chemical_name": "prostaglandin e2",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_15551",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "32615837",
+      "doi": "10.1080/13880209.2020.1784236",
+      "chemical_name": "starch",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_28017",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "32615837",
+      "doi": "10.1080/13880209.2020.1784236",
+      "chemical_name": "lactose",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_17716",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "33203171",
+      "doi": "10.3390/plants9111579",
+      "chemical_name": "doxorubicin",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_28748",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "33203171",
+      "doi": "10.3390/plants9111579",
+      "chemical_name": "desferrioxamine",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_50453",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "33203171",
+      "doi": "10.3390/plants9111579",
+      "chemical_name": "hydroxyl",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_29191",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "33203171",
+      "doi": "10.3390/plants9111579",
+      "chemical_name": "ethyl",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_62801",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "33203171",
+      "doi": "10.3390/plants9111579",
+      "chemical_name": "acetyl-2'-(5''-phosphoribosyl)-3'-dephospho-coa",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_65343",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "33203171",
+      "doi": "10.3390/plants9111579",
+      "chemical_name": "methyl",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_29309",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "33203171",
+      "doi": "10.3390/plants9111579",
+      "chemical_name": "glutarylglycine",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_165861",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "33057076",
+      "doi": "10.1038/s41598-020-74049-1",
+      "chemical_name": "phytosterols",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_26125",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "33057076",
+      "doi": "10.1038/s41598-020-74049-1",
+      "chemical_name": "gallic acid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_30778",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "33057076",
+      "doi": "10.1038/s41598-020-74049-1",
+      "chemical_name": "cinnamic acid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_27386",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "33057076",
+      "doi": "10.1038/s41598-020-74049-1",
+      "chemical_name": "p-chloromercuribenzenesulfonic acid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_33206",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "35813358",
+      "doi": "10.4103/ayu.AYU_251_20",
+      "chemical_name": "pentobarbital",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_7983",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "35813358",
+      "doi": "10.4103/ayu.AYU_251_20",
+      "chemical_name": "diazepam",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_49575",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "32764268",
+      "doi": "10.3390/plants9080994",
+      "chemical_name": "sesquiterpene",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_35189",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "32764268",
+      "doi": "10.3390/plants9080994",
+      "chemical_name": "monoterpene",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_35187",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "32764268",
+      "doi": "10.3390/plants9080994",
+      "chemical_name": "dihydroconiferyl aldehyde",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_165228",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "32764268",
+      "doi": "10.3390/plants9080994",
+      "chemical_name": "benzaldehydes",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_22698",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "32764268",
+      "doi": "10.3390/plants9080994",
+      "chemical_name": "chlorinated naphthalene",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_156062",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "32764268",
+      "doi": "10.3390/plants9080994",
+      "chemical_name": "panaquinquecol 5",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_173566",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "31542607",
+      "doi": "10.1016/j.molimm.2019.09.002",
+      "chemical_name": "hydroxysugiresinol",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_53646",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "35527903",
+      "doi": "10.1039/c9ra04485j",
+      "chemical_name": "iridoid monoterpenoid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_50563",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "35527903",
+      "doi": "10.1039/c9ra04485j",
+      "chemical_name": "monodictyochromone a",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_66396",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "31141964",
+      "doi": "10.3390/molecules24112037",
+      "chemical_name": "monodictyochromone a",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_66396",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "31141964",
+      "doi": "10.3390/molecules24112037",
+      "chemical_name": "secosterol-a",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_166812",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "31141964",
+      "doi": "10.3390/molecules24112037",
+      "chemical_name": "sildenafil",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_9139",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "31141964",
+      "doi": "10.3390/molecules24112037",
+      "chemical_name": "acetonitrile",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_38472",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "31141964",
+      "doi": "10.3390/molecules24112037",
+      "chemical_name": "formic acid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_30751",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "30668444",
+      "doi": "10.1016/j.phymed.2018.08.010",
+      "chemical_name": "galanthamine",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_42944",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "30668444",
+      "doi": "10.1016/j.phymed.2018.08.010",
+      "chemical_name": "acarbose",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_2376",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "30668444",
+      "doi": "10.1016/j.phymed.2018.08.010",
+      "chemical_name": "captopril",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_3380",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "30668444",
+      "doi": "10.1016/j.phymed.2018.08.010",
+      "chemical_name": "kojic acid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_43572",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "30668444",
+      "doi": "10.1016/j.phymed.2018.08.010",
+      "chemical_name": "ferulic acids",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_24031",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "30863446",
+      "doi": "10.1155/2019/8272850",
+      "chemical_name": "testosterone",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_17347",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "30863446",
+      "doi": "10.1155/2019/8272850",
+      "chemical_name": "propionate",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_17272",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "30863446",
+      "doi": "10.1155/2019/8272850",
+      "chemical_name": "glucose",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_17234",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "30863446",
+      "doi": "10.1155/2019/8272850",
+      "chemical_name": "androgen",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_50113",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "30352266",
+      "doi": "10.1016/j.micpath.2018.10.024",
+      "chemical_name": "silver",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_33964",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "30168019",
+      "doi": "10.1007/s12640-018-9951-x",
+      "chemical_name": "secosterol-a",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_166812",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "30168019",
+      "doi": "10.1007/s12640-018-9951-x",
+      "chemical_name": "tanariflavanone b",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_66189",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "30168019",
+      "doi": "10.1007/s12640-018-9951-x",
+      "chemical_name": "nitric oxide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16480",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "30168019",
+      "doi": "10.1007/s12640-018-9951-x",
+      "chemical_name": "prostaglandins e",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_26338",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "30168019",
+      "doi": "10.1007/s12640-018-9951-x",
+      "chemical_name": "lipopolysaccharide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16412",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "30168019",
+      "doi": "10.1007/s12640-018-9951-x",
+      "chemical_name": "monodictyochromone a",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_66396",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "30168019",
+      "doi": "10.1007/s12640-018-9951-x",
+      "chemical_name": "serine",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_17822",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "30391729",
+      "doi": "10.1016/j.jchromb.2018.10.003",
+      "chemical_name": "coriandrinonediol",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_191971",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "30391729",
+      "doi": "10.1016/j.jchromb.2018.10.003",
+      "chemical_name": "sesquiterpene",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_35189",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "30391729",
+      "doi": "10.1016/j.jchromb.2018.10.003",
+      "chemical_name": "acetonitrile",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_38472",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "30391729",
+      "doi": "10.1016/j.jchromb.2018.10.003",
+      "chemical_name": "formic acid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_30751",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "30092385",
+      "doi": "10.1016/j.bioorg.2018.07.030",
+      "chemical_name": "trigonelloside c",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_9718",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "30092385",
+      "doi": "10.1016/j.bioorg.2018.07.030",
+      "chemical_name": "erythronolide a",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_48848",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "30092385",
+      "doi": "10.1016/j.bioorg.2018.07.030",
+      "chemical_name": "withaperuvin f",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_176194",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "30092385",
+      "doi": "10.1016/j.bioorg.2018.07.030",
+      "chemical_name": "sesquiterpenoid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_26658",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "30092385",
+      "doi": "10.1016/j.bioorg.2018.07.030",
+      "chemical_name": "chalcone",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_27618",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "30092385",
+      "doi": "10.1016/j.bioorg.2018.07.030",
+      "chemical_name": "flavonol",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_5078",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "30092385",
+      "doi": "10.1016/j.bioorg.2018.07.030",
+      "chemical_name": "aristolodione",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_174938",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "30092385",
+      "doi": "10.1016/j.bioorg.2018.07.030",
+      "chemical_name": "dihydroxyfumitremorgin c",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_175299",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "29934858",
+      "doi": "10.1007/s11011-018-0261-z",
+      "chemical_name": "diazepam",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_49575",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "29934858",
+      "doi": "10.1007/s11011-018-0261-z",
+      "chemical_name": "monoamine",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_63534",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "29934858",
+      "doi": "10.1007/s11011-018-0261-z",
+      "chemical_name": "flumazenil",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_5103",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "29934858",
+      "doi": "10.1007/s11011-018-0261-z",
+      "chemical_name": "benzodiazepine",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_22720",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "29934858",
+      "doi": "10.1007/s11011-018-0261-z",
+      "chemical_name": "picrotoxin",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_134126",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "29934858",
+      "doi": "10.1007/s11011-018-0261-z",
+      "chemical_name": "technetium",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_33353",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "29934858",
+      "doi": "10.1007/s11011-018-0261-z",
+      "chemical_name": "hydroxyl",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_29191",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "30227591",
+      "doi": "10.3390/molecules23092367",
+      "chemical_name": "sesquiterpenoid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_26658",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "30227591",
+      "doi": "10.3390/molecules23092367",
+      "chemical_name": "lipopolysaccharide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16412",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "30227591",
+      "doi": "10.3390/molecules23092367",
+      "chemical_name": "nitric oxide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16480",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "30227591",
+      "doi": "10.3390/molecules23092367",
+      "chemical_name": "yanuthone l",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_133034",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "30227591",
+      "doi": "10.3390/molecules23092367",
+      "chemical_name": "alvaradoin m",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_65398",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "30227591",
+      "doi": "10.3390/molecules23092367",
+      "chemical_name": "globosuxanthone d",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_68715",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "30227591",
+      "doi": "10.3390/molecules23092367",
+      "chemical_name": "momordicoside g",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_176261",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "30227591",
+      "doi": "10.3390/molecules23092367",
+      "chemical_name": "monodictyochromone a",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_66396",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "30227591",
+      "doi": "10.3390/molecules23092367",
+      "chemical_name": "dehydroxychlorofusarielin b",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_188767",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "30227591",
+      "doi": "10.3390/molecules23092367",
+      "chemical_name": "prostaglandins e",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_26338",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "30227591",
+      "doi": "10.3390/molecules23092367",
+      "chemical_name": "phytochelatin 2",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_64744",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "30227591",
+      "doi": "10.3390/molecules23092367",
+      "chemical_name": "methoxy mycolate",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_87709",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "30227591",
+      "doi": "10.3390/molecules23092367",
+      "chemical_name": "plakortolide n",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_68411",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "29616391",
+      "doi": "10.1007/s10753-018-0768-9",
+      "chemical_name": "sesquiterpene",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_35189",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "29616391",
+      "doi": "10.1007/s10753-018-0768-9",
+      "chemical_name": "lipopolysaccharide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16412",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "29616391",
+      "doi": "10.1007/s10753-018-0768-9",
+      "chemical_name": "norcaesalpinin e",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_65545",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "29616391",
+      "doi": "10.1007/s10753-018-0768-9",
+      "chemical_name": "aurantricholide b",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_174228",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "29616391",
+      "doi": "10.1007/s10753-018-0768-9",
+      "chemical_name": "nitric oxide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16480",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "29616391",
+      "doi": "10.1007/s10753-018-0768-9",
+      "chemical_name": "prostaglandins e",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_26338",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "29616391",
+      "doi": "10.1007/s10753-018-0768-9",
+      "chemical_name": "globulin type",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_166899",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "29544214",
+      "doi": "10.1016/j.phytochem.2018.03.002",
+      "chemical_name": "sesquiterpenoid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_26658",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "29544214",
+      "doi": "10.1016/j.phytochem.2018.03.002",
+      "chemical_name": "aristolane",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_35784",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "29544214",
+      "doi": "10.1016/j.phytochem.2018.03.002",
+      "chemical_name": "pyran",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_35594",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "29544214",
+      "doi": "10.1016/j.phytochem.2018.03.002",
+      "chemical_name": "furan",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_35559",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "29544214",
+      "doi": "10.1016/j.phytochem.2018.03.002",
+      "chemical_name": "citrusoside d",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_70472",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "29202512",
+      "doi": "10.1055/s-0043-123655",
+      "chemical_name": "secosterol-a",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_166812",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "29202512",
+      "doi": "10.1055/s-0043-123655",
+      "chemical_name": "triptobenzene h",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_132351",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "29202512",
+      "doi": "10.1055/s-0043-123655",
+      "chemical_name": "aristolodione",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_174938",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "29630449",
+      "doi": "10.1089/jmf.2017.4015",
+      "chemical_name": "glucose",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_17234",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "29630449",
+      "doi": "10.1089/jmf.2017.4015",
+      "chemical_name": "rosiglitazone",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_50122",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "29398668",
+      "doi": "10.1248/bpb.b17-00750",
+      "chemical_name": "nitric oxide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16480",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "29221883",
+      "doi": "10.1016/j.bmcl.2017.11.041",
+      "chemical_name": "sesquiterpenoid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_26658",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "29221883",
+      "doi": "10.1016/j.bmcl.2017.11.041",
+      "chemical_name": "pyranonigrin j",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_133781",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "29221883",
+      "doi": "10.1016/j.bmcl.2017.11.041",
+      "chemical_name": "triptobenzene k",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_132482",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "29221883",
+      "doi": "10.1016/j.bmcl.2017.11.041",
+      "chemical_name": "lipopolysaccharide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16412",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "29221883",
+      "doi": "10.1016/j.bmcl.2017.11.041",
+      "chemical_name": "nitric oxide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16480",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "29221883",
+      "doi": "10.1016/j.bmcl.2017.11.041",
+      "chemical_name": "monodictyochromone a",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_66396",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "29221883",
+      "doi": "10.1016/j.bmcl.2017.11.041",
+      "chemical_name": "tanariflavanone b",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_66189",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "29221883",
+      "doi": "10.1016/j.bmcl.2017.11.041",
+      "chemical_name": "prostaglandins e",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_26338",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "28728067",
+      "doi": "10.1016/j.jpba.2017.06.041",
+      "chemical_name": "sesquiterpene",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_35189",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "28728067",
+      "doi": "10.1016/j.jpba.2017.06.041",
+      "chemical_name": "secosterol-a",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_166812",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "28728067",
+      "doi": "10.1016/j.jpba.2017.06.041",
+      "chemical_name": "coriandrinonediol",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_191971",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "28728067",
+      "doi": "10.1016/j.jpba.2017.06.041",
+      "chemical_name": "formic acid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_30751",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "28728067",
+      "doi": "10.1016/j.jpba.2017.06.041",
+      "chemical_name": "acetonitrile",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_38472",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "28851456",
+      "doi": "10.1186/s40199-017-0185-x",
+      "chemical_name": "aloin",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_73222",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "28979324",
+      "doi": "10.1155/2013/142517.",
+      "chemical_name": "carbopolycyclic compound",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_35294",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "28979324",
+      "doi": "10.1155/2013/142517.",
+      "chemical_name": "glutathione",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16856",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "28979324",
+      "doi": "10.1155/2013/142517.",
+      "chemical_name": "gallic acid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_30778",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "28979324",
+      "doi": "10.1155/2013/142517.",
+      "chemical_name": "glycyrrhizinic acid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_15939",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "28979324",
+      "doi": "10.1155/2013/142517.",
+      "chemical_name": "terpene glycoside",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_61777",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "28979324",
+      "doi": "10.1155/2013/142517.",
+      "chemical_name": "diterpene glycoside",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_71939",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "28979324",
+      "doi": "10.1155/2013/142517.",
+      "chemical_name": "phenol",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_15882",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "28216878",
+      "doi": "10.4103/0973-1296.197645",
+      "chemical_name": "trypan blue",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_78897",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "28216878",
+      "doi": "10.4103/0973-1296.197645",
+      "chemical_name": "bromide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_15858",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "27408493",
+      "doi": "10.1016/j.jor.2016.04.002",
+      "chemical_name": "methyl methacrylate",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_34840",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "27408493",
+      "doi": "10.1016/j.jor.2016.04.002",
+      "chemical_name": "methacrylate",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_25218",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "27408493",
+      "doi": "10.1016/j.jor.2016.04.002",
+      "chemical_name": "methyl",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_29309",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "27426508",
+      "doi": "10.1016/j.jep.2016.07.043",
+      "chemical_name": "creatinine",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16737",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "27426508",
+      "doi": "10.1016/j.jep.2016.07.043",
+      "chemical_name": "glutathione",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16856",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "28241130",
+      "doi": "10.1159/000454985",
+      "chemical_name": "ketamine",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_6121",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "28241130",
+      "doi": "10.1159/000454985",
+      "chemical_name": "dopamine",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_18243",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "28241130",
+      "doi": "10.1159/000454985",
+      "chemical_name": "tetrahydrofolyl glutamate",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_26908",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "26371857",
+      "doi": "10.1016/j.intimp.2015.09.002",
+      "chemical_name": "nitric oxide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16480",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "26371857",
+      "doi": "10.1016/j.intimp.2015.09.002",
+      "chemical_name": "prostaglandin e2",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_15551",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "26681882",
+      "doi": "10.4103/0975-7406.168025",
+      "chemical_name": "metal",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_33521",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "26681882",
+      "doi": "10.4103/0975-7406.168025",
+      "chemical_name": "fumonisin",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_38224",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "26798180",
+      "doi": "10.4103/0250-474x.169029",
+      "chemical_name": "alcohol",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_30879",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "26798180",
+      "doi": "10.4103/0250-474x.169029",
+      "chemical_name": "reserpine",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_28487",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "26798180",
+      "doi": "10.4103/0250-474x.169029",
+      "chemical_name": "polyaniline polymer",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_61474",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "26798180",
+      "doi": "10.4103/0250-474x.169029",
+      "chemical_name": "starch",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_28017",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "25919204",
+      "doi": "10.1089/met.2014.0136",
+      "chemical_name": "estradiol valerate",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_31561",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "26197553",
+      "doi": "",
+      "chemical_name": "minabeolide 4",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_67568",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "26197553",
+      "doi": "",
+      "chemical_name": "furanodiene",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_80824",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "26197553",
+      "doi": "",
+      "chemical_name": "cimifoetiside a",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_65632",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "26197553",
+      "doi": "",
+      "chemical_name": "acid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_37527",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "26785345",
+      "doi": "10.3390/antiox4010185",
+      "chemical_name": "gallic acid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_30778",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "26785345",
+      "doi": "10.3390/antiox4010185",
+      "chemical_name": "catechin",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_23053",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "26785345",
+      "doi": "10.3390/antiox4010185",
+      "chemical_name": "epicatechin-(6'->8)-epicatechin",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_173293",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "26785345",
+      "doi": "10.3390/antiox4010185",
+      "chemical_name": "mandelonitrile rutinoside",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_192049",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "26785345",
+      "doi": "10.3390/antiox4010185",
+      "chemical_name": "kaempferol-3-glucoside-3''-rhamnoside",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_139411",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "26785345",
+      "doi": "10.3390/antiox4010185",
+      "chemical_name": "polyunsaturated fatty acid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_26208",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "26785345",
+      "doi": "10.3390/antiox4010185",
+      "chemical_name": "sesquiterpene",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_35189",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "26785345",
+      "doi": "10.3390/antiox4010185",
+      "chemical_name": "alkane",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_18310",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "26785345",
+      "doi": "10.3390/antiox4010185",
+      "chemical_name": "selenite esters",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_48841",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "26785345",
+      "doi": "10.3390/antiox4010185",
+      "chemical_name": "ammonium chloride",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_31206",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "26785345",
+      "doi": "10.3390/antiox4010185",
+      "chemical_name": "salt",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_24866",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "26785345",
+      "doi": "10.3390/antiox4010185",
+      "chemical_name": "superoxide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_18421",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "26785345",
+      "doi": "10.3390/antiox4010185",
+      "chemical_name": "carbonyl ylide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_51160",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "26785345",
+      "doi": "10.3390/antiox4010185",
+      "chemical_name": "ethyl",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_62801",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "26785345",
+      "doi": "10.3390/antiox4010185",
+      "chemical_name": "acid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_37527",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "26785345",
+      "doi": "10.3390/antiox4010185",
+      "chemical_name": "noranhydroicaritin 3-rhamnosyl-(1->2)-rhamnoside",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_186553",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "26785345",
+      "doi": "10.3390/antiox4010185",
+      "chemical_name": "metabolite",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_25212",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "26785345",
+      "doi": "10.3390/antiox4010185",
+      "chemical_name": "punaglandin 3",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_169744",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "26785345",
+      "doi": "10.3390/antiox4010185",
+      "chemical_name": "rhamnoside",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_26547",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "25886964",
+      "doi": "10.1186/s12906-015-0563-1",
+      "chemical_name": "estrogen",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_50114",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "25886964",
+      "doi": "10.1186/s12906-015-0563-1",
+      "chemical_name": "phenols",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_33853",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "25886964",
+      "doi": "10.1186/s12906-015-0563-1",
+      "chemical_name": "amyloid-beta",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_64645",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "25886964",
+      "doi": "10.1186/s12906-015-0563-1",
+      "chemical_name": "ether",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_25698",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "25886964",
+      "doi": "10.1186/s12906-015-0563-1",
+      "chemical_name": "diethyl ether",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_35702",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "25886964",
+      "doi": "10.1186/s12906-015-0563-1",
+      "chemical_name": "ethyl acetate",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_27750",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "25886964",
+      "doi": "10.1186/s12906-015-0563-1",
+      "chemical_name": "acetate",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_30089",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "25886964",
+      "doi": "10.1186/s12906-015-0563-1",
+      "chemical_name": "phenol",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_15882",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "25886964",
+      "doi": "10.1186/s12906-015-0563-1",
+      "chemical_name": "ethyl",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_62801",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "25886964",
+      "doi": "10.1186/s12906-015-0563-1",
+      "chemical_name": "diethyl 2-[(dimethoxyphosphoryl)thio]succinate",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_141477",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "25643147",
+      "doi": "10.1371/journal.pone.0116761",
+      "chemical_name": "nitric oxide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16480",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "25643147",
+      "doi": "10.1371/journal.pone.0116761",
+      "chemical_name": "ly294002",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_65329",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "26458335",
+      "doi": "10.1248/bpb.b15-00459",
+      "chemical_name": "glucoside",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_24278",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "24632018",
+      "doi": "10.1016/j.jep.2014.03.010",
+      "chemical_name": "ly294002",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_65329",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "24795771",
+      "doi": "10.1155/2014/837835",
+      "chemical_name": "lipopolysaccharide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16412",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "24049416",
+      "doi": "10.4103/0974-8520.115448",
+      "chemical_name": "reserpine",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_28487",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "23573115",
+      "doi": "10.1155/2013/142517",
+      "chemical_name": "terpene glycoside",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_61777",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "23573115",
+      "doi": "10.1155/2013/142517",
+      "chemical_name": "methylenedioxycinnamic acid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_81482",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "23573115",
+      "doi": "10.1155/2013/142517",
+      "chemical_name": "prenylated and related xanthones",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_166966",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "23573115",
+      "doi": "10.1155/2013/142517",
+      "chemical_name": "penicillanic acids",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_25865",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "23573115",
+      "doi": "10.1155/2013/142517",
+      "chemical_name": "ferulic acids",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_24031",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "23573115",
+      "doi": "10.1155/2013/142517",
+      "chemical_name": "carboxylic acid protecting group",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_52943",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "23513188",
+      "doi": "",
+      "chemical_name": "glutathione",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16856",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "23431964",
+      "doi": "10.1080/10286020.2012.738673",
+      "chemical_name": "sesquiterpenoid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_26658",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "23261727",
+      "doi": "",
+      "chemical_name": "biliverdin beta",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_137298",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "23261727",
+      "doi": "",
+      "chemical_name": "beta-carotene",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_17579",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "22903470",
+      "doi": "10.1007/s11064-012-0867-1",
+      "chemical_name": "reduced ferredoxin",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_17513",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "22903470",
+      "doi": "10.1007/s11064-012-0867-1",
+      "chemical_name": "dopamine",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_18243",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "22903470",
+      "doi": "10.1007/s11064-012-0867-1",
+      "chemical_name": "noradrenaline",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_33569",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "22903470",
+      "doi": "10.1007/s11064-012-0867-1",
+      "chemical_name": "serotonin",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_28790",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "22903470",
+      "doi": "10.1007/s11064-012-0867-1",
+      "chemical_name": "5-hydroxy monocarboxylic acid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_37125",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "22170092",
+      "doi": "10.1007/s10072-011-0880-1",
+      "chemical_name": "sodium",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_26712",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "22170092",
+      "doi": "10.1007/s10072-011-0880-1",
+      "chemical_name": "selenite gypsum",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_48839",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "23716877",
+      "doi": "10.4103/0250-474X.108425",
+      "chemical_name": "glutathione",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16856",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "23716877",
+      "doi": "10.4103/0250-474X.108425",
+      "chemical_name": "reduced ferredoxin",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_17513",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "23181131",
+      "doi": "10.3892/etm.2012.612",
+      "chemical_name": "choline",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_15354",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "23181131",
+      "doi": "10.3892/etm.2012.612",
+      "chemical_name": "thionine",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_52295",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "23798947",
+      "doi": "",
+      "chemical_name": "ethidium bromide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_4883",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "23798947",
+      "doi": "",
+      "chemical_name": "alcohol",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_30879",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "22783046",
+      "doi": "10.3748/wjg.v18.i25.3223",
+      "chemical_name": "cholecystokinin-8",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_80327",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "22783046",
+      "doi": "10.3748/wjg.v18.i25.3223",
+      "chemical_name": "heme",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_30413",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "22682272",
+      "doi": "10.1016/j.jams.2012.03.002",
+      "chemical_name": "linoleic acid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_17351",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "22682272",
+      "doi": "10.1016/j.jams.2012.03.002",
+      "chemical_name": "superoxide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_18421",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "22682272",
+      "doi": "10.1016/j.jams.2012.03.002",
+      "chemical_name": "hydroxyl",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_29191",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "22682272",
+      "doi": "10.1016/j.jams.2012.03.002",
+      "chemical_name": "nitric oxide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16480",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "22682272",
+      "doi": "10.1016/j.jams.2012.03.002",
+      "chemical_name": "butylated hydroxyanisole",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_76359",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "22682272",
+      "doi": "10.1016/j.jams.2012.03.002",
+      "chemical_name": "tocopherol",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_27013",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "22682272",
+      "doi": "10.1016/j.jams.2012.03.002",
+      "chemical_name": "catechin",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_23053",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "22682272",
+      "doi": "10.1016/j.jams.2012.03.002",
+      "chemical_name": "dithiocarbamate anions",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_84292",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "22701243",
+      "doi": "10.4103/0253-7613.96307",
+      "chemical_name": "reserpine",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_28487",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "22701243",
+      "doi": "10.4103/0253-7613.96307",
+      "chemical_name": "triterpene",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_35191",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "22701243",
+      "doi": "10.4103/0253-7613.96307",
+      "chemical_name": "glutathione",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16856",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "22701243",
+      "doi": "10.4103/0253-7613.96307",
+      "chemical_name": "alcohol",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_30879",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "21154640",
+      "doi": "10.1002/bmc.1540",
+      "chemical_name": "ammonium",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_28938",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "21154640",
+      "doi": "10.1002/bmc.1540",
+      "chemical_name": "acetate",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_30089",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "21731356",
+      "doi": "10.4103/0975-1483.80296",
+      "chemical_name": "calcium",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_22985",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "21716625",
+      "doi": "10.4103/0973-1296.80674",
+      "chemical_name": "9(11)-dehydroglycyrrhetic acid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_168538",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "20799070",
+      "doi": "10.1007/s11418-010-0458-x",
+      "chemical_name": "lipopolysaccharide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16412",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "20614480",
+      "doi": "10.3748/wjg.v16.i26.3249",
+      "chemical_name": "nitric oxide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16480",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "20614480",
+      "doi": "10.3748/wjg.v16.i26.3249",
+      "chemical_name": "glucose",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_17234",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "20531975",
+      "doi": "10.2147/ijgm.s9156",
+      "chemical_name": "barbituric acid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16294",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "20531975",
+      "doi": "10.2147/ijgm.s9156",
+      "chemical_name": "reduced ferredoxin",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_17513",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "20531975",
+      "doi": "10.2147/ijgm.s9156",
+      "chemical_name": "glutathione",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16856",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "19940795",
+      "doi": "10.1097/MPA.0b013e3181bd93ce",
+      "chemical_name": "cholecystokinin-8",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_80327",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "19375459",
+      "doi": "10.1016/j.bbr.2009.04.005",
+      "chemical_name": "nitrite",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16301",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "19374260",
+      "doi": "",
+      "chemical_name": "corticosterone",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16827",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "19374260",
+      "doi": "",
+      "chemical_name": "ascorbic acid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_22652",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "18512329",
+      "doi": "",
+      "chemical_name": "imipramine",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_47499",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "18512329",
+      "doi": "",
+      "chemical_name": "sertraline",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_9123",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "18512329",
+      "doi": "",
+      "chemical_name": "monoamine",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_63534",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "18512329",
+      "doi": "",
+      "chemical_name": "baclofen",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_2972",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "20046731",
+      "doi": "10.4103/0250-474X.41474",
+      "chemical_name": "carbon monosulfide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_30253",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "20046731",
+      "doi": "10.4103/0250-474X.41474",
+      "chemical_name": "chloride",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_17996",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "20046731",
+      "doi": "10.4103/0250-474X.41474",
+      "chemical_name": "benzene",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16716",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "18404355",
+      "doi": "10.1007/s11418-007-0199-7",
+      "chemical_name": "9-hexadecenal",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_179687",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "18404355",
+      "doi": "10.1007/s11418-007-0199-7",
+      "chemical_name": "pentacos-1-ene",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_78465",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "17639556",
+      "doi": "10.1002/ptr.2224",
+      "chemical_name": "fluoroalcohol",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_47852",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "17639556",
+      "doi": "10.1002/ptr.2224",
+      "chemical_name": "physostigmine",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_27953",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "17557749",
+      "doi": "",
+      "chemical_name": "doxorubicin",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_28748",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "17557749",
+      "doi": "",
+      "chemical_name": "fatty acid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_35366",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "17557749",
+      "doi": "",
+      "chemical_name": "cholesterol",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16113",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "17557749",
+      "doi": "",
+      "chemical_name": "triglyceride",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_17855",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "17557749",
+      "doi": "",
+      "chemical_name": "polyunsaturated fatty acid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_26208",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "17557749",
+      "doi": "",
+      "chemical_name": "phospholipid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16247",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "17557749",
+      "doi": "",
+      "chemical_name": "lipoprotein",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_6495",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "16579738",
+      "doi": "10.1089/jmf.2006.9.113",
+      "chemical_name": "piracetam",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_32010",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "16579738",
+      "doi": "10.1089/jmf.2006.9.113",
+      "chemical_name": "aniracetam",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_47943",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "16579738",
+      "doi": "10.1089/jmf.2006.9.113",
+      "chemical_name": "donepezil",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_53289",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "16579738",
+      "doi": "10.1089/jmf.2006.9.113",
+      "chemical_name": "diazepam",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_49575",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "16579738",
+      "doi": "10.1089/jmf.2006.9.113",
+      "chemical_name": "scopolamine",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16794",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "16451755",
+      "doi": "10.1211/jpp.58.2.0014",
+      "chemical_name": "doxorubicin",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_28748",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "16451755",
+      "doi": "10.1211/jpp.58.2.0014",
+      "chemical_name": "daunorubicin",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_41977",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "16451755",
+      "doi": "10.1211/jpp.58.2.0014",
+      "chemical_name": "peroxides",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_25940",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "16500697",
+      "doi": "10.1016/j.pbb.2006.01.005",
+      "chemical_name": "6-hydroxydopa",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_20725",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "16500697",
+      "doi": "10.1016/j.pbb.2006.01.005",
+      "chemical_name": "aromatic amine",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_33860",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "16500697",
+      "doi": "10.1016/j.pbb.2006.01.005",
+      "chemical_name": "ascorbic acid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_22652",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "16500697",
+      "doi": "10.1016/j.pbb.2006.01.005",
+      "chemical_name": "reduced ferredoxin",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_17513",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "16500697",
+      "doi": "10.1016/j.pbb.2006.01.005",
+      "chemical_name": "catecholamine",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_33567",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "16500697",
+      "doi": "10.1016/j.pbb.2006.01.005",
+      "chemical_name": "glutathione",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16856",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "16500697",
+      "doi": "10.1016/j.pbb.2006.01.005",
+      "chemical_name": "dopamine",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_18243",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "16095854",
+      "doi": "10.1016/j.jep.2005.06.031",
+      "chemical_name": "phenytoin",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_8107",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "16095854",
+      "doi": "10.1016/j.jep.2005.06.031",
+      "chemical_name": "pentetrazol",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_34910",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "12479970",
+      "doi": "10.1016/s0091-3057(02)01030-4",
+      "chemical_name": "barbituric acid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16294",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "12479970",
+      "doi": "10.1016/s0091-3057(02)01030-4",
+      "chemical_name": "reduced ferredoxin",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_17513",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "12479970",
+      "doi": "10.1016/s0091-3057(02)01030-4",
+      "chemical_name": "glutathione",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16856",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "11087600",
+      "doi": "10.1021/np990503m",
+      "chemical_name": "lepidiumterpenyl ester",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_168403",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "11087600",
+      "doi": "10.1021/np990503m",
+      "chemical_name": "polymethylene polyphenyl isocyanate",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_82567",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "11087600",
+      "doi": "10.1021/np990503m",
+      "chemical_name": "methyl ester",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_25248",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "11087600",
+      "doi": "10.1021/np990503m",
+      "chemical_name": "acid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_37527",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "10940571",
+      "doi": "10.1016/s0378-8741(99)00153-1",
+      "chemical_name": "thioacetamide",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_32497",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "8202559",
+      "doi": "10.1055/s-2006-959429",
+      "chemical_name": "alkylamines",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_22331",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "8202559",
+      "doi": "10.1055/s-2006-959429",
+      "chemical_name": "palmitoyl amino acid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_25838",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "8202559",
+      "doi": "10.1055/s-2006-959429",
+      "chemical_name": "noradrenaline",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_33569",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "8202559",
+      "doi": "10.1055/s-2006-959429",
+      "chemical_name": "dopamine",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_18243",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "8202559",
+      "doi": "10.1055/s-2006-959429",
+      "chemical_name": "serotonin",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_28790",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "8202559",
+      "doi": "10.1055/s-2006-959429",
+      "chemical_name": "5-formiminotetrahydrofolic acid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_168563",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "8202559",
+      "doi": "10.1055/s-2006-959429",
+      "chemical_name": "gamma-aminobutyric acid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16865",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "8202559",
+      "doi": "10.1055/s-2006-959429",
+      "chemical_name": "taurine",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_15891",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "8202559",
+      "doi": "10.1055/s-2006-959429",
+      "chemical_name": "monoamine",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_63534",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "17226161",
+      "doi": "10.1055/s-2006-960091",
+      "chemical_name": "sesquiterpenoid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_26658",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "3215683",
+      "doi": "",
+      "chemical_name": "triton",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_29234",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "3215683",
+      "doi": "",
+      "chemical_name": "cholesterol",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16113",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "3215683",
+      "doi": "",
+      "chemical_name": "phospholipid",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_16247",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "3215683",
+      "doi": "",
+      "chemical_name": "triglyceride",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_17855",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "580202",
+      "doi": "",
+      "chemical_name": "sesquiterpene",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_35189",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "580202",
+      "doi": "",
+      "chemical_name": "barbiturate",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_29745",
+      "note": "plant names are excluded by the caller via known_names"
+    },
+    {
+      "pmid": "580202",
+      "doi": "",
+      "chemical_name": "reserpine",
+      "chebi_uri": "http://purl.obolibrary.org/obo/CHEBI_28487",
+      "note": "plant names are excluded by the caller via known_names"
+    }
+  ],
+  "articles_scanned": 191,
+  "note": "plant names are excluded by the caller via known_names"
+}
