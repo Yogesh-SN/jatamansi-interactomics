@@ -14,11 +14,12 @@ selected compounds against epilepsy-relevant targets is the ultimate goal
 of the project; everything upstream exists to choose the right compounds
 and the right targets for it.
 
-> Status as of 2026-12-21: compound collection, deduplication, SMILES
-> assignment and ADMET prioritisation are complete. Disease-gene,
-> target-prediction, network and docking stages are **planned, not yet
-> started** — there are no target, network or docking results in this
-> repository yet, and nothing here is evidence of efficacy.
+> Status as of 2026-12-22: compound collection, deduplication, SMILES
+> assignment and ADMET prioritisation are complete, and the disease-keyword
+> ontology harvest (stage 5, first step) is done. GEO/Open Targets
+> disease-gene analysis, target-prediction, network and docking stages are
+> **planned, not yet started** — there are no target, network or docking
+> results in this repository yet, and nothing here is evidence of efficacy.
 
 ## Workflow and status
 
@@ -28,7 +29,7 @@ and the right targets for it.
 | 2 | Deduplication and SMILES assignment | `phytochemical_database/` | ✅ Complete |
 | 3 | BIMP compound retrieval and additions | `phytochemical_database/` | ✅ Complete |
 | 4 | ADMET prediction (ADMET-AI), tiering and ranking | `admet/` | ✅ Complete |
-| 5 | Disease-gene / disease-target identification (GEO differential expression + Open Targets, STRING network, hub-gene prioritisation) | — | ⬜ Planned (`disease_genes`, `network_string`, `cytoscape`) — see [draft pipeline](#planned-pipeline-disease-associated-target-identification--prioritisation-draft) below |
+| 5 | Disease-gene / disease-target identification (ontology keyword harvest → GEO differential expression + Open Targets, STRING network, hub-gene prioritisation) | `disease_genes/` | 🔄 In progress — Mondo-spine ontology harvest complete (2026-12-22); GEO/Open Targets steps planned (`network_string`, `cytoscape`) — see [draft pipeline](#planned-pipeline-disease-associated-target-identification--prioritisation-draft) below |
 | 6 | Compound target prediction for prioritised compounds | — | ⬜ Planned |
 | 7 | PPI network (STRING), enrichment, Cytoscape network analysis | — | ⬜ Planned (`network_string`, `cytoscape`) |
 | 8 | Molecular docking of prioritised bioactives × prioritised targets | — | ⬜ **Ultimate goal** |
@@ -108,6 +109,30 @@ transparent starting defaults and can be re-cut from the ranked file.
 93 compounds had undefined stereochemistry in their source InChIKey and
 remain so.
 
+### 5. Disease keyword ontology harvest (`disease_genes/`)
+
+Epilepsy/seizure keywords were harvested with **Mondo as the spine** (HP
+for seizure phenotypes, Disease Ontology synonyms via DOID xrefs, EFO/MeSH/
+ICD-10/UMLS IDs from Mondo xrefs): exact-match seed resolution (epilepsy,
+temporal lobe epilepsy, seizure-stage terms, five epilepsy syndromes,
+hippocampal sclerosis, three etiologies), Mondo/HP descendant expansion,
+ID-based crosswalks only. Script `disease_genes/scripts/harvest_ontologies.py`
+(stdlib only); method, schema and caveats in
+[`disease_genes/README.md`](disease_genes/README.md).
+
+Output `disease_genes/data/output/disease_keywords.csv`: **2,654 keyword
+rows over 711 concepts** (core_disease 355, HP phenotype 347, etiology 3,
+pathology 1, seizure_stage 1, manual 4; tiers: 1_core 3 concepts —
+epilepsy, temporal lobe epilepsy, hippocampal sclerosis — 2_seizure_stage
+352, 3_reserve 356). Notable resolutions: mesial temporal lobe epilepsy and
+drug-resistant epilepsy have no distinct Mondo node (curated alias rows);
+seizure/status-epilepticus/febrile-seizure terms are covered via HP.
+**Caveats:** tiers are provisional pending GEO/PubMed feasibility scoring;
+only 10 concepts carry an EFO xref (resolve EFO IDs for shortlisted
+diseases separately before Open Targets queries); MeSH entry terms not yet
+harvested. Accompanying QA files: `ontology_harvest_candidates.csv`,
+`ontology_harvest_review_queue.csv` (7 rows), `ontology_harvest_summary.md`.
+
 ## Repository layout
 
 ```
@@ -122,11 +147,15 @@ interactomics/
 │   ├── src/                   #   per-source retrieval, extraction, PubChem, export
 │   ├── config/settings.yaml
 │   └── data/{raw,processed,output}/
-└── admet/                     # stage 4: ADMET prediction, tiering, shortlists
-    ├── scripts/               #   run_admet_ai.py, analyze_admet.py,
-    │                          #   filter_ubiquitous.py, merge_admet_bimp.py
-    ├── data/                  #   inputs and raw predictions
-    └── output/                #   merged/ranked tables, shortlists, summary
+├── admet/                     # stage 4: ADMET prediction, tiering, shortlists
+│   ├── scripts/               #   run_admet_ai.py, analyze_admet.py,
+│   │                          #   filter_ubiquitous.py, merge_admet_bimp.py
+│   ├── data/                  #   inputs and raw predictions
+│   └── output/                #   merged/ranked tables, shortlists, summary
+└── disease_genes/             # stage 5: Mondo-spine disease keyword harvest
+    ├── scripts/harvest_ontologies.py
+    ├── data/{raw/ontologies (gitignored),output}/
+    └── README.md              #   method, schema, caveats
 ```
 
 Virtual environments (`.venv/`, `admet/.venv/`), `.env` files, Python
@@ -147,6 +176,10 @@ python main.py --plant "Nardostachys jatamansi"
 # ADMET (uses the isolated admet/.venv, Python 3.12)
 admet/.venv/bin/python admet/scripts/run_admet_ai.py
 admet/.venv/bin/python admet/scripts/analyze_admet.py
+
+# Disease keyword ontology harvest (stdlib only; OBO downloads cached in
+# disease_genes/data/raw/ontologies/, add --refresh to re-download)
+python3 disease_genes/scripts/harvest_ontologies.py
 ```
 
 See `phytochemical_database/README.md` for per-stage options
@@ -177,13 +210,14 @@ python3 log_activity.py --stage <stage> --task "<short name>" \
 
 ## Planned pipeline: disease-associated target identification & prioritisation (DRAFT)
 
-> **Draft — not yet implemented, no results.** This section records the
-> corrected/proposed design for stage 5 (and the network part of stage 7)
-> before any code is written. Thresholds and choices below are starting
-> proposals to be revisited during implementation, not decisions already
-> applied to data. Intended homes: `disease_genes/` (GEO + Open Targets
-> retrieval and integration), `network_string/` (STRING networks) and
-> `cytoscape/` (visualisation/validation).
+> **Draft pipeline — step 1 implemented, rest planned.** Step 1 (below)
+> was implemented on 2026-12-22 as the Mondo-spine ontology harvest in
+> `disease_genes/` (see "Disease keyword ontology harvest" above); steps
+> 2–7 are still design proposals. Thresholds and choices in steps 2–7 are
+> starting proposals to be revisited during implementation, not decisions
+> already applied to data. Intended homes: `disease_genes/` (GEO + Open
+> Targets retrieval and integration), `network_string/` (STRING networks)
+> and `cytoscape/` (visualisation/validation).
 
 **Objective:** identify and prioritise potential therapeutic targets
 associated with neurological disorders — particularly epilepsy and
@@ -197,10 +231,18 @@ docking (stage 8); it is not, on its own, evidence of efficacy.
 ### 1. Disease and keyword identification
 
 Build a structured keyword set per disease instead of relying only on
-broad terms such as *epilepsy*. Sources: PubMed/MeSH, Disease Ontology,
-UMLS, ClinicalTrials.gov, reviews and primary literature. Maintain the
-keywords categorised by disease, phenotype, experimental model and
-molecular mechanism, e.g. for epilepsy:
+broad terms such as *epilepsy*. **Implemented (2026-12-22):** harvest from
+ontologies with **Mondo as the spine** — exact-match seeds expanded over
+Mondo descendants and the HP seizure subtree, IDs crosswalked from Mondo
+xrefs (EFO/DOID/MeSH/ICD-10/UMLS/OMIM/ORDO), Disease Ontology synonyms via
+DOID xref — producing `disease_genes/data/output/disease_keywords.csv`
+(2,654 rows / 711 concepts; see [`disease_genes/README.md`](disease_genes/README.md)).
+Still to add in a curated pass: PubMed/MeSH entry terms, UMLS (optional,
+licence-gated), ClinicalTrials.gov/review-derived terms, and the
+experimental-model and molecular-mechanism keyword groups below, which are
+deliberately **not** part of the ontology harvest. Maintain keywords
+categorised by disease, phenotype, experimental model and molecular
+mechanism, e.g. for epilepsy:
 
 | Category | Keywords |
 |---|---|
@@ -306,7 +348,7 @@ consistency of evidence, **not** an arbitrary fixed count (e.g. five).
 
 ### Condensed workflow
 
-1. Disease/keyword identification (PubMed, MeSH, Disease Ontology, ClinicalTrials.gov)
+1. Disease/keyword identification — Mondo-spine ontology harvest done (`disease_genes/`); MeSH entry terms, model/mechanism passes pending
 2. GEO study retrieval and metadata screening
 3. Differential expression in R (`GEOquery`/`limma`/`DESeq2`; FDR < 0.005, |log2FC| ≥ 1, per study)
 4. Open Targets associated-target retrieval (GraphQL API)
@@ -322,10 +364,12 @@ data management and network analysis; **R** for GEO differential expression;
 
 ## Roadmap to the ultimate goal
 
-1. **Disease genes / target prioritisation** — implement the draft pipeline
-   above (GEO + Open Targets → consolidated genes → STRING consensus
-   network → MCC/DMNC consensus hubs); define the exact gene set and
-   evidence thresholds as it is built.
+1. **Disease genes / target prioritisation** — disease keywords harvested
+   (`disease_genes/data/output/disease_keywords.csv`); next: GEO/PubMed
+   feasibility scoring of harvested concepts, then implement the rest of
+   the draft pipeline above (GEO + Open Targets → consolidated genes →
+   STRING consensus network → MCC/DMNC consensus hubs); define the exact
+   gene set and evidence thresholds as it is built.
 2. **Target prediction** — predict targets for the prioritised compounds
    (current pool: the 73 Tier A, non-ubiquitous compounds).
 3. **Intersection & networks** — compound targets ∩ disease genes;
