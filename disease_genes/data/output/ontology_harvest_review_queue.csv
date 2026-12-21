@@ -1,0 +1,8 @@
+issue,item,detail,action
+unresolved_seed,seizure,no exact label/synonym match in Mondo,keep as manual keyword or add synonym alias after review
+unresolved_seed,epileptic seizure,no exact label/synonym match in Mondo,keep as manual keyword or add synonym alias after review
+unresolved_seed,recurrent seizures,no exact label/synonym match in Mondo,keep as manual keyword or add synonym alias after review
+unresolved_seed,status epilepticus,no exact label/synonym match in Mondo,keep as manual keyword or add synonym alias after review
+unresolved_seed,febrile seizures,no exact label/synonym match in Mondo,keep as manual keyword or add synonym alias after review
+unresolved_seed,hippocampal sclerosis,no exact label/synonym match in Mondo,keep as manual keyword or add synonym alias after review
+doid_xref_not_in_doid_obo,MONDO:0100135,Mondo xref DOID:0060171 not found (non-obsolete) in downloaded doid.obo,check DO release/xref; low priority

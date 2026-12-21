@@ -1,0 +1,714 @@
+concept_key,disease_label,category,tier,disposition,mondo_id,efo_id,doid,mesh_id,icd10,hp_id,umls_cui,match_method,n_terms,notes
+MONDO:0005027,epilepsy,core_disease,1_core,include_in_keywords,0005027,0000474,1826,D004827,G40,,C0014544,seed,5,seed: drug-resistant epilepsy
+MONDO:0005115,temporal lobe epilepsy,core_disease,1_core,include_in_keywords,0005115,0000773,3328,D004833,,,C0014556,seed,6,seed: mesial temporal lobe epilepsy
+MANUAL:hippocampal_sclerosis,hippocampal sclerosis,pathology,1_core,include_in_keywords,,,,,,,,manual_seed,1,No standalone Mondo disease node (nearest: MONDO:0020476 mesial temporal lobe epilepsy with hippocampal sclerosis); associated pathology/search anchor
+HP:0011149,Absence seizure with eyelid myoclonia,phenotype,2_seizure_stage,include_in_keywords,,,,,,0011149,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032664,Adversive status epilepticus,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032664,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0012003,Affective epileptic aura,phenotype,2_seizure_stage,include_in_keywords,,,,,,0012003,,descendant,4,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032849,Aphasic status epilepticus,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032849,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0010819,Atonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0010819,,descendant,9,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0007270,Atypical absence seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0007270,,descendant,4,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0011151,Atypical absence status epilepticus,phenotype,2_seizure_stage,include_in_keywords,,,,,,0011151,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0033722,Autonomic epileptic aura,phenotype,2_seizure_stage,include_in_keywords,,,,,,0033722,,descendant,4,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032672,Autonomic status epilepticus,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032672,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032837,Bilateral asymmetric neonatal sequential seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032837,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032839,Bilateral symmetric neonatal sequential seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032839,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0002069,Bilateral tonic-clonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0002069,,descendant,11,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0007193,Bilateral tonic-clonic seizure on awakening,phenotype,2_seizure_stage,include_in_keywords,,,,,,0007193,,descendant,5,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0007334,Bilateral tonic-clonic seizure with focal onset,phenotype,2_seizure_stage,include_in_keywords,,,,,,0007334,,descendant,20,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0025190,Bilateral tonic-clonic seizure with generalized onset,phenotype,2_seizure_stage,include_in_keywords,,,,,,0025190,,descendant,16,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0020221,Clonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0020221,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0033347,Cognitive epileptic aura,phenotype,2_seizure_stage,include_in_keywords,,,,,,0033347,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0011172,Complex febrile seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0011172,,descendant,4,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032660,Convulsive status epilepticus,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032660,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0012005,Deja vu aura,phenotype,2_seizure_stage,include_in_keywords,,,,,,0012005,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0011146,Dialeptic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0011146,,descendant,5,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0011152,Early onset absence seizures,phenotype,2_seizure_stage,include_in_keywords,,,,,,0011152,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0020208,Eating-induced seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0020208,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0012847,Epilepsia partialis continua,phenotype,2_seizure_stage,include_in_keywords,,,,,,0012847,,descendant,4,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0033348,Epileptic aura,phenotype,2_seizure_stage,include_in_keywords,,,,,,0033348,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0011097,Epileptic spasm,phenotype,2_seizure_stage,include_in_keywords,,,,,,0011097,,descendant,7,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0012002,Experiential epileptic aura,phenotype,2_seizure_stage,include_in_keywords,,,,,,0012002,,descendant,3,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032678,Eyelid myoclonia seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032678,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0002373,Febrile seizure (within the age range of 3 months to 6 years),phenotype,2_seizure_stage,include_in_keywords,,,,,,0002373,,descendant,5,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032895,Febrile seizure outside the age of 3 months to 6 years,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032895,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032656,Febrile status epilepticus,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032656,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0020220,Focal atonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0020220,,descendant,9,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032898,Focal automatism seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032898,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0011154,Focal autonomic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0011154,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0011159,Focal autonomic seizure with epigastric sensation/nausea/vomiting/other gastrointestinal phenomena,phenotype,2_seizure_stage,include_in_keywords,,,,,,0011159,,descendant,8,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032764,Focal autonomic seizure with erection,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032764,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032766,Focal autonomic seizure with hypoventilation/hyperventilation/altered respiration,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032766,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032771,Focal autonomic seizure with lacrimation,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032771,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032762,Focal autonomic seizure with pallor/flushing,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032762,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032773,Focal autonomic seizure with palpitations/tachycardia/bradycardia/asystole,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032773,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032767,Focal autonomic seizure with piloerection,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032767,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032763,Focal autonomic seizure with pupillary dilation/constriction,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032763,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032765,Focal autonomic seizure with urge to urinate/defecate,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032765,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0020218,Focal aware atonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0020218,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032910,Focal aware automatism seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032910,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032740,Focal aware autonomic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032740,,descendant,5,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032785,Focal aware autonomic seizure with epigastric sensation/nausea/vomiting/other gastrointestinal phenomena,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032785,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032770,Focal aware autonomic seizure with erection,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032770,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032769,Focal aware autonomic seizure with hypoventilation/hyperventilation/altered respiration,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032769,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032776,Focal aware autonomic seizure with lacrimation,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032776,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032761,Focal aware autonomic seizure with pallor/flushing,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032761,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032784,Focal aware autonomic seizure with palpitations/tachycardia/bradycardia/asystole,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032784,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032783,Focal aware autonomic seizure with piloerection,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032783,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032768,Focal aware autonomic seizure with pupillary dilation/constriction,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032768,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032781,Focal aware autonomic seizure with urge to urinate/defecate,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032781,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032789,Focal aware behavior arrest seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032789,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032856,Focal aware bilateral motor seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032856,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032711,Focal aware clonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032711,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032681,Focal aware cognitive seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032681,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032708,Focal aware cognitive seizure with anomia,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032708,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032684,Focal aware cognitive seizure with auditory agnosia,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032684,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032876,Focal aware cognitive seizure with conduction dysphasia/aphasia,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032876,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032883,Focal aware cognitive seizure with deja vu/jamais vu,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032883,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032688,Focal aware cognitive seizure with dissociation,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032688,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032690,Focal aware cognitive seizure with dyscalculia/acalculia,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032690,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032709,Focal aware cognitive seizure with dysgraphia/agraphia,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032709,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032707,Focal aware cognitive seizure with dyslexia/alexia,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032707,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032850,Focal aware cognitive seizure with expressive dysphasia/aphasia,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032850,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032705,Focal aware cognitive seizure with forced thinking,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032705,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032871,Focal aware cognitive seizure with hallucination,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032871,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032704,Focal aware cognitive seizure with illusion,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032704,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032706,Focal aware cognitive seizure with left-right confusion,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032706,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032686,Focal aware cognitive seizure with memory impairment,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032686,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032848,Focal aware cognitive seizure with neglect,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032848,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032710,Focal aware cognitive seizure with receptive dysphasia/aphasia,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032710,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032734,Focal aware emotional seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032734,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032744,Focal aware emotional seizure with agitation,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032744,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032735,Focal aware emotional seizure with anger,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032735,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032743,Focal aware emotional seizure with crying,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032743,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032738,Focal aware emotional seizure with fear/anxiety/panic,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032738,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032745,Focal aware emotional seizure with laughing,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032745,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032741,Focal aware emotional seizure with paranoia,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032741,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032742,Focal aware emotional seizure with pleasure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032742,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032845,Focal aware epileptic spasm,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032845,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032919,Focal aware head nodding automatism seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032919,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032757,Focal aware hemiclonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032757,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032854,Focal aware hemifacial clonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032854,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032731,Focal aware hyperkinetic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032731,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032912,Focal aware manual automatism seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032912,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0020217,Focal aware motor seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0020217,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032733,Focal aware motor seizure with dysarthria/anarthria,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032733,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032723,Focal aware motor seizure with dystonia,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032723,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032857,Focal aware motor seizure with negative myoclonus,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032857,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032732,Focal aware motor seizure with paresis/paralysis,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032732,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032891,Focal aware motor seizure with version,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032891,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032758,Focal aware myoclonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032758,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032682,Focal aware non-motor seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032682,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032911,Focal aware orofacial automatism seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032911,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032913,Focal aware pedal automatism seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032913,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032914,Focal aware perseverative automatism seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032914,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0002349,Focal aware seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0002349,,descendant,10,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032754,Focal aware sensory seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032754,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032864,Focal aware sensory seizure with auditory features,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032864,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032873,Focal aware sensory seizure with cephalic sensation,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032873,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032889,Focal aware sensory seizure with gustatory features,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032889,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032877,Focal aware sensory seizure with hot-cold sensations,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032877,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032797,Focal aware sensory seizure with olfactory features,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032797,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032884,Focal aware sensory seizure with somatosensory features,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032884,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032800,Focal aware sensory seizure with vestibular features,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032800,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032851,Focal aware sensory seizure with visual features,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032851,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032917,Focal aware sexual automatism seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032917,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032722,Focal aware tonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032722,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032908,Focal aware undressing automatism seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032908,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032916,Focal aware verbal automatism seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032916,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032915,Focal aware vocal automatism seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032915,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0011173,Focal behavior arrest seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0011173,,descendant,11,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032715,Focal bilateral motor seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032715,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0002266,Focal clonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0002266,,descendant,6,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032680,Focal cognitive seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032680,,descendant,4,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032701,Focal cognitive seizure with anomia,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032701,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032685,Focal cognitive seizure with auditory agnosia,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032685,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032698,Focal cognitive seizure with conduction dysphasia/aphasia,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032698,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0012004,Focal cognitive seizure with deja vu/jamais vu,phenotype,2_seizure_stage,include_in_keywords,,,,,,0012004,,descendant,3,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032689,Focal cognitive seizure with dissociation,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032689,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032691,Focal cognitive seizure with dyscalculia/acalculia,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032691,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032699,Focal cognitive seizure with dysgraphia/agraphia,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032699,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032694,Focal cognitive seizure with dyslexia/alexia,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032694,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032702,Focal cognitive seizure with expressive dysphasia/aphasia,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032702,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032692,Focal cognitive seizure with forced thinking,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032692,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0012007,Focal cognitive seizure with hallucination,phenotype,2_seizure_stage,include_in_keywords,,,,,,0012007,,descendant,3,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0012008,Focal cognitive seizure with illusion,phenotype,2_seizure_stage,include_in_keywords,,,,,,0012008,,descendant,3,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032700,Focal cognitive seizure with left-right confusion,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032700,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032687,Focal cognitive seizure with memory impairment,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032687,,descendant,3,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032693,Focal cognitive seizure with neglect,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032693,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032696,Focal cognitive seizure with receptive dysphasia/aphasia,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032696,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0025613,Focal emotional seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0025613,,descendant,5,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032727,Focal emotional seizure with agitation,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032727,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032736,Focal emotional seizure with anger,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032736,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0010820,Focal emotional seizure with crying,phenotype,2_seizure_stage,include_in_keywords,,,,,,0010820,,descendant,3,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032739,Focal emotional seizure with fear/anxiety/panic,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032739,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0010821,Focal emotional seizure with laughing,phenotype,2_seizure_stage,include_in_keywords,,,,,,0010821,,descendant,3,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032737,Focal emotional seizure with paranoia,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032737,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032729,Focal emotional seizure with pleasure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032729,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032906,Focal head nodding automatism seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032906,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0006813,Focal hemiclonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0006813,,descendant,5,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0007332,Focal hemifacial clonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0007332,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0011174,Focal hyperkinetic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0011174,,descendant,6,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032728,Focal impaired awareness atonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032728,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032909,Focal impaired awareness automatism seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032909,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032755,Focal impaired awareness autonomic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032755,,descendant,5,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032778,Focal impaired awareness autonomic seizure with epigastric sensation/nausea/vomiting/other gastrointestinal phenomena,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032778,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032780,Focal impaired awareness autonomic seizure with erection,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032780,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032775,Focal impaired awareness autonomic seizure with hypoventilation/hyperventilation/altered respiration,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032775,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032782,Focal impaired awareness autonomic seizure with lacrimation,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032782,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032777,Focal impaired awareness autonomic seizure with pallor/flushing,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032777,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032788,Focal impaired awareness autonomic seizure with palpitations/tachycardia/bradycardia/asystole,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032788,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032772,Focal impaired awareness autonomic seizure with piloerection,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032772,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032779,Focal impaired awareness autonomic seizure with pupillary dilation/constriction,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032779,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032774,Focal impaired awareness autonomic seizure with urge to urinate/defecate,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032774,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032790,Focal impaired awareness behavior arrest seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032790,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032714,Focal impaired awareness bilateral motor seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032714,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032725,Focal impaired awareness clonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032725,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032756,Focal impaired awareness cognitive seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032756,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032791,Focal impaired awareness cognitive seizure with anomia,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032791,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032874,Focal impaired awareness cognitive seizure with auditory agnosia,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032874,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032852,Focal impaired awareness cognitive seizure with conduction dysphasia/aphasia,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032852,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032882,Focal impaired awareness cognitive seizure with deja vu/jamais vu,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032882,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032802,Focal impaired awareness cognitive seizure with dyscalculia/acalculia,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032802,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032803,Focal impaired awareness cognitive seizure with dysgraphia/agraphia,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032803,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032870,Focal impaired awareness cognitive seizure with dyslexia/alexia,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032870,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032886,Focal impaired awareness cognitive seizure with expressive dysphasia/aphasia,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032886,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032888,Focal impaired awareness cognitive seizure with forced thinking,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032888,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032885,Focal impaired awareness cognitive seizure with hallucination,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032885,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032872,Focal impaired awareness cognitive seizure with illusion,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032872,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032796,Focal impaired awareness cognitive seizure with left-right confusion,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032796,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032801,Focal impaired awareness cognitive seizure with memory impairment,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032801,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032798,Focal impaired awareness cognitive seizure with neglect,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032798,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032793,Focal impaired awareness cognitive seizure with receptive dysphasia/aphasia,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032793,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032746,Focal impaired awareness emotional seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032746,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032753,Focal impaired awareness emotional seizure with agitation,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032753,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032748,Focal impaired awareness emotional seizure with anger,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032748,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032751,Focal impaired awareness emotional seizure with crying,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032751,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032752,Focal impaired awareness emotional seizure with fear/anxiety/panic,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032752,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032750,Focal impaired awareness emotional seizure with laughing,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032750,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032749,Focal impaired awareness emotional seizure with paranoia,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032749,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032747,Focal impaired awareness emotional seizure with pleasure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032747,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032844,Focal impaired awareness epileptic spasm,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032844,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032926,Focal impaired awareness head nodding automatism seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032926,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032799,Focal impaired awareness hemiclonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032799,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032847,Focal impaired awareness hemifacial clonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032847,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032726,Focal impaired awareness hyperkinetic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032726,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032920,Focal impaired awareness manual automatism seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032920,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032712,Focal impaired awareness motor seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032712,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032719,Focal impaired awareness motor seizure with dysarthria/anarthria,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032719,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032717,Focal impaired awareness motor seizure with dystonia,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032717,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032858,Focal impaired awareness motor seizure with negative myoclonus,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032858,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032859,Focal impaired awareness motor seizure with paresis/paralysis,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032859,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032713,Focal impaired awareness motor seizure with version,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032713,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032730,Focal impaired awareness myoclonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032730,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032716,Focal impaired awareness non-motor seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032716,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032918,Focal impaired awareness orofacial automatism seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032918,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032921,Focal impaired awareness pedal automatism seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032921,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032922,Focal impaired awareness perseverative automatism seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032922,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0002384,Focal impaired awareness seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0002384,,descendant,19,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032879,Focal impaired awareness seizure with dissociation at onset,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032879,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032787,Focal impaired awareness sensory seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032787,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032880,Focal impaired awareness sensory seizure with auditory features,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032880,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032878,Focal impaired awareness sensory seizure with cephalic sensation,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032878,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032897,Focal impaired awareness sensory seizure with gustatory features,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032897,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032853,Focal impaired awareness sensory seizure with hot-cold sensations,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032853,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032804,Focal impaired awareness sensory seizure with olfactory features,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032804,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032890,Focal impaired awareness sensory seizure with somatosensory features,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032890,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032805,Focal impaired awareness sensory seizure with vestibular features,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032805,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032806,Focal impaired awareness sensory seizure with visual features,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032806,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032925,Focal impaired awareness sexual automatism seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032925,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032724,Focal impaired awareness tonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032724,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032927,Focal impaired awareness undressing automatism seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032927,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032924,Focal impaired awareness verbal automatism seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032924,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032923,Focal impaired awareness vocal automatism seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032923,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032900,Focal manual automatism seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032900,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0011153,Focal motor seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0011153,,descendant,9,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032720,Focal motor seizure with dysarthria/anarthria,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032720,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032718,Focal motor seizure with dystonia,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032718,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032846,Focal motor seizure with negative myoclonus,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032846,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032721,Focal motor seizure with paresis/paralysis,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032721,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0011175,Focal motor seizure with version,phenotype,2_seizure_stage,include_in_keywords,,,,,,0011175,,descendant,3,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032663,Focal motor status epilepticus,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032663,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0011166,Focal myoclonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0011166,,descendant,9,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032826,Focal neonatal sequential seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032826,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032861,Focal non-convulsive status epilepticus with impairment of consciousness,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032861,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032673,Focal non-convulsive status epilepticus without coma,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032673,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032869,Focal non-convulsive status epilepticus without impairment of consciousness,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032869,,descendant,4,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032679,Focal non-motor seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032679,,descendant,3,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032899,Focal orofacial automatism seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032899,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032901,Focal pedal automatism seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032901,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032902,Focal perseverative automatism seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032902,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0011168,Focal seizure with eyelid myoclonia,phenotype,2_seizure_stage,include_in_keywords,,,,,,0011168,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0011157,Focal sensory seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0011157,,descendant,4,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0011158,Focal sensory seizure with auditory features,phenotype,2_seizure_stage,include_in_keywords,,,,,,0011158,,descendant,5,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032810,Focal sensory seizure with cephalic sensation,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032810,,descendant,4,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0011160,Focal sensory seizure with gustatory features,phenotype,2_seizure_stage,include_in_keywords,,,,,,0011160,,descendant,6,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032760,Focal sensory seizure with hot-cold sensations,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032760,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0011161,Focal sensory seizure with olfactory features,phenotype,2_seizure_stage,include_in_keywords,,,,,,0011161,,descendant,5,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0011163,Focal sensory seizure with somatosensory features,phenotype,2_seizure_stage,include_in_keywords,,,,,,0011163,,descendant,5,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032759,Focal sensory seizure with vestibular features,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032759,,descendant,4,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0011165,Focal sensory seizure with visual features,phenotype,2_seizure_stage,include_in_keywords,,,,,,0011165,,descendant,6,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032905,Focal sexual automatism seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032905,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0011167,Focal tonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0011167,,descendant,8,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032907,Focal undressing automatism seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032907,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032904,Focal verbal automatism seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032904,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032903,Focal vocal automatism seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032903,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032843,Focal-onset epileptic spasm,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032843,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0007359,Focal-onset seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0007359,,descendant,7,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032662,Focal-onset seizure evolving into bilateral convulsive status epilepticus,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032662,,descendant,8,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032893,Gastroenteritis-related afebrile seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032893,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032887,Generalized atonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032887,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0011169,Generalized clonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0011169,,descendant,6,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032661,Generalized convulsive status epilepticus,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032661,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0002123,Generalized myoclonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0002123,,descendant,8,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0011170,Generalized myoclonic-atonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0011170,,descendant,4,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032795,Generalized myoclonic-tonic-clonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032795,,descendant,4,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032860,Generalized non-convulsive status epilepticus without coma,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032860,,descendant,4,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0002121,Generalized non-motor (absence) seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0002121,,descendant,9,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0010818,Generalized tonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0010818,,descendant,7,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032842,Generalized-onset epileptic spasm,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032842,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032677,Generalized-onset motor seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032677,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0002197,Generalized-onset seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0002197,,descendant,7,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0020209,Hot water-induced seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0020209,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032666,Hyperkinetic status epilepticus,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032666,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0002199,Hypocalcemic seizures,phenotype,2_seizure_stage,include_in_keywords,,,,,,0002199,,descendant,3,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0002173,Hypoglycemic seizures,phenotype,2_seizure_stage,include_in_keywords,,,,,,0002173,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0012469,Infantile spasms,phenotype,2_seizure_stage,include_in_keywords,,,,,,0012469,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032892,Infection-related seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032892,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0012006,Jamais vu aura,phenotype,2_seizure_stage,include_in_keywords,,,,,,0012006,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032786,Migrating focal seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032786,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0020219,Motor seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0020219,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032827,Multifocal neonatal sequential seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032827,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0031165,Multifocal seizures,phenotype,2_seizure_stage,include_in_keywords,,,,,,0031165,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032896,Music-induced seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032896,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0011150,Myoclonic absence seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0011150,,descendant,3,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032865,Myoclonic absence status epilepticus,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032865,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032794,Myoclonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032794,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032667,Myoclonic status epilepticus,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032667,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032669,Myoclonic status epilepticus with coma,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032669,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032668,Myoclonic status epilepticus without coma,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032668,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032841,Neonatal bilateral asymmetric epileptic spasm,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032841,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032832,Neonatal bilateral asymmetric myoclonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032832,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032831,Neonatal bilateral asymmetric tonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032831,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032819,Neonatal bilateral clonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032819,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032840,Neonatal bilateral symmetric epileptic spasm,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032840,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032836,Neonatal bilateral symmetric myoclonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032836,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032828,Neonatal bilateral symmetric tonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032828,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032822,Neonatal electro-clinical autonomic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032822,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032814,Neonatal electro-clinical clonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032814,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032813,Neonatal electro-clinical motor seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032813,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032829,Neonatal electro-clinical motor seizure with automatism,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032829,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032815,Neonatal electro-clinical myoclonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032815,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032812,Neonatal electro-clinical non-motor seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032812,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032809,Neonatal electro-clinical seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032809,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032823,Neonatal electro-clinical seizure with behavior arrest,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032823,,descendant,4,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032825,Neonatal electro-clinical sequential seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032825,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032821,Neonatal electro-clinical tonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032821,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032811,Neonatal electrographic only seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032811,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032833,Neonatal epileptic spasm,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032833,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032818,Neonatal focal clonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032818,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032817,Neonatal focal myoclonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032817,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032824,Neonatal focal tonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032824,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032820,Neonatal multifocal clonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032820,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032816,Neonatal multifocal myoclonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032816,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032807,Neonatal seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032807,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032830,Neonatal seizure with bilateral asymmetric automatism,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032830,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032835,Neonatal seizure with bilateral symmetric automatism,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032835,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032808,Neonatal seizure with electrographic correlate,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032808,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032834,Neonatal seizure with unilateral automatism,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032834,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032838,Neonatal unilateral epileptic spasm,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032838,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0031951,Nocturnal seizures,phenotype,2_seizure_stage,include_in_keywords,,,,,,0031951,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032659,Non-convulsive status epilepticus with coma,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032659,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032671,Non-convulsive status epilepticus without coma,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032671,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0033259,Non-motor seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0033259,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032866,Oculoclonic status epilepticus,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032866,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0001327,Photosensitive myoclonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0001327,,descendant,4,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032855,Photosensitive myoclonic-tonic-clonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032855,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0007207,Photosensitive tonic-clonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0007207,,descendant,4,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0020210,Praxis-induced seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0020210,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0020211,Proprioceptive-induced seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0020211,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0033346,Psychic epileptic aura,phenotype,2_seizure_stage,include_in_keywords,,,,,,0033346,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0020212,Reading-induced seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0020212,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0020207,Reflex seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0020207,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032867,Refractory status epilepticus,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032867,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032665,Repeated focal motor seizures,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032665,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0001250,Seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0001250,,seed,4,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032894,Seizure precipitated by febrile infection,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032894,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0011171,Simple febrile seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0011171,,descendant,4,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0020213,Somatosensory-induced seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0020213,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0020214,Startle-induced seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0020214,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0002133,Status epilepticus,phenotype,2_seizure_stage,include_in_keywords,,,,,,0002133,,descendant,4,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032862,Status epilepticus with ictal paresis,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032862,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032658,Status epilepticus with prominent motor symptoms,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032658,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0031475,Status epilepticus without prominent motor symptoms,phenotype,2_seizure_stage,include_in_keywords,,,,,,0031475,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032868,Super-refractory status epilepticus,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032868,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0011145,Symptomatic seizures,phenotype,2_seizure_stage,include_in_keywords,,,,,,0011145,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0020215,Thinking-induced seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0020215,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032792,Tonic seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032792,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032670,Tonic status epilepticus,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032670,,descendant,1,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0011147,Typical absence seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0011147,,descendant,3,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0032863,Typical absence status epilepticus,phenotype,2_seizure_stage,include_in_keywords,,,,,,0032863,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+HP:0020216,Visually-induced seizure,phenotype,2_seizure_stage,include_in_keywords,,,,,,0020216,,descendant,2,"HP seizure phenotype (symptom/semiology, not a disease)"
+MANUAL:epileptogenesis,epileptogenesis,search_keyword_only,2_seizure_stage,include_in_keywords,,,,,,,,manual_seed,1,Process leading to epilepsy; not a disease node
+MANUAL:recurrent_seizures,recurrent seizures,search_keyword_only,2_seizure_stage,include_in_keywords,,,,,,,,manual_seed,1,No exact Mondo/HP node found in this release; covered here as a manual keyword
+MANUAL:seizure_susceptibility,seizure susceptibility,search_keyword_only,2_seizure_stage,include_in_keywords,,,,,,,,manual_seed,1,Phenotype/process term from draft pipeline; not a disease node
+MANUAL:spontaneous_recurrent_seizures,spontaneous recurrent seizures,search_keyword_only,2_seizure_stage,include_in_keywords,,,,,,,,manual_seed,1,Chronic-epilepsy phenotype phrase; not a disease node
+MONDO:0018199,new-onset refractory status epilepticus,seizure_stage,2_seizure_stage,include_in_keywords,0018199,,,,,,C4749462,descendant,3,seizure event/stage term
+MONDO:0100621,acquired developmental and epileptic encephalopathy,core_disease,3_reserve,include_in_keywords,0100621,,,,,,,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0100630,acquired sleep-related hypermotor epilepsy,core_disease,3_reserve,include_in_keywords,0100630,,,,,,,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0009699,action myoclonus-renal failure syndrome,core_disease,3_reserve,include_in_keywords,0009699,,0111444,,,,C0751779,descendant,6,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0018198,acute encephalopathy with biphasic seizures and late reduced diffusion,core_disease,3_reserve,include_in_keywords,0018198,,,,,,C4707658,descendant,4,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0000415,adolescence-adult electroclinical syndrome,core_disease,3_reserve,include_in_keywords,0000415,,0050705,,,,,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0100029,antibody mediated epilepsy,core_disease,3_reserve,include_in_keywords,0100029,,,,,,,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0015644,audiogenic seizures,core_disease,3_reserve,include_in_keywords,0015644,,,,,,C0751791,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0850416,autoimmune epilepsy,core_disease,3_reserve,include_in_keywords,0850416,,0080994,,,,,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0010898,autosomal dominant epilepsy with auditory features,core_disease,3_reserve,include_in_keywords,0010898,,,C537297,,,C1838062,descendant,10,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0010899,autosomal dominant nocturnal frontal lobe epilepsy 1,core_disease,3_reserve,include_in_keywords,0010899,,0060682,C563930,,,C1838049,descendant,8,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0011297,autosomal dominant nocturnal frontal lobe epilepsy 2,core_disease,3_reserve,include_in_keywords,0011297,,0060683,C566400,,,C1864125,descendant,6,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0011545,autosomal dominant nocturnal frontal lobe epilepsy 3,core_disease,3_reserve,include_in_keywords,0011545,,0060684,C565334,,,C1854335,descendant,8,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0012474,autosomal dominant nocturnal frontal lobe epilepsy 4,core_disease,3_reserve,include_in_keywords,0012474,,0060685,C563679,,,C1835905,descendant,9,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014002,autosomal dominant nocturnal frontal lobe epilepsy 5,core_disease,3_reserve,include_in_keywords,0014002,,0060686,,,,C3554306,descendant,8,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0018446,autosomal recessive cerebellar ataxia - epilepsy - intellectual disability syndrome,core_disease,3_reserve,include_in_keywords,0018446,,,,,,C5681145,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0013687,autosomal recessive spinocerebellar ataxia 12,core_disease,3_reserve,include_in_keywords,0013687,,0080060,,,,C3280452,descendant,8,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014311,autosomal recessive spinocerebellar ataxia 15,core_disease,3_reserve,include_in_keywords,0014311,,0080057,,,,C3810326,descendant,7,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0019448,benign adult familial myoclonic epilepsy,core_disease,3_reserve,include_in_keywords,0019448,,,,,,C4273988,descendant,9,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0017615,benign familial infantile epilepsy,core_disease,3_reserve,include_in_keywords,0017615,,0060169,,,,C5575231,descendant,8,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0042499,benign familial neonatal-infantile seizures 1,core_disease,3_reserve,include_in_keywords,0042499,,0081114,,,,C4551769,descendant,7,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0015471,benign focal seizures of adolescence,core_disease,3_reserve,include_in_keywords,0015471,,,,,,C4275141,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0018981,benign idiopathic neonatal seizures,core_disease,3_reserve,include_in_keywords,0018981,,,,,,C0393693,descendant,3,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0015641,benign infantile focal epilepsy with midline spikes and wave during sleep,core_disease,3_reserve,include_in_keywords,0015641,,,,,,C4749346,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0015640,benign infantile seizures associated with mild gastroenteritis,core_disease,3_reserve,include_in_keywords,0015640,,,,,,C4707564,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0016027,benign neonatal seizures,core_disease,3_reserve,include_in_keywords,0016027,,14264,,,,C0220669,descendant,10,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0015637,benign non-familial infantile seizures,core_disease,3_reserve,include_in_keywords,0015637,,,,,,,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0015638,benign partial epilepsy of infancy with complex partial seizures,core_disease,3_reserve,include_in_keywords,0015638,,,,,,C4749347,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0015639,benign partial epilepsy with secondarily generalized seizures in infancy,core_disease,3_reserve,include_in_keywords,0015639,,,,,,C4749728,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0015642,benign partial infantile seizures,core_disease,3_reserve,include_in_keywords,0015642,,,,,,C5680426,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0010826,childhood absence epilepsy,core_disease,3_reserve,include_in_keywords,0010826,,0050708,,,,C4281785,seed,2,seed syndrome: childhood absence epilepsy (pending feasibility scoring)
+MONDO:0020308,childhood occipital visual epilepsy,core_disease,3_reserve,include_in_keywords,0020308,,,,,,C0393677,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0012805,childhood onset GLUT1 deficiency syndrome 2,core_disease,3_reserve,include_in_keywords,0012805,,0090045,C564288,,,C1842534,descendant,15,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0020072,childhood-onset epilepsy syndrome,core_disease,3_reserve,include_in_keywords,0020072,,,,,,C5681526,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0800500,childhood-onset epilepsy syndrome with developmental and/or epileptic encephalopathy,core_disease,3_reserve,include_in_keywords,0800500,,,,,,,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0800498,childhood-onset genetic generalized epilepsy syndrome,core_disease,3_reserve,include_in_keywords,0800498,,,,,,,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0800499,childhood-onset idiopathic generalized epilepsy syndrome,core_disease,3_reserve,include_in_keywords,0800499,,,,,,,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0800502,childhood-onset self-limited focal epilepsy syndrome,core_disease,3_reserve,include_in_keywords,0800502,,,,,,,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0100573,combined generalized and focal epilepsy,core_disease,3_reserve,include_in_keywords,0100573,,,,,,C5816884,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0006710,complex partial epilepsy,core_disease,3_reserve,include_in_keywords,0006710,1000877,12382,D017029,,,C0085417,descendant,4,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014590,congenital myasthenic syndrome 18,core_disease,3_reserve,include_in_keywords,0014590,,0110683,,,,C4225364,descendant,11,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0015585,cryptogenic late-onset epileptic spasms,core_disease,3_reserve,include_in_keywords,0015585,,,,,,C4755310,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0100620,developmental and epileptic encephalopathy,core_disease,3_reserve,include_in_keywords,0100620,,,,,,C5779964,descendant,3,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0030695,developmental and epileptic encephalopathy 100,core_disease,3_reserve,include_in_keywords,0030695,,0070386,,,,C5676932,descendant,3,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0030727,developmental and epileptic encephalopathy 101,core_disease,3_reserve,include_in_keywords,0030727,,0070387,,,,C5676955,descendant,3,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0030881,developmental and epileptic encephalopathy 102,core_disease,3_reserve,include_in_keywords,0030881,,0070388,,,,C5676991,descendant,3,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0030957,developmental and epileptic encephalopathy 103,core_disease,3_reserve,include_in_keywords,0030957,,0070389,,,,C5677002,descendant,3,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0031021,developmental and epileptic encephalopathy 104,core_disease,3_reserve,include_in_keywords,0031021,,0070390,,,,C5774183,descendant,3,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0031028,developmental and epileptic encephalopathy 105 with hypopituitarism,core_disease,3_reserve,include_in_keywords,0031028,,0070391,,,,C5774190,descendant,3,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0031052,developmental and epileptic encephalopathy 106,core_disease,3_reserve,include_in_keywords,0031052,,0070392,,,,C5774212,descendant,3,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0031055,developmental and epileptic encephalopathy 107,core_disease,3_reserve,include_in_keywords,0031055,,0070393,,,,C5774215,descendant,3,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0859314,developmental and epileptic encephalopathy 108,core_disease,3_reserve,include_in_keywords,0859314,,0070394,,,,C5774253,descendant,3,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0859325,developmental and epileptic encephalopathy 109,core_disease,3_reserve,include_in_keywords,0859325,,0070378,,,,C5774263,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0859327,developmental and epileptic encephalopathy 110,core_disease,3_reserve,include_in_keywords,0859327,,0070395,,,,C5774265,descendant,3,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0957780,developmental and epileptic encephalopathy 111,core_disease,3_reserve,include_in_keywords,0957780,,,,,,C5882690,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0957812,developmental and epileptic encephalopathy 112,core_disease,3_reserve,include_in_keywords,0957812,,,,,,C5882700,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0958330,developmental and epileptic encephalopathy 113,core_disease,3_reserve,include_in_keywords,0958330,,,,,,C5935597,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0958331,developmental and epileptic encephalopathy 114,core_disease,3_reserve,include_in_keywords,0958331,,,,,,C5935598,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0968946,developmental and epileptic encephalopathy 115,core_disease,3_reserve,include_in_keywords,0968946,,,,,,C5935604,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0970945,developmental and epileptic encephalopathy 116,core_disease,3_reserve,include_in_keywords,0970945,,0070545,,,,C5935615,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0979238,developmental and epileptic encephalopathy 118,core_disease,3_reserve,include_in_keywords,0979238,,0061176,,,,C6012741,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:1060177,developmental and epileptic encephalopathy 119,core_disease,3_reserve,include_in_keywords,1060177,,,,,,C6065899,descendant,4,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0980948,developmental and epileptic encephalopathy 120,core_disease,3_reserve,include_in_keywords,0980948,,,,,,C6065947,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0980966,developmental and epileptic encephalopathy 121,core_disease,3_reserve,include_in_keywords,0980966,,,,,,C6065951,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0030268,developmental and epileptic encephalopathy 6B,core_disease,3_reserve,include_in_keywords,0030268,,0070379,,,,C5543353,descendant,3,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0030856,developmental and epileptic encephalopathy 89,core_disease,3_reserve,include_in_keywords,0030856,,0112223,,,,C5436853,descendant,3,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0020630,developmental and epileptic encephalopathy 91,core_disease,3_reserve,include_in_keywords,0020630,,0080472,,,,C4540199,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0020631,developmental and epileptic encephalopathy 92,core_disease,3_reserve,include_in_keywords,0020631,,0080471,,,,C4693362,descendant,4,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0020632,developmental and epileptic encephalopathy 93,core_disease,3_reserve,include_in_keywords,0020632,,0112275,,,,C4693934,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014150,developmental and epileptic encephalopathy 94,core_disease,3_reserve,include_in_keywords,0014150,,0081325,,,,C3809278,descendant,7,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0023659,developmental and epileptic encephalopathy 96,core_disease,3_reserve,include_in_keywords,0023659,,0070377,,,,C5543446,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0030453,developmental and epileptic encephalopathy 97,core_disease,3_reserve,include_in_keywords,0030453,,0070383,,,,C5561999,descendant,3,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0030472,developmental and epileptic encephalopathy 98,core_disease,3_reserve,include_in_keywords,0030472,,0070384,,,,C5562017,descendant,3,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0030473,developmental and epileptic encephalopathy 99,core_disease,3_reserve,include_in_keywords,0030473,,0070385,,,,C5562018,descendant,3,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0010632,"developmental and epileptic encephalopathy, 1",core_disease,3_reserve,include_in_keywords,0010632,,0080468,,,,C3463992,descendant,11,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0013388,"developmental and epileptic encephalopathy, 11",core_disease,3_reserve,include_in_keywords,0013388,,0080421,,,,C3150987,descendant,7,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0013389,"developmental and epileptic encephalopathy, 12",core_disease,3_reserve,include_in_keywords,0013389,,0080459,,,,C3150988,descendant,8,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0013801,"developmental and epileptic encephalopathy, 13",core_disease,3_reserve,include_in_keywords,0013801,,0080445,,,,C3281191,descendant,10,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0013989,"developmental and epileptic encephalopathy, 14",core_disease,3_reserve,include_in_keywords,0013989,,0080439,,,,C3554195,descendant,9,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014003,"developmental and epileptic encephalopathy, 15",core_disease,3_reserve,include_in_keywords,0014003,,0080414,,,,C3554316,descendant,6,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014133,"developmental and epileptic encephalopathy, 16",core_disease,3_reserve,include_in_keywords,0014133,,0080449,,,,C3809173,descendant,6,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014199,"developmental and epileptic encephalopathy, 17",core_disease,3_reserve,include_in_keywords,0014199,,0080450,,,,C3809606,descendant,9,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014201,"developmental and epileptic encephalopathy, 18",core_disease,3_reserve,include_in_keywords,0014201,,0080413,,,,C3809624,descendant,7,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014328,"developmental and epileptic encephalopathy, 19",core_disease,3_reserve,include_in_keywords,0014328,,0080431,,,,C3810400,descendant,8,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0010396,"developmental and epileptic encephalopathy, 2",core_disease,3_reserve,include_in_keywords,0010396,,0080467,C564064,,,C4750718,descendant,10,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014360,"developmental and epileptic encephalopathy, 21",core_disease,3_reserve,include_in_keywords,0014360,,0080443,,,,C4014430,descendant,8,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014371,"developmental and epileptic encephalopathy, 23",core_disease,3_reserve,include_in_keywords,0014371,,0080415,,,,C4014492,descendant,8,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014377,"developmental and epileptic encephalopathy, 24",core_disease,3_reserve,include_in_keywords,0014377,,0080429,,,,C4014531,descendant,8,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014392,"developmental and epileptic encephalopathy, 25",core_disease,3_reserve,include_in_keywords,0014392,,0080453,,E74.820,,C4014621,descendant,11,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014477,"developmental and epileptic encephalopathy, 26",core_disease,3_reserve,include_in_keywords,0014477,,0080461,,,,C4015119,descendant,8,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014505,"developmental and epileptic encephalopathy, 27",core_disease,3_reserve,include_in_keywords,0014505,,0080444,,,,C4015316,descendant,8,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014533,"developmental and epileptic encephalopathy, 28",core_disease,3_reserve,include_in_keywords,0014533,,0080452,,,,C4015519,descendant,10,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014593,"developmental and epileptic encephalopathy, 29",core_disease,3_reserve,include_in_keywords,0014593,,0080451,,,,C4225361,descendant,8,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0012245,"developmental and epileptic encephalopathy, 3",core_disease,3_reserve,include_in_keywords,0012245,,0080440,,,,C5574665,descendant,8,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014595,"developmental and epileptic encephalopathy, 30",core_disease,3_reserve,include_in_keywords,0014595,,0080465,,,,C4225360,descendant,8,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014598,"developmental and epileptic encephalopathy, 31A",core_disease,3_reserve,include_in_keywords,0014598,,0080437,,,,C4225357,descendant,13,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0957248,"developmental and epileptic encephalopathy, 31B",core_disease,3_reserve,include_in_keywords,0957248,,0070376,,,,C5830459,descendant,4,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014607,"developmental and epileptic encephalopathy, 32",core_disease,3_reserve,include_in_keywords,0014607,,0080416,,,,C4225350,descendant,8,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014625,"developmental and epileptic encephalopathy, 33",core_disease,3_reserve,include_in_keywords,0014625,,0080463,,,,C4225337,descendant,9,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014718,"developmental and epileptic encephalopathy, 34",core_disease,3_reserve,include_in_keywords,0014718,,0080460,,,,C4225257,descendant,9,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014719,"developmental and epileptic encephalopathy, 35",core_disease,3_reserve,include_in_keywords,0014719,,0080458,,,,C4225256,descendant,7,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0010472,"developmental and epileptic encephalopathy, 36",core_disease,3_reserve,include_in_keywords,0010472,,0080470,,,,C4317295,descendant,11,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014859,"developmental and epileptic encephalopathy, 37",core_disease,3_reserve,include_in_keywords,0014859,,0080435,,,,C4310770,descendant,9,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014868,"developmental and epileptic encephalopathy, 38",core_disease,3_reserve,include_in_keywords,0014868,,0080417,,,,C4310762,descendant,9,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0013056,"developmental and epileptic encephalopathy, 39",core_disease,3_reserve,include_in_keywords,0013056,,0080349,C567847,,,C2751855,descendant,10,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0012812,"developmental and epileptic encephalopathy, 4",core_disease,3_reserve,include_in_keywords,0012812,,0080436,C567404,,,C2677326,descendant,10,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014895,"developmental and epileptic encephalopathy, 40",core_disease,3_reserve,include_in_keywords,0014895,,0080427,,,,C4310737,descendant,9,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014916,"developmental and epileptic encephalopathy, 41",core_disease,3_reserve,include_in_keywords,0014916,,0080442,,,,C4310717,descendant,9,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014917,"developmental and epileptic encephalopathy, 42",core_disease,3_reserve,include_in_keywords,0014917,,0080454,,,,C4310716,descendant,12,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014921,"developmental and epileptic encephalopathy, 43",core_disease,3_reserve,include_in_keywords,0014921,,0080447,,,,C4310712,descendant,9,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014933,"developmental and epileptic encephalopathy, 44",core_disease,3_reserve,include_in_keywords,0014933,,0080424,,,,C4310700,descendant,9,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014942,"developmental and epileptic encephalopathy, 45",core_disease,3_reserve,include_in_keywords,0014942,,0080428,,,,C4310691,descendant,9,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014947,"developmental and epileptic encephalopathy, 46",core_disease,3_reserve,include_in_keywords,0014947,,0080456,,,,C4310687,descendant,12,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014949,"developmental and epileptic encephalopathy, 47",core_disease,3_reserve,include_in_keywords,0014949,,0080425,,,,C4310685,descendant,9,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0015000,"developmental and epileptic encephalopathy, 48",core_disease,3_reserve,include_in_keywords,0015000,,0080448,,,,C4310637,descendant,9,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0015002,"developmental and epileptic encephalopathy, 49",core_disease,3_reserve,include_in_keywords,0015002,,0080441,,,,C4310635,descendant,9,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0013277,"developmental and epileptic encephalopathy, 5",core_disease,3_reserve,include_in_keywords,0013277,,0080438,,,,C3150731,descendant,8,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014647,"developmental and epileptic encephalopathy, 50",core_disease,3_reserve,include_in_keywords,0014647,,0080419,,,,C4225320,descendant,12,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0015025,"developmental and epileptic encephalopathy, 51",core_disease,3_reserve,include_in_keywords,0015025,,0080433,,,,C4479208,descendant,9,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0033361,"developmental and epileptic encephalopathy, 52",core_disease,3_reserve,include_in_keywords,0033361,,0080455,,,,C4479236,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0033362,"developmental and epileptic encephalopathy, 53",core_disease,3_reserve,include_in_keywords,0033362,,0080464,,,,C4479313,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0033363,"developmental and epileptic encephalopathy, 54",core_disease,3_reserve,include_in_keywords,0033363,,0080418,,,,C4479319,descendant,6,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0033364,"developmental and epileptic encephalopathy, 55",core_disease,3_reserve,include_in_keywords,0033364,,0080283,,,,C4539843,descendant,7,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0033365,"developmental and epileptic encephalopathy, 56",core_disease,3_reserve,include_in_keywords,0033365,,0080282,,,,C4540034,descendant,6,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0033366,"developmental and epileptic encephalopathy, 57",core_disease,3_reserve,include_in_keywords,0033366,,0080284,,,,C4540411,descendant,6,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0033367,"developmental and epileptic encephalopathy, 58",core_disease,3_reserve,include_in_keywords,0033367,,0080285,,,,C4693367,descendant,6,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0033368,"developmental and epileptic encephalopathy, 59",core_disease,3_reserve,include_in_keywords,0033368,,0080291,,,,C4693550,descendant,6,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0033369,"developmental and epileptic encephalopathy, 60",core_disease,3_reserve,include_in_keywords,0033369,,0080432,,,,C4693663,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0033370,"developmental and epileptic encephalopathy, 61",core_disease,3_reserve,include_in_keywords,0033370,,0080434,,,,C4693688,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0033371,"developmental and epileptic encephalopathy, 62",core_disease,3_reserve,include_in_keywords,0033371,,0080420,,,,C4693699,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0033372,"developmental and epileptic encephalopathy, 63",core_disease,3_reserve,include_in_keywords,0033372,,0080426,,,,C4693810,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0033373,"developmental and epileptic encephalopathy, 64",core_disease,3_reserve,include_in_keywords,0033373,,0070375,,,,C4693899,descendant,8,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0033374,"developmental and epileptic encephalopathy, 65",core_disease,3_reserve,include_in_keywords,0033374,,0080430,,,,C4693925,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0054845,"developmental and epileptic encephalopathy, 66",core_disease,3_reserve,include_in_keywords,0054845,,0080446,,,,C4748070,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0029138,"developmental and epileptic encephalopathy, 67",core_disease,3_reserve,include_in_keywords,0029138,,0112203,,,,C4748341,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0032598,"developmental and epileptic encephalopathy, 68",core_disease,3_reserve,include_in_keywords,0032598,,0112204,,,,C4748688,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0032657,"developmental and epileptic encephalopathy, 69",core_disease,3_reserve,include_in_keywords,0032657,,0112205,,,,C4748988,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0100079,"developmental and epileptic encephalopathy, 6A",core_disease,3_reserve,include_in_keywords,0100079,,,,,,,descendant,4,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0013387,"developmental and epileptic encephalopathy, 7",core_disease,3_reserve,include_in_keywords,0013387,,0080462,,,,C3150986,descendant,10,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0032663,"developmental and epileptic encephalopathy, 70",core_disease,3_reserve,include_in_keywords,0032663,,0112206,,,,C4749023,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0032678,"developmental and epileptic encephalopathy, 71",core_disease,3_reserve,include_in_keywords,0032678,,0112207,,,,C5193030,descendant,7,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0032710,"developmental and epileptic encephalopathy, 72",core_disease,3_reserve,include_in_keywords,0032710,,0112208,,,,C5193063,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0034106,"developmental and epileptic encephalopathy, 73",core_disease,3_reserve,include_in_keywords,0034106,,0112209,,,,C5193065,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0032725,"developmental and epileptic encephalopathy, 74",core_disease,3_reserve,include_in_keywords,0032725,,0112210,,,,C5193074,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0032752,"developmental and epileptic encephalopathy, 75",core_disease,3_reserve,include_in_keywords,0032752,,0112211,,,,C5193099,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0032768,"developmental and epileptic encephalopathy, 76",core_disease,3_reserve,include_in_keywords,0032768,,0112212,,,,C5193113,descendant,7,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0032808,"developmental and epileptic encephalopathy, 77",core_disease,3_reserve,include_in_keywords,0032808,,0112213,,,,C5231405,descendant,9,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0032812,"developmental and epileptic encephalopathy, 78",core_disease,3_reserve,include_in_keywords,0032812,,0112214,,,,C5231409,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0032813,"developmental and epileptic encephalopathy, 79",core_disease,3_reserve,include_in_keywords,0032813,,0112215,,,,C5231410,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0010375,"developmental and epileptic encephalopathy, 8",core_disease,3_reserve,include_in_keywords,0010375,,0080215,C564474,,,C1845102,descendant,7,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0032822,"developmental and epileptic encephalopathy, 80",core_disease,3_reserve,include_in_keywords,0032822,,0112216,,,,C5231418,descendant,7,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0032858,"developmental and epileptic encephalopathy, 81",core_disease,3_reserve,include_in_keywords,0032858,,0112217,,,,C5231450,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0032880,"developmental and epileptic encephalopathy, 82",core_disease,3_reserve,include_in_keywords,0032880,,0080715,,,,C5231473,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0032895,"developmental and epileptic encephalopathy, 83",core_disease,3_reserve,include_in_keywords,0032895,,0112218,,,,C5231487,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0032918,"developmental and epileptic encephalopathy, 84",core_disease,3_reserve,include_in_keywords,0032918,,0112219,,,,C5394081,descendant,7,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0026771,"developmental and epileptic encephalopathy, 85, with or without midline brain defects",core_disease,3_reserve,include_in_keywords,0026771,,0070380,,,,C5393312,descendant,7,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0030054,"developmental and epileptic encephalopathy, 86",core_disease,3_reserve,include_in_keywords,0030054,,0112220,,,,C5394462,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0030059,"developmental and epileptic encephalopathy, 87",core_disease,3_reserve,include_in_keywords,0030059,,0112221,,,,C5394501,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0030072,"developmental and epileptic encephalopathy, 88",core_disease,3_reserve,include_in_keywords,0030072,,0112222,,,,C5394553,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0010246,"developmental and epileptic encephalopathy, 9",core_disease,3_reserve,include_in_keywords,0010246,,0060848,C564715,,,C1848137,descendant,24,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0025353,"developmental and epileptic encephalopathy, 90",core_disease,3_reserve,include_in_keywords,0025353,,0070381,,,,C5542345,descendant,3,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0800501,developmental and/or epileptic encephalopathy with spike-wave activation in sleep,core_disease,3_reserve,include_in_keywords,0800501,,,,,,C5552731,descendant,22,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0700339,DNM1-encephalopathy and neurodevelopmental disorder,core_disease,3_reserve,include_in_keywords,0700339,,,,,,,descendant,3,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0100135,Dravet syndrome,core_disease,3_reserve,include_in_keywords,0100135,,0060171,,G40.83,,C0751122,seed,7,seed syndrome: Dravet syndrome (pending feasibility scoring)
+MONDO:0800491,early-infantile DEE,core_disease,3_reserve,include_in_keywords,0800491,,0050709,,,,C0393706,descendant,20,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014717,early-onset Lafora body disease,core_disease,3_reserve,include_in_keywords,0014717,,0111445,,,,C4225258,descendant,4,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0015645,eating seizures,core_disease,3_reserve,include_in_keywords,0015645,,,,,,C0393725,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0011724,encephalopathy due to GLUT1 deficiency,core_disease,3_reserve,include_in_keywords,0011724,,0070561,C536830,,,C4551966,descendant,19,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0015650,epilepsy syndrome,core_disease,3_reserve,include_in_keywords,0015650,,,,,,C4505072,descendant,3,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0800496,epilepsy with auditory features,core_disease,3_reserve,include_in_keywords,0800496,,,,,,C5967406,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0015346,epilepsy with eyelid myoclonia,core_disease,3_reserve,include_in_keywords,0015346,,,,,,C4274731,descendant,7,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0005754,epilepsy with generalized tonic-clonic seizures,core_disease,3_reserve,include_in_keywords,0005754,0007262,7725,D004830,,,C0014549,descendant,6,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0019487,epilepsy with myoclonic absences,core_disease,3_reserve,include_in_keywords,0019487,,,,,,C0393703,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014633,epilepsy with myoclonic atonic seizures,core_disease,3_reserve,include_in_keywords,0014633,,0060475,,,,C0393702,descendant,12,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0015005,"epilepsy, early-onset, vitamin B6-dependent",core_disease,3_reserve,include_in_keywords,0015005,,0080769,,,,C4310632,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0000160,"epilepsy, familial adult myoclonic",core_disease,3_reserve,include_in_keywords,0000160,,0111689,,,,,descendant,7,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0010985,"epilepsy, familial adult myoclonic, 1",core_disease,3_reserve,include_in_keywords,0010985,,0111690,C563399,,,C1832841,descendant,6,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0011930,"epilepsy, familial adult myoclonic, 2",core_disease,3_reserve,include_in_keywords,0011930,,0111692,C564313,,,C1842852,descendant,11,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0013322,"epilepsy, familial adult myoclonic, 3",core_disease,3_reserve,include_in_keywords,0013322,,0111695,C567098,,,C3150860,descendant,4,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014055,"epilepsy, familial adult myoclonic, 4",core_disease,3_reserve,include_in_keywords,0014055,,0111693,,,,C3554560,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014167,"epilepsy, familial adult myoclonic, 5",core_disease,3_reserve,include_in_keywords,0014167,,0111691,,,,C3809374,descendant,10,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0054846,"epilepsy, familial adult myoclonic, 6",core_disease,3_reserve,include_in_keywords,0054846,,0111696,,,,C4748079,descendant,6,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0054847,"epilepsy, familial adult myoclonic, 7",core_disease,3_reserve,include_in_keywords,0054847,,0111694,,,,C4748080,descendant,6,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0024556,"epilepsy, familial focal, with variable foci 1",core_disease,3_reserve,include_in_keywords,0024556,,0081421,,,,C4551983,descendant,4,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014924,"epilepsy, familial focal, with variable foci 2",core_disease,3_reserve,include_in_keywords,0014924,,0081422,,,,C4310709,descendant,6,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014925,"epilepsy, familial focal, with variable foci 3",core_disease,3_reserve,include_in_keywords,0014925,,0081423,,,,C4310708,descendant,6,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0054776,"epilepsy, familial focal, with variable foci 4",core_disease,3_reserve,include_in_keywords,0054776,,0081424,,,,C4693694,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0700090,"epilepsy, familial temporal lobe, 1",core_disease,3_reserve,include_in_keywords,0700090,,0060748,,,,,descendant,8,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0017325,"epilepsy, focal, with speech disorder and with or without impaired intellectual development",core_disease,3_reserve,include_in_keywords,0017325,,,,,,C4749281,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0024508,"epilepsy, hot water, 1",core_disease,3_reserve,include_in_keywords,0024508,,0081106,,,,C4551550,descendant,3,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0013230,"epilepsy, hot water, 2",core_disease,3_reserve,include_in_keywords,0013230,,0081107,,,,C3150536,descendant,3,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0980988,"epilepsy, idiopathic generalized 20",core_disease,3_reserve,include_in_keywords,0980988,,,,,,,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0030034,"epilepsy, progressive myoclonic, 11",core_disease,3_reserve,include_in_keywords,0030034,,,,,,C5394362,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0030936,"epilepsy, progressive myoclonic, 12",core_disease,3_reserve,include_in_keywords,0030936,,,,,,C5543069,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0012904,"epilepsy, progressive myoclonic, 1B",core_disease,3_reserve,include_in_keywords,0012904,,0111448,C580388,,,C2676254,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0100580,"epilepsy, unknown whether focal or generalized",core_disease,3_reserve,include_in_keywords,0100580,,,,,,,descendant,4,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0010339,"epilepsy, X-linked 1, with variable learning disabilities and behavior disorders",core_disease,3_reserve,include_in_keywords,0010339,,0112122,C564505,,,C5774177,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0859564,"epilepsy, X-linked 2, with or without impaired intellectual development and dysmorphic features",core_disease,3_reserve,include_in_keywords,0859564,,,,,,C5774178,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0859390,"epilepsy, X-linked, with or without impaired intellectual development and dysmorphic features",core_disease,3_reserve,include_in_keywords,0859390,,,,,,,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0002338,extratemporal epilepsy,core_disease,3_reserve,include_in_keywords,0002338,,2544,,,,C0270849,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0011412,familial encephalopathy with neuroserpin inclusion bodies,core_disease,3_reserve,include_in_keywords,0011412,,0050831,C536841,,,C1858680,descendant,3,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0020310,familial focal epilepsy with variable foci,core_disease,3_reserve,include_in_keywords,0020310,,0081420,C565785,,,C1858477,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0011506,familial infantile myoclonic epilepsy,core_disease,3_reserve,include_in_keywords,0011506,,,,,,C0917800,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0800493,familial mesial temporal lobe epilepsy,core_disease,3_reserve,include_in_keywords,0800493,,,,,,,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0017704,familial partial epilepsy,core_disease,3_reserve,include_in_keywords,0017704,,,,,,C5680862,descendant,4,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0000030,familial sleep-related hypermotor epilepsy,core_disease,3_reserve,include_in_keywords,0000030,,0060681,C579932,,,C3696898,descendant,7,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0011965,familial temporal lobe epilepsy 2,core_disease,3_reserve,include_in_keywords,0011965,,0060755,C536956,,,C4759869,descendant,6,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0012705,familial temporal lobe epilepsy 3,core_disease,3_reserve,include_in_keywords,0012705,,0060750,C566903,,,C1968848,descendant,6,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0012706,familial temporal lobe epilepsy 4,core_disease,3_reserve,include_in_keywords,0012706,,0060753,C566902,,,C1968847,descendant,6,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0013741,familial temporal lobe epilepsy 5,core_disease,3_reserve,include_in_keywords,0013741,,0060752,,,,C3280730,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014308,familial temporal lobe epilepsy 6,core_disease,3_reserve,include_in_keywords,0014308,,0060749,,,,C3810320,descendant,4,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014639,familial temporal lobe epilepsy 7,core_disease,3_reserve,include_in_keywords,0014639,,0060751,,,,C4225327,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014650,familial temporal lobe epilepsy 8,core_disease,3_reserve,include_in_keywords,0014650,,0060754,,,,C4225318,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0015584,febrile infection-related epilepsy syndrome,core_disease,3_reserve,include_in_keywords,0015584,,,,,,C4049262,descendant,12,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0011891,"febrile seizures, familial, 8",core_disease,3_reserve,include_in_keywords,0011891,,0111298,C565811,,,C1969810,descendant,15,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0005384,focal epilepsy,core_disease,3_reserve,include_in_keywords,0005384,0004263,2234,D004828,,,C0014547,descendant,3,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0018125,focal epilepsy-intellectual disability-cerebro-cerebellar malformation,core_disease,3_reserve,include_in_keywords,0018125,,,,,,C4707306,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0019197,folinic acid-responsive seizures,core_disease,3_reserve,include_in_keywords,0019197,,,,,,C4273952,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0002612,frontal lobe epilepsy,core_disease,3_reserve,include_in_keywords,0002612,,3331,D017034,,,C0085541,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0100574,generalized epilepsy,core_disease,3_reserve,include_in_keywords,0100574,,,,,,C0014548,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0018214,generalized epilepsy with febrile seizures plus,core_disease,3_reserve,include_in_keywords,0018214,,0060170,C565808,,,C3502809,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0011416,"generalized epilepsy with febrile seizures plus, type 1",core_disease,3_reserve,include_in_keywords,0011416,,0111302,C565809,,,C1858672,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0032777,"generalized epilepsy with febrile seizures plus, type 10",core_disease,3_reserve,include_in_keywords,0032777,,0111296,,,,C5193120,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0958324,"generalized epilepsy with febrile seizures plus, type 12",core_disease,3_reserve,include_in_keywords,0958324,,,,,,C5935592,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0011461,"generalized epilepsy with febrile seizures plus, type 2",core_disease,3_reserve,include_in_keywords,0011461,,0111294,C565810,,,C1858673,descendant,8,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0012346,"generalized epilepsy with febrile seizures plus, type 4",core_disease,3_reserve,include_in_keywords,0012346,,0111293,C565227,,,C1853345,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0012846,"generalized epilepsy with febrile seizures plus, type 6",core_disease,3_reserve,include_in_keywords,0012846,,0111300,C567371,,,C2677078,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0013470,"generalized epilepsy with febrile seizures plus, type 7",core_disease,3_reserve,include_in_keywords,0013470,,0111295,C567827,,,C2751778,descendant,6,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0013448,"generalized epilepsy with febrile seizures plus, type 8",core_disease,3_reserve,include_in_keywords,0013448,,0111299,,,,C3151191,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014517,"generalized epilepsy with febrile seizures plus, type 9",core_disease,3_reserve,include_in_keywords,0014517,,0111301,,,,C4015395,descendant,9,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0012276,generalized epilepsy-paroxysmal dyskinesia syndrome,core_disease,3_reserve,include_in_keywords,0012276,,0070442,C563719,,,C5574945,descendant,7,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0100062,genetic developmental and epileptic encephalopathy,core_disease,3_reserve,include_in_keywords,0100062,,0112202,,,,,descendant,3,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0800489,genetic epilepsy with febrile seizures plus spectrum,core_disease,3_reserve,include_in_keywords,0800489,,,,,,,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0100575,genetic generalized epilepsy,core_disease,3_reserve,include_in_keywords,0100575,,,,,,C5816885,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0000188,GLUT1 deficiency syndrome,core_disease,3_reserve,include_in_keywords,0000188,,0070560,,E74.810,,C1847501,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0029140,glycosylphosphatidylinositol biosynthesis defect 18,core_disease,3_reserve,include_in_keywords,0029140,,0070382,,,,C4748357,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:1060140,GRIN2A-related developmental and/or epileptic encephalopathy with spike-wave activation in sleep,core_disease,3_reserve,include_in_keywords,1060140,,,,,,,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:1060141,GRIN2A-related rolandic epilepsy-speech dyspraxia syndrome,core_disease,3_reserve,include_in_keywords,1060141,,,,,,,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:1060142,GRIN2A-related self-limited epilepsy with centrotemporal spikes,core_disease,3_reserve,include_in_keywords,1060142,,,,,,,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0100539,hemiplegic migraine-developmental and epileptic encephalopathy spectrum,core_disease,3_reserve,include_in_keywords,0100539,,,,,,,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0100576,hereditary generalized epilepsy,core_disease,3_reserve,include_in_keywords,0100576,,,,,,,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0013229,hot water reflex epilepsy,core_disease,3_reserve,include_in_keywords,0013229,,0081104,,,,C4706506,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0005579,idiopathic generalized epilepsy,core_disease,3_reserve,include_in_keywords,0005579,0005917,1827,C562694,,,C0270850,descendant,7,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0019485,idiopathic hemiconvulsion-hemiplegia syndrome,core_disease,3_reserve,include_in_keywords,0019485,,,,,,C0549118,descendant,4,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0100028,immune epilepsy,core_disease,3_reserve,include_in_keywords,0100028,,,,,,C4510729,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0016026,infant epilepsy with migrant focal crisis,core_disease,3_reserve,include_in_keywords,0016026,,,,,,C4510564,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0011178,infantile convulsions and choreoathetosis,core_disease,3_reserve,include_in_keywords,0011178,,,C535522,,,C1865926,descendant,7,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0020071,infantile epilepsy syndrome,core_disease,3_reserve,include_in_keywords,0020071,,,,,,,descendant,3,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0018097,infantile spasms,core_disease,3_reserve,include_in_keywords,0018097,,0050562,,,,C0037769,seed,10,seed syndrome: infantile epileptic spasms syndrome (pending feasibility scoring)
+MONDO:0017852,infantile spasms-broad thumbs syndrome,core_disease,3_reserve,include_in_keywords,0017852,,,,,,C4749287,descendant,3,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0100207,infantile-onset epilepsy,core_disease,3_reserve,include_in_keywords,0100207,,,,,,,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0018314,infantile-onset mesial temporal lobe epilepsy with severe cognitive regression,core_disease,3_reserve,include_in_keywords,0018314,,,,,,C4750853,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0044319,"intellectual developmental disorder with dysmorphic facies, seizures, and distal limb anomalies",core_disease,3_reserve,include_in_keywords,0044319,,,,,,C4479520,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0012960,"intellectual developmental disorder, autosomal dominant 5",core_disease,3_reserve,include_in_keywords,0012960,,0070035,C567234,F78.A1,,C2675473,descendant,17,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0010319,"intellectual developmental disorder, X-linked, syndromic, Hedera type",core_disease,3_reserve,include_in_keywords,0010319,,0060806,C564516,,,C1845543,descendant,10,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0800453,juvenile absence epilepsy,core_disease,3_reserve,include_in_keywords,0800453,,0060172,,,,C4317339,descendant,3,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0009696,juvenile myoclonic epilepsy,core_disease,3_reserve,include_in_keywords,0009696,,4890,D020190,G40.B,,C0270853,seed,9,seed syndrome: juvenile myoclonic epilepsy (pending feasibility scoring)
+MONDO:0009697,Lafora disease,core_disease,3_reserve,include_in_keywords,0009697,,3534,D020192,G40.C,,C0751783,descendant,13,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0009509,Landau-Kleffner syndrome,core_disease,3_reserve,include_in_keywords,0009509,1001010,2538,D018887,,,C0282512,descendant,9,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0016532,Lennox-Gastaut syndrome,core_disease,3_reserve,include_in_keywords,0016532,,0050561,D065768,G40.81,,C0238111,seed,5,seed syndrome: Lennox-Gastaut syndrome (pending feasibility scoring)
+MONDO:0017385,malignant migrating partial seizures of infancy,core_disease,3_reserve,include_in_keywords,0017385,,,,,,,descendant,12,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0010790,MERRF syndrome,core_disease,3_reserve,include_in_keywords,0010790,,310,D017243,E88.42,,C0162672,descendant,19,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0020476,mesial temporal lobe epilepsy with hippocampal sclerosis,core_disease,3_reserve,include_in_keywords,0020476,,,,,,C4749367,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0100033,metabolic epilepsy,core_disease,3_reserve,include_in_keywords,0100033,,,,,,C4524099,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0043133,microcephaly micropenis convulsions,core_disease,3_reserve,include_in_keywords,0043133,,,C537540,,,C2931525,descendant,3,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0043139,microcephaly sparse hair intellectual disability seizures,core_disease,3_reserve,include_in_keywords,0043139,,,C537545,,,C2931530,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0013254,"microcephaly, seizures, and developmental delay",core_disease,3_reserve,include_in_keywords,0013254,,0080457,,,,C3150667,descendant,6,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0015649,micturation-induced seizures,core_disease,3_reserve,include_in_keywords,0015649,,,,,,C4706587,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0015653,monogenic epilepsy,core_disease,3_reserve,include_in_keywords,0015653,,,,,,C5680430,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0009341,Mowat-Wilson syndrome,core_disease,3_reserve,include_in_keywords,0009341,,0060485,C536990,,,C1856113,descendant,9,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0016856,Mowat-Wilson syndrome due to a ZEB2 point mutation,core_disease,3_reserve,include_in_keywords,0016856,,,,,,C5679681,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0016855,Mowat-Wilson syndrome due to monosomy 2q22,core_disease,3_reserve,include_in_keywords,0016855,,,,,,C5437617,descendant,7,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0010466,multiple congenital anomalies-hypotonia-seizures syndrome 2,core_disease,3_reserve,include_in_keywords,0010466,,0080139,,,,C3275508,descendant,13,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0100577,myoclonic epilepsy,core_disease,3_reserve,include_in_keywords,0100577,,,,,,C0014550,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0100566,myoclonic epilepsy in infancy,core_disease,3_reserve,include_in_keywords,0100566,,,,,,C0751120,descendant,4,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0019488,myoclonic epilepsy in non-progressive encephalopathies,core_disease,3_reserve,include_in_keywords,0019488,,,,,,C4755298,descendant,4,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0958199,myoclonic epilepsy of Lafora 1,core_disease,3_reserve,include_in_keywords,0958199,,0070660,,,,,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0800306,myoclonic epilepsy of Lafora 2,core_disease,3_reserve,include_in_keywords,0800306,,0061211,,,,C1850764,descendant,6,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0008041,"myoclonic epilepsy, Hartung type",core_disease,3_reserve,include_in_keywords,0008041,,,C563550,,,C1834581,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0800330,"myoclonic epilepsy, juvenile, 2",core_disease,3_reserve,include_in_keywords,0800330,,,,,,C3887932,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0020070,neonatal epilepsy syndrome,core_disease,3_reserve,include_in_keywords,0020070,,,,,,,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0100455,neonatal-onset developmental and epileptic encephalopathy,core_disease,3_reserve,include_in_keywords,0100455,,,,,,,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0013784,neonatal-onset encephalopathy with rigidity and seizures,core_disease,3_reserve,include_in_keywords,0013784,,,,,,C3281029,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0100022,neonatal/infantile epilepsy syndrome,core_disease,3_reserve,include_in_keywords,0100022,,,,,,C6012369,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0800490,neonatal/infantile-onset epilepsy syndrome with developmental and epileptic encephalopathy,core_disease,3_reserve,include_in_keywords,0800490,,,,,,,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0800488,neonatal/infantile-onset self-limited epilepsy syndrome,core_disease,3_reserve,include_in_keywords,0800488,,,,,,,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0044306,"neurodevelopmental disorder with epilepsy, cataracts, feeding difficulties, and delayed brain myelination",core_disease,3_reserve,include_in_keywords,0044306,,,,,,C4479333,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0958231,"neurodevelopmental disorder with motor abnormalities, seizures, and facial dysmorphism",core_disease,3_reserve,include_in_keywords,0958231,,,,,,,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0012391,neuronal ceroid lipofuscinosis 8 northern epilepsy variant,core_disease,3_reserve,include_in_keywords,0012391,,0110724,,G40.3,,C1864923,descendant,20,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0015646,orgasm-induced seizures,core_disease,3_reserve,include_in_keywords,0015646,,,,,,C4706598,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0006891,partial motor epilepsy,core_disease,3_reserve,include_in_keywords,0006891,1001089,3327,D020938,,,C0016399,descendant,3,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0006892,partial sensory epilepsy,core_disease,3_reserve,include_in_keywords,0006892,,3330,D020937,,,C0544645,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0015345,perioral myoclonia with absences,core_disease,3_reserve,include_in_keywords,0015345,,,,,,C4707846,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0007559,photoparoxysmal response 1,core_disease,3_reserve,include_in_keywords,0007559,,,,,,C1868677,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0012304,photoparoxysmal response 2,core_disease,3_reserve,include_in_keywords,0012304,,,,,,C1835967,descendant,3,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0012305,photoparoxysmal response 3,core_disease,3_reserve,include_in_keywords,0012305,,,C563695,,,C1835966,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0015643,photosensitive epilepsy,core_disease,3_reserve,include_in_keywords,0015643,,0060281,,,,C0393720,descendant,4,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0100021,photosensitive occipital lobe epilepsy,core_disease,3_reserve,include_in_keywords,0100021,,,,,,C5967452,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0012611,"polyhydramnios, megalencephaly, and symptomatic epilepsy",core_disease,3_reserve,include_in_keywords,0012611,,0070511,C567020,,,C1970203,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0043264,post-traumatic epilepsy,core_disease,3_reserve,include_in_keywords,0043264,,,D004834,,,C0014557,descendant,32,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0041284,primary motor cortex epilepsy,core_disease,3_reserve,include_in_keywords,0041284,,,,,,C0234978,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0012721,progressive myoclonic epilepsy type 3,core_disease,3_reserve,include_in_keywords,0012721,,0111446,C567095,,,C2673257,descendant,14,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0013526,progressive myoclonic epilepsy type 6,core_disease,3_reserve,include_in_keywords,0013526,,0111449,,,,C5190805,descendant,10,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014521,progressive myoclonic epilepsy type 7,core_disease,3_reserve,include_in_keywords,0014521,,0111447,,,,C4015420,descendant,11,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014545,progressive myoclonic epilepsy type 8,core_disease,3_reserve,include_in_keywords,0014545,,0111451,,,,C5190825,descendant,10,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014685,progressive myoclonic epilepsy type 9,core_disease,3_reserve,include_in_keywords,0014685,,0111450,,,,C4225289,descendant,10,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0018126,progressive myoclonic epilepsy with dystonia,core_disease,3_reserve,include_in_keywords,0018126,,,,,,C4706413,descendant,3,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0020074,progressive myoclonus epilepsy,core_disease,3_reserve,include_in_keywords,0020074,,891,D020191,,,C0751778,descendant,6,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0012407,pyridoxal phosphate-responsive seizures,core_disease,3_reserve,include_in_keywords,0012407,,0111329,C566449,,,C1864723,descendant,11,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0009945,pyridoxine-dependent epilepsy,core_disease,3_reserve,include_in_keywords,0009945,,0080768,C536254,,,C1849508,descendant,6,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0020741,pyridoxine-dependent epilepsy caused by ALDH7A1 mutant,core_disease,3_reserve,include_in_keywords,0020741,,0070519,,,,,descendant,7,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0016019,Rasmussen subacute encephalitis,core_disease,3_reserve,include_in_keywords,0016019,,,C535291,,,C2930868,descendant,8,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0007560,reading seizures,core_disease,3_reserve,include_in_keywords,0007560,,,,,,C0278193,descendant,3,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0017768,reflex epilepsy,core_disease,3_reserve,include_in_keywords,0017768,1001146,2548,D020195,,,C0270857,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0010388,"rolandic epilepsy, impaired intellectual development, and speech dyspraxia, X-linked",core_disease,3_reserve,include_in_keywords,0010388,,,C564467,,,C1845070,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0011970,rolandic epilepsy-paroxysmal exercise-induced dystonia-writer's cramp syndrome,core_disease,3_reserve,include_in_keywords,0011970,,0111645,C535499,,,C1842531,descendant,7,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0015587,rolandic epilepsy-speech dyspraxia syndrome,core_disease,3_reserve,include_in_keywords,0015587,,,,,,C4707308,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0011593,"seizures, benign familial infantile, 2",core_disease,3_reserve,include_in_keywords,0011593,,0081115,C565296,,,C1853995,descendant,4,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0011904,"seizures, benign familial infantile, 3",core_disease,3_reserve,include_in_keywords,0011904,,0081116,,,,C1843140,descendant,11,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0012965,"seizures, benign familial infantile, 4",core_disease,3_reserve,include_in_keywords,0012965,,0081117,C567231,,,C2675462,descendant,3,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014903,"seizures, benign familial infantile, 5",core_disease,3_reserve,include_in_keywords,0014903,,0081118,,,,C4310728,descendant,7,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0007365,"seizures, benign familial neonatal, 1",core_disease,3_reserve,include_in_keywords,0007365,,,C567743,,,C3149074,descendant,7,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0007366,"seizures, benign familial neonatal, 2",core_disease,3_reserve,include_in_keywords,0007366,,,,,,C1852581,descendant,6,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0011990,"seizures, benign familial neonatal, 3",core_disease,3_reserve,include_in_keywords,0011990,,,C564274,,,C1842382,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0010021,"seizures, benign familial neonatal, autosomal recessive",core_disease,3_reserve,include_in_keywords,0010021,,,C564823,,,C1849250,descendant,3,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0007558,self-limited childhood occipital epilepsy,core_disease,3_reserve,include_in_keywords,0007558,,,,,,C1851549,descendant,4,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0020307,self-limited epilepsy with autonomic seizures,core_disease,3_reserve,include_in_keywords,0020307,,,,,,C0393676,descendant,6,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0007295,self-limited epilepsy with centrotemporal spikes,core_disease,3_reserve,include_in_keywords,0007295,,3329,,,,C0376532,descendant,22,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0100024,self-limited familial infantile epilepsy,core_disease,3_reserve,include_in_keywords,0100024,,,,,,,descendant,3,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0100023,self-limited familial neonatal epilepsy,core_disease,3_reserve,include_in_keywords,0100023,,,,,,,descendant,3,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0100208,self-limited familial neonatal-infantile epilepsy,core_disease,3_reserve,include_in_keywords,0100208,,,,,,C5671283,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0800479,self-limited neonatal seizures,core_disease,3_reserve,include_in_keywords,0800479,,,,,,,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0010397,severe neonatal-onset encephalopathy with microcephaly,core_disease,3_reserve,include_in_keywords,0010397,,0111932,C566878,,,C1968556,descendant,5,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0003290,simple partial epilepsy,core_disease,3_reserve,include_in_keywords,0003290,,5129,,,,,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0010478,SLC35A2-congenital disorder of glycosylation,core_disease,3_reserve,include_in_keywords,0010478,,0070265,,,,C3806688,descendant,14,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0100631,sleep-related hypermotor epilepsy,core_disease,3_reserve,include_in_keywords,0100631,,,,,,C5577629,descendant,4,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014764,spastic paraplegia-severe developmental delay-epilepsy syndrome,core_disease,3_reserve,include_in_keywords,0014764,,,,,,C4225215,descendant,4,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0014846,"spinocerebellar ataxia, autosomal recessive 23",core_disease,3_reserve,include_in_keywords,0014846,,0111613,,,,C4750914,descendant,4,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0015648,startle epilepsy,core_disease,3_reserve,include_in_keywords,0015648,,,,,,C4706527,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0100035,structural epilepsy,core_disease,3_reserve,include_in_keywords,0100035,,,,,,C4524097,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0100529,Sunflower syndrome,core_disease,3_reserve,include_in_keywords,0100529,,,,,,,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0002340,tactile epilepsy,core_disease,3_reserve,include_in_keywords,0002340,,2550,,,,C0393724,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:1060244,THG1L-related epileptic encephalopathy,core_disease,3_reserve,include_in_keywords,1060244,,,,,,,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0015647,thinking seizures,core_disease,3_reserve,include_in_keywords,0015647,,,,,,C4706523,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0800503,TMEM63B-related developmental and epileptic encephalopathy with anemia,core_disease,3_reserve,include_in_keywords,0800503,,,,,,,descendant,4,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0018614,undetermined early-onset epileptic encephalopathy,core_disease,3_reserve,include_in_keywords,0018614,,,,,,C5680057,descendant,3,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0009698,Unverricht-Lundborg syndrome,core_disease,3_reserve,include_in_keywords,0009698,,0111452,D020194,,,C0751785,descendant,13,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0100619,variable age epilepsy syndrome,core_disease,3_reserve,include_in_keywords,0100619,,,,,,C6012292,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0800495,variable-age epilepsy syndrome with developmental and/or epileptic encephalopathy or progressive neurological deterioration,core_disease,3_reserve,include_in_keywords,0800495,,,,,,,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0800494,variable-age onset combined generalized and focal epilepsy syndrome,core_disease,3_reserve,include_in_keywords,0800494,,,,,,,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0800492,variable-age onset focal epilepsy syndrome,core_disease,3_reserve,include_in_keywords,0800492,,,,,,,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0800487,variable-age onset idiopathic generalized epilepsy syndrome,core_disease,3_reserve,include_in_keywords,0800487,,,,,,,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0001386,visual epilepsy,core_disease,3_reserve,include_in_keywords,0001386,,11832,D012640,,,C0270824,descendant,2,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0016160,X-linked intellectual disability-epilepsy syndrome,core_disease,3_reserve,include_in_keywords,0016160,,,,,,C5680771,descendant,1,Mondo descendant of epilepsy/roots (pending feasibility scoring)
+MONDO:0005098,stroke disorder,etiology,3_reserve,include_in_keywords,0005098,0000712,0051061,D020521,,0001297,C0038454,seed,9,seed: stroke (causes epilepsy; reserve list)
+MONDO:0858950,traumatic brain injury,etiology,3_reserve,include_in_keywords,0858950,,0081292,,,,,seed,1,seed: traumatic brain injury (causes epilepsy; reserve list)
+MONDO:0001734,tuberous sclerosis,etiology,3_reserve,include_in_keywords,0001734,,13515,D014402,Q85.1,,C0041341,seed,13,seed: tuberous sclerosis complex (causes epilepsy; reserve list)
+MONDO:0005560,brain disorder,ancestor_context,excluded,excluded_context_only,0005560,,,,,,,ancestor,0,"ancestor of epilepsy (context only, not a search keyword)"
+MONDO:0002602,central nervous system disorder,ancestor_context,excluded,excluded_context_only,0002602,,,,,,,ancestor,0,"ancestor of epilepsy (context only, not a search keyword)"
