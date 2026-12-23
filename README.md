@@ -18,8 +18,8 @@ and the right targets for it.
 > assignment and ADMET prioritisation are complete. The disease-gene
 > stage (stage 5) is **planned, not yet started**: the plan is to use
 > GEO datasets searched with the broad term "Epilepsy".
-> Open Targets disease-gene analysis, target-prediction, network and
-> docking stages are likewise **planned, not yet started** — there are no
+> Target-prediction, network and docking stages are likewise
+> **planned, not yet started** — there are no
 > disease-gene, target, network or docking results in this repository
 > yet, and nothing here is evidence of efficacy.
 
@@ -31,7 +31,7 @@ and the right targets for it.
 | 2 | Deduplication and SMILES assignment | `phytochemical_database/` | ✅ Complete |
 | 3 | BIMP compound retrieval and additions | `phytochemical_database/` | ✅ Complete |
 | 4 | ADMET prediction (ADMET-AI), tiering and ranking | `admet/` | ✅ Complete |
-| 5 | Disease-gene / disease-target identification (GEO datasets — broad term "Epilepsy" — differential expression + Open Targets, STRING network, hub-gene prioritisation) | `disease_genes/` (planned) | ⬜ Planned — GEO search with the broad term "Epilepsy" not yet started (`network_string`, `cytoscape`) — see [draft pipeline](#planned-pipeline-disease-associated-target-identification--prioritisation-draft) below |
+| 5 | Disease-gene / disease-target identification (GEO datasets — broad term "Epilepsy" — DESeq2 differential expression on raw counts, cross-study recurrence ranking, STRING network, hub-gene prioritisation) | `disease_genes/` (planned) | ⬜ Planned — GEO search/screening not yet started (`network_string`, `cytoscape`) — see [draft pipeline](#planned-pipeline-disease-associated-target-identification--prioritisation-draft) below |
 | 6 | Compound target prediction for prioritised compounds | — | ⬜ Planned |
 | 7 | PPI network (STRING), enrichment, Cytoscape network analysis | — | ⬜ Planned (`network_string`, `cytoscape`) |
 | 8 | Molecular docking of prioritised bioactives × prioritised targets | — | ⬜ **Ultimate goal** |
@@ -201,15 +201,15 @@ python3 log_activity.py --stage <stage> --task "<short name>" \
 > using the broad term "Epilepsy" (step 1 below). All steps are design
 > proposals. Thresholds and choices are starting proposals to be
 > revisited during implementation, not decisions already applied to
-> data. Intended homes: `disease_genes/` (GEO + Open Targets retrieval
-> and integration), `network_string/` (STRING networks) and
+> data. Intended homes: `disease_genes/` (GEO retrieval, DESeq2 analysis
+> and cross-study integration), `network_string/` (STRING networks) and
 > `cytoscape/` (visualisation/validation).
 
 **Objective:** identify and prioritise potential therapeutic targets
-associated with neurological disorders — particularly epilepsy and
-neuroprotection-related conditions — by combining differential gene
-expression (GEO), curated disease–target associations (Open Targets) and
-protein–protein interaction (PPI) network analysis (STRING). The resulting
+associated with epilepsy by combining per-study differential gene
+expression from GEO RNA-seq datasets (raw counts reanalysed with
+DESeq2), cross-study recurrence of the top genes, and protein–protein
+interaction (PPI) network analysis (STRING/Cytoscape). The resulting
 prioritised target list is then intersected with predicted targets of the
 prioritised *N. jatamansi* compounds (stage 6) to nominate targets for
 docking (stage 8); it is not, on its own, evidence of efficacy.
@@ -224,51 +224,81 @@ analysing any of them. The experimental model, tissue and other study
 details are taken from each dataset's own GEO metadata, not from
 keyword categories.
 
-### 2. Disease-associated studies and genes
+### 2. GEO studies and differential expression (raw counts → DESeq2)
 
-#### 2.1 GEO — differential expression
+#### 2.1 Screening the GEO results down to analysable studies
 
-- Search GEO Datasets with the broad term "Epilepsy"; retrieve relevant
-  Series (GSE) datasets and screen them for biological
-  relevance/suitability.
-- Record metadata per study: accession, organism, tissue/brain region,
-  experimental model, disease vs control conditions, sample size, and data
-  type (microarray / RNA-seq).
-- Analyse in R/Bioconductor (not GEO2R): `GEOquery` for retrieval,
-  `limma` for microarray, `DESeq2` for RNA-seq. **Analyse each study
-  independently** before integrating results — do not merge datasets with
-  different experimental designs.
-- Proposed filtering: **adjusted p-value (FDR) < 0.005 and
-  |log2FC| ≥ 1**; retain both up- and down-regulated genes.
-- Keep *all* significant genes in the master table (with identifiers,
-  expression values and direction); rank by adjusted p-value and |log2FC|,
-  and take the **top 50–100** per study for initial network construction.
+A GEO Datasets search for "Epilepsy" returns thousands of entries
+(Series/samples), most of which cannot be used for this analysis.
+Screen them in stages, recording the count kept/lost at each stage:
 
-#### 2.2 Open Targets — disease–target associations
+1. Keep Series (GSE) level records relevant to epilepsy expression —
+   drop non-expression assays (methylation, ChIP/ATAC, SNP/genotyping,
+   proteomics) and entries with no epilepsy-vs-control contrast.
+2. Keep **RNA-seq studies whose raw integer count matrix (genes ×
+   samples) is available** in the study (supplementary files via
+   GEOquery/SRA), so each study can be normalised and analysed with
+   DESeq2 from scratch. Studies offering only TPM/FPKM/normalised
+   values, microarray studies, and studies where only FASTQs exist in
+   SRA (requiring read alignment/quantification) are excluded at this
+   stage — DESeq2 must not be run on TPM/FPKM/normalised data.
+3. Record metadata per study: accession, organism, tissue/brain
+   region, experimental model, disease vs control definitions, sample
+   size per group, and available covariates (batch, sex, age, pairing).
+   Prefer human brain-tissue studies; keep animal-model studies in a
+   separate stratum rather than mixing them with human results.
 
-- Find the disease (name / EFO identifier) and query associated targets via
-  the Open Targets GraphQL API: gene identifiers/symbols, overall
-  association score, and per-evidence-category scores.
-- Rank by overall association score and take the **top 50–100** for further
-  analysis. Do **not** apply GEO expression thresholds to these scores —
-  they are a different evidence type; retain the evidence categories
-  alongside the overall score.
+#### 2.2 Per-study DESeq2 analysis (each study independently)
 
-### 3. Gene integration and consolidation
+- Analyse in R/Bioconductor (not GEO2R): `GEOquery` for retrieval and
+  `DESeq2` for differential expression. **Analyse each study
+  independently** — do not merge raw counts across studies with
+  different designs, tissues or protocols.
+- Per study: build the count matrix (raw integers, Ensembl IDs) and
+  design formula (e.g. `~ batch + condition` where covariates exist);
+  DESeq2's median-of-ratios size factors normalise each study on its
+  own. Check library sizes/PCA and flag outliers before testing.
+- Use `baseMean` (mean normalised count) as the expression level: this
+  is the "highly expressed" quantity, used both as a low-count filter
+  and as a ranking term. Report shrunken log2 fold changes
+  (`lfcShrink`, e.g. apeglm) for ranking — unshrunken fold changes
+  inflate low-count genes.
+- Proposed significance/expression criteria (to be fixed at
+  implementation): `padj (BH FDR) < 0.05` and `|log2FC| ≥ 1`, retaining
+  up- and down-regulated genes separately. Keep *all* tested genes per
+  study in a master table (gene ID/symbol, baseMean, log2FC, padj,
+  direction); rank candidates by padj and |shrunken log2FC| among
+  adequately expressed genes.
 
-Combine the per-study GEO lists with the Open Targets list: standardise
-identifiers (Ensembl Gene IDs, mapped to HGNC symbols and UniProt
-accessions where needed), remove duplicates while retaining original
-evidence sources, and flag genes recurring across independent studies.
+### 3. Gene integration: cross-study recurrence and ranking
+
+Standardise identifiers across studies (Ensembl Gene IDs → HGNC
+symbols, UniProt where needed for STRING), then find genes recurring
+across independent studies. Note the arithmetic: intersecting a
+literal top-5-per-study shortlist across many studies will usually be
+empty, so take a larger per-study candidate set (e.g. the significant,
+adequately expressed genes, or the top 50–100 per study) and rank the
+recurring genes by, in order:
+
+1. **Recurrence** — number of independent studies in which the gene is
+   a candidate;
+2. **Direction consistency** — up- or down-regulated in the same
+   direction in (nearly) all supporting studies (count recurrence
+   within each direction separately; do not mix signs);
+3. **Effect size** — median |shrunken log2FC| across supporting studies;
+4. **Significance** — median padj (or median −log10 padj);
+5. **Expression level** — median baseMean.
+
 Proposed consolidated table:
 
-| Gene ID | Gene Symbol | GEO Studies | log2FC | Adjusted p-value | Open Targets Score |
-|---|---|---|---|---|---|
-| ENSG… | Gene A | GSE001, GSE002 | 1.8 | 0.001 | 0.72 |
-| ENSG… | Gene B | GSE002 | −1.4 | 0.003 | 0.45 |
+| Gene ID | Gene Symbol | Studies supporting (n) | Direction | Median log2FC | Median padj | Median baseMean | Rank |
+|---|---|---|---|---|---|---|---|
+| ENSG… | Gene A | GSE001, GSE002, GSE003 (3) | up | 1.8 | 0.001 | 1,240 | 1 |
+| ENSG… | Gene B | GSE002, GSE004 (2) | down | −1.4 | 0.003 | 860 | 2 |
 
-*(illustrative only)* Prioritise by cross-study recurrence, differential
-expression significance and disease-association evidence.
+*(illustrative only)* The top-ranked recurring genes (a handful to a
+few dozen, set by the evidence) become the seed nodes for the single
+disease-level PPI network in step 4.
 
 ### 4. PPI network construction (STRING, via API)
 
@@ -292,7 +322,7 @@ redundant overlapping networks:
 | Network | Description |
 |---|---|
 | Study-specific | One network per GEO study |
-| Disease-level consensus | Genes supported by multiple studies and/or Open Targets |
+| Disease-level consensus | Genes recurring across multiple GEO studies (step 3 ranking) |
 | Mechanism-specific (optional) | Subnetworks, e.g. neuroinflammation, oxidative stress |
 
 Standardise protein identifiers before merging; remove duplicate nodes;
@@ -313,22 +343,23 @@ consolidated disease-level network feeds hub-gene analysis.
 
 ### 7. Final target prioritisation
 
-Rank candidate targets by combined evidence: (1) GEO differential-expression
-significance, (2) recurrence across independent GEO datasets, (3) Open
-Targets disease association, (4) MCC rank, (5) DMNC rank, (6) supporting
-centrality measures. The number of final targets is set by strength and
-consistency of evidence, **not** an arbitrary fixed count (e.g. five).
+Rank candidate targets by combined evidence: (1) recurrence across
+independent GEO datasets (with consistent direction), (2) median
+effect size (|shrunken log2FC|) and significance across supporting
+studies, (3) expression level (baseMean), (4) MCC rank, (5) DMNC rank,
+(6) supporting centrality measures. The number of final targets is set
+by strength and consistency of evidence, **not** an arbitrary fixed
+count (e.g. five).
 
 ### Condensed workflow
 
-1. GEO study retrieval and metadata screening — search GEO Datasets with the broad term "Epilepsy" (`disease_genes/`)
-3. Differential expression in R (`GEOquery`/`limma`/`DESeq2`; FDR < 0.005, |log2FC| ≥ 1, per study)
-4. Open Targets associated-target retrieval (GraphQL API)
-5. Gene integration: identifier mapping, deduplication, cross-study recurrence
-6. STRING PPI construction/expansion (API; configurable added nodes and confidence)
-7. Network consolidation (study-specific → disease-level consensus; duplicate removal)
-8. Hub-gene identification (cytoHubba / Python; MCC, DMNC, centrality consensus)
-9. Final target prioritisation from combined evidence
+1. GEO study retrieval and metadata screening — search GEO Datasets with the broad term "Epilepsy"; keep RNA-seq studies with available raw counts (`disease_genes/`)
+2. Per-study differential expression in R (`GEOquery`/`DESeq2` on raw counts; own-study normalisation; padj + |log2FC| + baseMean)
+3. Gene integration: identifier mapping, deduplication, cross-study recurrence ranking (direction-consistent)
+4. STRING PPI construction/expansion (API; configurable added nodes and confidence)
+5. Network consolidation (study-specific → disease-level consensus; duplicate removal)
+6. Hub-gene identification (cytoHubba / Python; MCC, DMNC, centrality consensus)
+7. Final target prioritisation from combined evidence
 
 Proposed implementation split: **Python** for automation, API integration,
 data management and network analysis; **R** for GEO differential expression;
@@ -339,7 +370,7 @@ data management and network analysis; **R** for GEO differential expression;
 1. **Disease genes / target prioritisation** — next: search GEO
    Datasets with the broad term "Epilepsy", retrieve and screen the
    GSE datasets, then implement the rest of the draft pipeline above
-   (GEO differential expression + Open Targets → consolidated genes →
+   (per-study DESeq2 on raw counts → cross-study recurrence ranking →
    STRING consensus network → MCC/DMNC consensus hubs); define the exact
    gene set and evidence thresholds as it is built.
 2. **Target prediction** — predict targets for the prioritised compounds
