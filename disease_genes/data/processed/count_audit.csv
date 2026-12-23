@@ -1,0 +1,10 @@
+accession,audit_verdict,audit_reason,chosen_file,source_kind,data_rows_sampled,numeric_cells,integer_frac,negative_frac,header_cols,header_unique_frac,ensg_frac_first_col,evidence_notes
+GSE128300,PASS,PASS_RAW_INTEGER_MATRIX,GSE128300_RNAstrandedRev_simp_2019.mx.txt.gz,text_matrix,599,16772,1.0,0.0,29,1.0,1.0,GSE128300_RNAstrandedRev_simp_2019.mx.txt.gz: int_frac=1.0 neg_frac=0.0 rows=599
+GSE139914,PASS,PASS_RAW_INTEGER_MATRIX,GSE139914_Within_Subject_RawCounts.txt.gz,text_matrix,599,28153,1.0,0.0,47,1.0,0.0,GSE139914_Within_Subject_RawCounts.txt.gz: int_frac=1.0 neg_frac=0.0 rows=599
+GSE168375,PASS_PER_SAMPLE_FILES,PASS_PER_SAMPLE_COUNT_FILES,GSE168375_RAW.tar::GSM5137502_BC1_2.counts.txt.gz,per_sample_count_files_in_tar,400,400,1.0,0.0,2,1.0,1.0,GSE168375_RAW.tar: members_sampled=49 kinds={'per_sample_counts': 49}
+GSE186334,PASS_GUIDE_MAPPED,PASS_RAW_INTEGER_GUIDE_MAPPED,GSE186334_Cx_cyt_CTLvsW0_countTable_edgeR.txt.gz,text_matrix,599,7188,1.0,0.0,13,0.231,1.0,GSE186334_Cx_cyt_CTLvsW0_countTable_edgeR.txt.gz: int_frac=1.0 neg_frac=0.0 rows=599
+GSE190451,FAIL,EXCL_NONINTEGER_OR_NORMALIZED_ONLY,,,,,,,,,,GSE190451_TLE_samples.txt.gz: int_frac=0.0598 neg_frac=0.0 rows=599
+GSE213488,PASS,PASS_RAW_INTEGER_MATRIX,GSE213488_grey_matter_count.csv.gz,text_matrix,599,10183,1.0,0.0,18,1.0,1.0,GSE213488_grey_matter_count.csv.gz: int_frac=1.0 neg_frac=0.0 rows=599
+GSE256068,FAIL,EXCL_NONINTEGER_OR_NORMALIZED_ONLY,,,,,,,,,,GSE256068_processed_data.csv.gz: int_frac=0.0 neg_frac=0.0937 rows=599; GSE256068_raw_data.csv.gz: int_frac=0.0 neg_frac=0.0937 rows=599
+GSE272142,PASS,PASS_RAW_INTEGER_MATRIX,GSE272142_genes.rawcount.anno.xlsx,xlsx_matrix,399,4876,1.0,0.0,18,1.0,0.3283,GSE272142_genes.rawcount.anno.xlsx: int_frac=1.0 neg_frac=0.0 rows=399
+GSE310367,PASS_PER_SAMPLE_FILES,PASS_PER_SAMPLE_COUNT_FILES,GSE310367_RAW.tar::GSM9294683_RE001.counts.rev.txt.gz,per_sample_count_files_in_tar,399,399,1.0,0.0,2,1.0,0.0,GSE310367_RAW.tar: members_sampled=49 kinds={'per_sample_counts': 49}

@@ -1,0 +1,156 @@
+accession,n_samples_soft,library_strategy_values,library_source_values,molecule_values,organism_values,series_supplementary_files,platform_ids,soft_file
+GSE100670,12,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE100670_H9_Processed_File.txt.gz,GPL16791,GSE100670_family.soft.gz
+GSE106601,16,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE106601_MyoblastCounts.xlsx;GSE106601_PatientCounts.xlsx;GSE106601_RAW.tar,GPL15433,GSE106601_family.soft.gz
+GSE111458,2,RNA-Seq,transcriptomic,polyA RNA,Homo sapiens,GSE111458_RAW.tar;GSE111458_mini_dropseq.README.txt,GPL16791,GSE111458_family.soft.gz
+GSE127871,12,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE127871_RAW.tar,GPL16791,GSE127871_family.soft.gz
+GSE128300,28,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE128300_RNAstrandedRev_simp_2019.mx.txt.gz,GPL10999,GSE128300_family.soft.gz
+GSE128301,81,MBD-Seq;RNA-Seq,genomic;transcriptomic,genomic DNA;total RNA,Homo sapiens,,GPL10999,GSE128301_family.soft.gz
+GSE131475,6,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE131475_Processed_datafiles.xlsx,GPL20301,GSE131475_family.soft.gz
+GSE134697,36,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE134697_CountMatrix.tsv.gz,GPL16791,GSE134697_family.soft.gz
+GSE137663,13,RNA-Seq,transcriptomic,polyA RNA,Homo sapiens,GSE137663_Combined_STARReadsPerGene_CDKL5.xlsx,GPL20301,GSE137663_family.soft.gz
+GSE139914,56,ATAC-seq;RNA-Seq,genomic;transcriptomic,genomic DNA;total RNA,Homo sapiens,GSE139914_RAW.tar;GSE139914_Within_Subject_CPM.txt.gz;GSE139914_Within_Subject_RawCounts.txt.gz;GSE139914_Within_Subject_scATACseq_matrix.h5.gz;GSE139914_Within_Subject_snRNAseq_Counts.txt.gz;GSE139914_Within_Subject_snRNAseq_Counts_NewBatch.txt.gz,GPL18573;GPL24676,GSE139914_family.soft.gz
+GSE140393,26,RNA-Seq,transcriptomic,nuclear RNA;total RNA,Homo sapiens,GSE140393_RAW.tar;GSE140393_rldnormalized_EGFR.txt.gz;GSE140393_rldnormalized_nuclei.txt.gz,GPL16791;GPL20301,GSE140393_family.soft.gz
+GSE140702,130,RNA-Seq,transcriptomic,polyA RNA;total RNA,Homo sapiens,GSE140702_RAW.tar,GPL20301,GSE140702_family.soft.gz
+GSE142306,7,RNA-Seq,transcriptomic,polyA RNA,Homo sapiens,GSE142306_AC_countMatrix.xlsx,GPL16791,GSE142306_family.soft.gz
+GSE145073,25,ATAC-seq;RNA-Seq,genomic;transcriptomic,genomic DNA;total RNA,Homo sapiens,GSE145073_ATACseq.rpm.txt.gz;GSE145073_RAW.tar;GSE145073_RNAseq.DESeq.norm.txt.gz,GPL16791;GPL18573,GSE145073_family.soft.gz
+GSE145122,4,RNA-Seq,transcriptomic,polyA RNA,Homo sapiens,GSE145122_RAW.tar,GPL24676,GSE145122_family.soft.gz
+GSE151512,32,RNA-Seq,transcriptomic,polyA RNA,Homo sapiens,GSE151512_CBD_SKNBE2_TimeCourse_RNAseq_merged_cuffdiffmerged_cuffdiff.txt.gz;GSE151512_CBD_SKNBE2_TimeCourse_RNAseq_merged_cufflinks_merged.txt.gz,GPL20301,GSE151512_family.soft.gz
+GSE153669,7,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE153669_RAW.tar,GPL15520,GSE153669_family.soft.gz
+GSE156243,6,RNA-Seq,transcriptomic,polyA RNA,Homo sapiens,GSE156243_CKO_CWT_1021_downregulated_genes.txt.gz;GSE156243_CKO_CWT_1246_upregulated_genes.txt.gz;GSE156243_CWT_2_CKO_4_Salmon_gene_count_table.txt.gz,GPL18573,GSE156243_family.soft.gz
+GSE159851,17,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE159851_Schaffenrath_RNAseq_GBM_BM_control.csv.gz,GPL20301,GSE159851_family.soft.gz
+GSE160189,10,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE160189_Hippo_Counts.csv.gz,GPL24676,GSE160189_family.soft.gz
+GSE165994,16,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE165994_bulkRNA_counts.txt.gz,GPL16791,GSE165994_family.soft.gz
+GSE165995,2,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE165995_RAW.tar,GPL16791,GSE165995_family.soft.gz
+GSE165996,25,RNA-Seq,transcriptomic,polyA RNA;total RNA,Homo sapiens,GSE165996_RAW.tar,GPL16791,GSE165996_family.soft.gz
+GSE168375,49,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE168375_RAW.tar,GPL20301,GSE168375_family.soft.gz
+GSE173731,43,RNA-Seq,transcriptomic,nuclear RNA,Homo sapiens,GSE173731_brain.BBB.human.counts.rds.gz;GSE173731_brain.BBB.human.meta.rds.gz;GSE173731_brain.BBB.humanHD.counts.rds.gz;GSE173731_brain.BBB.humanHD.meta.rds.gz,GPL16791;GPL24676,GSE173731_family.soft.gz
+GSE175477,12,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE175477_SARTools_DESeq2_report_1.zip;GSE175477_SARTools_DESeq2_report_2.zip;GSE175477_SARTools_DESeq2_tables_1.zip;GSE175477_SARTools_DESeq2_tables_2.zip,GPL15520,GSE175477_family.soft.gz
+GSE180670,4,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE180670_RAW.tar;GSE180670_all_batch.sctransform_matrix.csv.gz;GSE180670_batch1.counts_matrix.csv.gz;GSE180670_batch2.counts_matrix.csv.gz;GSE180670_meta_data.single_cell_annotation.csv.gz,GPL24676,GSE180670_family.soft.gz
+GSE181404,8,RNA-Seq,transcriptomic,polyA RNA,Homo sapiens,GSE181404_bulkRNA_Expected_Counts.csv.gz,GPL16791,GSE181404_family.soft.gz
+GSE183635,2351,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE183635_TEP_Count_Matrix.RData.gz;GSE183635_TEP_Count_Matrix_TSOO.RData.gz,GPL16791;GPL20301,GSE183635_family.soft.gz
+GSE185632,7,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE185632_circRNA.count.txt.gz;GSE185632_mRNA.lncRNA.count.fpkm.txt.gz,GPL20301,GSE185632_family.soft.gz
+GSE186334,68,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE186334_Cx_cyt_CTLvsW0_countTable_edgeR.txt.gz;GSE186334_Cx_cyt_CTLvsW0_sigGenesFDR005.txt.gz;GSE186334_Cx_cyt_CTLvsW4_countTable_edgeR.txt.gz;GSE186334_Cx_cyt_CTLvsW4_sigGenesFDR005.txt.gz;GSE186334_Cx_cyt_PREvsPOST_countTable_edgeR.txt.gz;GSE186334_Cx_cyt_PREvsPOST_sigGenesFDR005.txt.gz;GSE186334_Cx_nuc_CTLvsW0_countTable_edgeR.txt.gz;GSE186334_Cx_nuc_CTLvsW0_sigGenesFDR005.txt.gz;GSE186334_Cx_nuc_CTLvsW4_countTable_edgeR.txt.gz;GSE186334_Cx_nuc_CTLvsW4_sigGenesFDR005.txt.gz;GSE186334_Cx_nuc_PREvsPOST_countTable_edgeR.txt.gz;GSE186334_Cx_nuc_PREvsPOST_sigGenesFDR005.txt.gz;GSE186334_Hip_cyt_CTLvsW0_countTable_edgeR.txt.gz;GSE186334_Hip_cyt_CTLvsW0_sigGenesFDR005.txt.gz;GSE186334_Hip_nuc_CTLvsW0_countTable_edgeR.txt.gz;GSE186334_Hip_nuc_CTLvsW0_sigGenesFDR005.txt.gz;GSE186334_Normalized_counts.txt.gz;GSE186334_circRNA_raw_counts.txt.gz;GSE186334_cx_cyt_w0_circRNA_DE.txt.gz;GSE186334_cx_cyt_w4_circRNA_DE.txt.gz;GSE186334_cx_nuc_w0_circRNA_DE.txt.gz;GSE186334_cx_nuc_w4_circRNA_DE.txt.gz;GSE186334_guide_Cx_cyt_CTLvsW0.txt.gz;GSE186334_guide_Cx_cyt_CTLvsW4.txt.gz;GSE186334_guide_Cx_cyt_PREvsPOST.txt.gz;GSE186334_guide_Cx_nuc_CTLvsW0.txt.gz;GSE186334_guide_Cx_nuc_CTLvsW4.txt.gz;GSE186334_guide_Cx_nuc_PREvsPOST.txt.gz;GSE186334_guide_Hip_cyt_CTLvsW0.txt.gz;GSE186334_guide_Hip_nuc_CTLvsW0.txt.gz;GSE186334_hip_cyt_w0_circRNA_DE.txt.gz;GSE186334_hip_nuc_w0_circRNA_DE.txt.gz;GSE186334_hip_vs_cx_cyt_circRNA_DE.txt.gz;GSE186334_hip_vs_cx_nuc_circRNA_DE.txt.gz;GSE186334_nuc_vs_cyt_cx_circRNA_DE.txt.gz;GSE186334_nuc_vs_cyt_hip_circRNA_DE.txt.gz;GSE186334_w4_vs_w0_cx_cyt_circRNA_DE.txt.gz;GSE186334_w4_vs_w0_cx_nuc_circRNA_DE.txt.gz,GPL20301,GSE186334_family.soft.gz
+GSE188219,15,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE188219_RAW.tar,GPL30882,GSE188219_family.soft.gz
+GSE190451,6,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE190451_TLE_samples.txt.gz,GPL24676,GSE190451_family.soft.gz
+GSE190452,8,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE190452_RAW.tar,GPL24676,GSE190452_family.soft.gz
+GSE196953,2,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE196953_RAW.tar;GSE196953_cell_metadata.csv.gz,GPL24676,GSE196953_family.soft.gz
+GSE197903,7,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE197903_15qdel_DE_results.txt.gz;GSE197903_RAW.tar,GPL24676,GSE197903_family.soft.gz
+GSE200984,37,OTHER;RNA-Seq,transcriptomic;transcriptomic single cell,total RNA,Homo sapiens,GSE200984_RAW.tar,GPL21697;GPL24676,GSE200984_family.soft.gz
+GSE201048,11,RNA-Seq,transcriptomic single cell,total RNA,Homo sapiens,GSE201048_RAW.tar;GSE201048_brain_imm_all_cells_25_cluster.rds.gz,GPL18573,GSE201048_family.soft.gz
+GSE206614,18,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE206614_count_matrix.txt.gz,GPL16791,GSE206614_family.soft.gz
+GSE208574,15,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE208574_16p13_11del_cortical.csv.gz,GPL23934,GSE208574_family.soft.gz
+GSE208672,14,RNA-Seq,transcriptomic single cell,total RNA,Homo sapiens,GSE208672_Seurat_allsamples.rds.gz,GPL18573,GSE208672_family.soft.gz
+GSE210043,8,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE210043_Normalized_files_from_Galaxy.txt.gz;GSE210043_p-value_file_from_Galaxy.txt.gz,GPL20301,GSE210043_family.soft.gz
+GSE210670,6,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE210670_RAW.tar,GPL24676,GSE210670_family.soft.gz
+GSE211696,24,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE211696_gene_counts.csv.gz;GSE211696_gene_counts.txt.gz;GSE211696_gene_fpkm.csv.gz;GSE211696_gene_fpkm.txt.gz,GPL24676,GSE211696_family.soft.gz
+GSE213364,6,RNA-Seq,transcriptomic single cell,total RNA,Homo sapiens,GSE213364_RAW.tar,GPL24676,GSE213364_family.soft.gz
+GSE213488,35,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE213488_grey_matter_count.csv.gz;GSE213488_white_matter_count.csv.gz,GPL16791,GSE213488_family.soft.gz
+GSE215362,24,RNA-Seq,transcriptomic single cell,total RNA,Homo sapiens,GSE215362_RAW.tar,GPL18573;GPL24676,GSE215362_family.soft.gz
+GSE216877,4,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE216877_DG_RNAseq_data_processed.csv.gz;GSE216877_DG_RNAseq_data_processed_annotations.csv.gz;GSE216877_barcodes.tsv.gz;GSE216877_genes.tsv.gz;GSE216877_matrix.mtx.gz,GPL11154,GSE216877_family.soft.gz
+GSE217726,16,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE217726_RAW.tar,GPL16791,GSE217726_family.soft.gz
+GSE218022,6,RNA-Seq,transcriptomic single cell,total RNA,Homo sapiens,GSE218022_barcodes.tsv.gz;GSE218022_genes.tsv.gz;GSE218022_matrix.mtx.gz;GSE218022_metadata.csv.gz,GPL24676,GSE218022_family.soft.gz
+GSE220916,42,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE220916_RAW.tar,GPL16791,GSE220916_family.soft.gz
+GSE221849,7,RNA-Seq,transcriptomic single cell,polyA RNA,Homo sapiens,GSE221849_RAW.tar,GPL24676,GSE221849_family.soft.gz
+GSE222520,21,RNA-Seq,transcriptomic single cell,total RNA,Homo sapiens,GSE222520_RAW.tar,GPL24676,GSE222520_family.soft.gz
+GSE226815,3,RNA-Seq,transcriptomic,nuclear RNA,Homo sapiens,GSE226815_RAW.tar,GPL24676,GSE226815_family.soft.gz
+GSE228500,130,OTHER;RNA-Seq,transcriptomic;transcriptomic single cell,total RNA,Homo sapiens,GSE228500_RAW.tar,GPL18573;GPL21697;GPL24676,GSE228500_family.soft.gz
+GSE228926,31,RNA-Seq;ncRNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE228926_Supplementary_Table_2_RNAseq_CorticOs_D_105.xlsx;GSE228926_Supplementary_Table_3_SmallRNAseq_CorticOs_D105.xlsx;GSE228926_Supplementary_Table_5_RNAseq_brainOs_D_18_mmp9_treat.xlsx,GPL24676,GSE228926_family.soft.gz
+GSE229004,53,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE229004_Complete_columndata.txt.gz;GSE229004_merged_gene_counts_D0D5.txt.gz;GSE229004_merged_gene_counts_D28.txt.gz;GSE229004_merged_gene_counts_siRNAD28.txt.gz,GPL24676,GSE229004_family.soft.gz
+GSE229956,2,RNA-Seq,transcriptomic,polyA RNA,Homo sapiens,GSE229956_UMI_count.csv.gz;GSE229956_cell_barcode.csv.gz,GPL24676,GSE229956_family.soft.gz
+GSE230467,598,RNA-Seq,transcriptomic single cell,polyA RNA,Homo sapiens,GSE230467_MGE_counts_gene_level.txt.gz;GSE230467_MGE_metadata_filtered.txt.gz,GPL20301,GSE230467_family.soft.gz
+GSE230562,12,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE230562_AEDtestis.unq.refseq.umi.dat.gz,GPL24676,GSE230562_family.soft.gz
+GSE236082,17,RNA-Seq,transcriptomic single cell,total RNA,Homo sapiens,GSE236082_barcodes.tsv.gz;GSE236082_genes.tsv.gz;GSE236082_matrix.mtx.gz;GSE236082_metadata.tsv.gz,GPL24676,GSE236082_family.soft.gz
+GSE237779,11,RNA-Seq,transcriptomic single cell,polyA RNA,Homo sapiens,GSE237779_integrated_seurat_object_CD45_scRNAseq.rds.gz,GPL24676,GSE237779_family.soft.gz
+GSE240337,36,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE240337_NormalizedCounts.txt.gz;GSE240337_RAW.tar,GPL16791,GSE240337_family.soft.gz
+GSE241521,1,RNA-Seq,transcriptomic single cell,nuclear RNA,Homo sapiens,GSE241521_RAW.tar,GPL24676,GSE241521_family.soft.gz
+GSE244091,40,RNA-Seq,transcriptomic,polyA RNA,Homo sapiens,GSE244091_raw_read_counts.csv.gz,GPL24676,GSE244091_family.soft.gz
+GSE244124,16,RNA-Seq,transcriptomic,polyA RNA,Homo sapiens,GSE244124_RNAseq_16normal_FPKM.xlsx,GPL24676,GSE244124_family.soft.gz
+GSE245113,1,RNA-Seq,transcriptomic single cell,total RNA,Homo sapiens,GSE245113_RAW.tar,GPL24676,GSE245113_family.soft.gz
+GSE247367,80,RNA-Seq,transcriptomic,polyA RNA,Homo sapiens,GSE247367_raw_read_counts.csv.gz,GPL24676,GSE247367_family.soft.gz
+GSE247368,12,RNA-Seq,transcriptomic single cell,total RNA,Homo sapiens,GSE247368_RAW.tar,GPL24676,GSE247368_family.soft.gz
+GSE248252,2,RNA-Seq,transcriptomic single cell,polyA RNA,Homo sapiens,GSE248252_UMI_count_SVZ.csv.gz;GSE248252_cell_barcode_SVZ.csv.gz,GPL24676,GSE248252_family.soft.gz
+GSE252323,25,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE252323_LEAT_RNAseq_rawcount.txt.gz,GPL24676,GSE252323_family.soft.gz
+GSE252419,17,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE252419_all.tpm.txt.gz,GPL24676,GSE252419_family.soft.gz
+GSE252497,7,RNA-Seq,transcriptomic single cell,total RNA,Homo sapiens,GSE252497_RAW.tar,GPL24676,GSE252497_family.soft.gz
+GSE255223,6,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE255223_gene_expression_anno.xls.gz,GPL24676,GSE255223_family.soft.gz
+GSE256068,162,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE256068_processed_data.csv.gz;GSE256068_raw_data.csv.gz,GPL24676,GSE256068_family.soft.gz
+GSE256142,18,RNA-Seq,transcriptomic,polyA RNA,Homo sapiens,GSE256142_ImPheNet_counts_1_v2.csv.gz;GSE256142_ImPheNet_counts_2.csv.gz,GPL18573,GSE256142_family.soft.gz
+GSE263618,12,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE263618_Normalized_counts.txt.gz,GPL24676,GSE263618_family.soft.gz
+GSE266155,6,RNA-Seq,transcriptomic single cell,total RNA,Homo sapiens,GSE266155_RAW.tar,GPL24676,GSE266155_family.soft.gz
+GSE266305,7,RNA-Seq,transcriptomic,nuclear RNA,Homo sapiens,GSE266305_RAW.tar,GPL24676,GSE266305_family.soft.gz
+GSE268714,19,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE268714_EPILEPSY.BULK.RNAseq.Count.txt.gz,GPL24676,GSE268714_family.soft.gz
+GSE268807,22,OTHER,genomic;transcriptomic,genomic DNA;polyA RNA,Homo sapiens,GSE268807_G120_D_FL_barcodes.tsv.gz;GSE268807_G120_D_FL_features.tsv.gz;GSE268807_G120_D_FL_matrix.mtx.gz;GSE268807_G120_D_TL_barcodes.tsv.gz;GSE268807_G120_D_TL_features.tsv.gz;GSE268807_G120_D_TL_matrix.mtx.gz;GSE268807_G120_F1_N_barcodes.tsv.gz;GSE268807_G120_F1_N_features.tsv.gz;GSE268807_G120_F1_N_matrix.mtx.gz;GSE268807_G129_D_barcodes.tsv.gz;GSE268807_G129_D_features.tsv.gz;GSE268807_G129_D_matrix.mtx.gz;GSE268807_G133_D_FL_barcodes.tsv.gz;GSE268807_G133_D_FL_features.tsv.gz;GSE268807_G133_D_FL_matrix.mtx.gz;GSE268807_G133_N_FL_barcodes.tsv.gz;GSE268807_G133_N_FL_features.tsv.gz;GSE268807_G133_N_FL_matrix.mtx.gz;GSE268807_G150_D_barcodes.tsv.gz;GSE268807_G150_D_features.tsv.gz;GSE268807_G150_D_matrix.mtx.gz;GSE268807_G159_D_barcodes.tsv.gz;GSE268807_G159_D_features.tsv.gz;GSE268807_G159_D_matrix.mtx.gz;GSE268807_G171_D_barcodes.tsv.gz;GSE268807_G171_D_features.tsv.gz;GSE268807_G171_D_matrix.mtx.gz;GSE268807_G187_D_barcodes.tsv.gz;GSE268807_G187_D_features.tsv.gz;GSE268807_G187_D_matrix.mtx.gz;GSE268807_G210_D_barcodes.tsv.gz;GSE268807_G210_D_features.tsv.gz;GSE268807_G210_D_matrix.mtx.gz,GPL20795;GPL24676,GSE268807_family.soft.gz
+GSE272030,20,RNA-Seq,transcriptomic,polyA RNA,Homo sapiens,GSE272030_RAW.tar;GSE272030_raw_counts.txt.gz,GPL24676,GSE272030_family.soft.gz
+GSE272142,12,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE272142_genes.fpkm.anno.xlsx;GSE272142_genes.rawcount.anno.xlsx,GPL16791,GSE272142_family.soft.gz
+GSE274180,6,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE274180_FPKM_all_samples.txt.gz,GPL24676,GSE274180_family.soft.gz
+GSE276338,21,ChIP-Seq;RNA-Seq,genomic;transcriptomic,genomic DNA;polyA RNA,Homo sapiens,GSE276338_ML16FB_hg19_HistoneMod_Peaks.tsv.gz;GSE276338_RNA_gene_exp_diff.tsv.gz,GPL10999,GSE276338_family.soft.gz
+GSE276483,34,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE276483_counts.txt.gz,GPL34281,GSE276483_family.soft.gz
+GSE276494,4,RNA-Seq,transcriptomic single cell,total RNA,Homo sapiens,GSE276494_RAW.tar,GPL24676,GSE276494_family.soft.gz
+GSE277844,32,OTHER;RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE277844_raw_counts.txt.gz,GPL18573,GSE277844_family.soft.gz
+GSE279752,15,RNA-Seq,transcriptomic,polyA RNA,Homo sapiens,GSE279752_Normalized_Counts_All_Samples.csv.gz;GSE279752_PDS_-_Age_32_vs._Control_-_Age_32.txt.gz;GSE279752_PhpC_-_Age_32_vs._Control_-_Age_32.txt.gz;GSE279752_Raw_Counts_All_Samples.csv.gz;GSE279752_readme_sample_to_prcd_data.txt,GPL15520,GSE279752_family.soft.gz
+GSE281425,16,OTHER;RNA-Seq,genomic;transcriptomic,genomic DNA;total RNA,Homo sapiens,GSE281425_RAW.tar;GSE281425_gene_count.txt.gz;GSE281425_gene_fpkm.txt.gz,GPL15520;GPL34284,GSE281425_family.soft.gz
+GSE281622,6,RNA-Seq,transcriptomic single cell,nuclear RNA,Homo sapiens,GSE281622_RAW.tar,GPL24676,GSE281622_family.soft.gz
+GSE282281,8,RNA-Seq,transcriptomic single cell,total RNA,Homo sapiens,GSE282281_RAW.tar,GPL24676,GSE282281_family.soft.gz
+GSE283775,14,RNA-Seq,transcriptomic single cell,total RNA,Homo sapiens,GSE283775_Seurat_scRNA_seq.rds.gz,GPL18573,GSE283775_family.soft.gz
+GSE283776,19,RNA-Seq,transcriptomic single cell,total RNA,Homo sapiens,GSE283776_Seurat_snRNA_seq.rds.gz,GPL18573,GSE283776_family.soft.gz
+GSE284073,8,ATAC-seq;RNA-Seq,genomic single cell;transcriptomic single cell,genomic DNA;polyA RNA,Homo sapiens,GSE284073_G23_GM_barcodes.tsv.gz;GSE284073_G23_GM_features.tsv.gz;GSE284073_G23_GM_matrix.mtx.gz;GSE284073_G23_WM_barcodes.tsv.gz;GSE284073_G23_WM_features.tsv.gz;GSE284073_G23_WM_matrix.mtx.gz;GSE284073_G39_GM_barcodes.tsv.gz;GSE284073_G39_GM_features.tsv.gz;GSE284073_G39_GM_matrix.mtx.gz;GSE284073_G39_WM_barcodes.tsv.gz;GSE284073_G39_WM_features.tsv.gz;GSE284073_G39_WM_matrix.mtx.gz,GPL24676,GSE284073_family.soft.gz
+GSE285498,12,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE285498_Raw_gene_counts.txt.gz,GPL16791,GSE285498_family.soft.gz
+GSE286261,6,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE286261_RAW.tar,GPL28038,GSE286261_family.soft.gz
+GSE287216,15,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE287216_all_featurecountsPDE.txt.gz,GPL24676,GSE287216_family.soft.gz
+GSE288939,60,ATAC-seq;RNA-Seq,genomic single cell;transcriptomic single cell,genomic DNA;polyA RNA,Homo sapiens,GSE288939_ivs_atac_barcodes.tsv.gz;GSE288939_ivs_atac_features.tsv.gz;GSE288939_ivs_atac_matrix.mtx.gz;GSE288939_ivs_rna_barcodes.tsv.gz;GSE288939_ivs_rna_features.tsv.gz;GSE288939_ivs_rna_matrix.mtx.gz;GSE288939_mea_atac_barcodes.tsv.gz;GSE288939_mea_atac_features.tsv.gz;GSE288939_mea_atac_matrix.mtx.gz;GSE288939_mea_rna_barcodes.tsv.gz;GSE288939_mea_rna_features.tsv.gz;GSE288939_mea_rna_matrix.mtx.gz,GPL34284,GSE288939_family.soft.gz
+GSE289689,24,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE289689_gene_count.xlsx;GSE289689_gene_fpkm.xlsx,GPL34281,GSE289689_family.soft.gz
+GSE290300,18,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE290300_raw_counts_all_samples.csv.gz,GPL24676,GSE290300_family.soft.gz
+GSE291019,18,RNA-Seq,transcriptomic single cell,nuclear RNA,Homo sapiens,GSE291019_RAW.tar,GPL24676,GSE291019_family.soft.gz
+GSE294081,10,RNA-Seq,transcriptomic single cell,total RNA,Homo sapiens,GSE294081_barcodes.tsv.gz;GSE294081_features.tsv.gz;GSE294081_matrix.mtx.gz,GPL18573,GSE294081_family.soft.gz
+GSE295166,9,ATAC-seq;RNA-Seq,genomic single cell;transcriptomic single cell,genomic DNA;total RNA,Homo sapiens,GSE295166_CTRL2_B1_filtered_feature_bc_matrix.h5;GSE295166_CTRL3_B1_filtered_feature_bc_matrix.h5;GSE295166_RAW.tar;GSE295166_SMS2_B1_filtered_feature_bc_matrix.h5,GPL20301,GSE295166_family.soft.gz
+GSE295236,6,RNA-Seq,transcriptomic single cell,total RNA,Homo sapiens,GSE295236_RAW.tar,GPL34284,GSE295236_family.soft.gz
+GSE296038,12,RNA-Seq,transcriptomic single cell,polyA RNA,Homo sapiens,GSE296038_RAW.tar,GPL34281,GSE296038_family.soft.gz
+GSE296512,25,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE296512_normalized_counts_all.txt.gz;GSE296512_raw_counts_all.txt.gz,GPL24676,GSE296512_family.soft.gz
+GSE296775,10,OTHER;RNA-Seq,other;transcriptomic single cell,other;polyA RNA,Homo sapiens,GSE296775_RAW.tar,GPL34284,GSE296775_family.soft.gz
+GSE297730,1,RNA-Seq,transcriptomic,polyA RNA,Homo sapiens,GSE297730_RAW.tar,GPL20795,GSE297730_family.soft.gz
+GSE297948,12,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE297948_all_counts_hg38.Rmatrix.txt.gz,GPL34284,GSE297948_family.soft.gz
+GSE300378,33,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE300378_Andreani_counts.txt.gz,GPL18573,GSE300378_family.soft.gz
+GSE302285,6,RNA-Seq,transcriptomic single cell,nuclear RNA,Homo sapiens,GSE302285_RAW.tar,GPL34281,GSE302285_family.soft.gz
+GSE302421,3,RNA-Seq,transcriptomic single cell,total RNA,Homo sapiens,GSE302421_RAW.tar;GSE302421_features.tsv.gz,GPL24676,GSE302421_family.soft.gz
+GSE302570,40,RNA-Seq,transcriptomic,polyA RNA,Homo sapiens,GSE302570_TPM_counts-ALL_samples-ALL_GENES_salmon.csv.gz,GPL34284,GSE302570_family.soft.gz
+GSE303810,8,RNA-Seq,transcriptomic single cell,nuclear RNA,Homo sapiens,GSE303810_exprMatrix_counts.tsv.gz;GSE303810_exprMatrix_normalised.tsv.gz;GSE303810_metaData.tsv.gz;GSE303810_tSNE_coords.tsv.gz,GPL24676,GSE303810_family.soft.gz
+GSE305132,68,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE305132_counts_comb_bulk_in_vitro_ASO_exp.tsv.gz;GSE305132_counts_comb_bulk_in_vitro_ASO_exp_E22.tsv.gz,GPL28038,GSE305132_family.soft.gz
+GSE305135,45,RNA-Seq,transcriptomic,polyA RNA,Homo sapiens,GSE305135_Bulk_Singleron_in_vitro_basic_char_counts_comb.csv.gz;GSE305135_Bulk_Singleron_in_vitro_basic_char_v06_add_samples_counts_comb.csv.gz,GPL24676,GSE305135_family.soft.gz
+GSE305139,12,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE305139_raw_counts_tissue_bulk.tsv.gz,GPL30173,GSE305139_family.soft.gz
+GSE305509,15,RNA-Seq,transcriptomic single cell,total RNA,Homo sapiens,GSE305509_RAW.tar,GPL24676,GSE305509_family.soft.gz
+GSE307429,6,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE307429_gene_counts.txt.gz,GPL24676,GSE307429_family.soft.gz
+GSE309355,4,RNA-Seq,transcriptomic single cell,total RNA,Homo sapiens,GSE309355_HBS_donor1and2untifn_clustered_named.Rdata.gz,GPL30173,GSE309355_family.soft.gz
+GSE309691,12,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE309691_AA263_5_DMSO_results.csv.gz;GSE309691_AA263_DMSO_results.csv.gz;GSE309691_AA263yne_DMSO_results.csv.gz,GPL28038,GSE309691_family.soft.gz
+GSE310367,49,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE310367_RAW.tar,GPL24676,GSE310367_family.soft.gz
+GSE311389,24,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE311389_processed_data_all_samples.xls.xlsx;GSE311389_raw_counts_all_samples.xls.xlsx,GPL24676,GSE311389_family.soft.gz
+GSE314834,6,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE314834_normalized_counts.csv.gz;GSE314834_raw_counts_all.csv.gz,GPL20301,GSE314834_family.soft.gz
+GSE316559,21,RNA-Seq,transcriptomic,polyA RNA,Homo sapiens,GSE316559_MIP_RNAseq_TPM.txt.gz,GPL24676,GSE316559_family.soft.gz
+GSE316724,16,RNA-Seq,transcriptomic,polyA RNA,Homo sapiens,GSE316724_batch1_rsem_gene-counts.tsv.gz;GSE316724_batch1_rsem_gene-tpms.tsv.gz;GSE316724_batch2_rsem_gene-counts.tsv.gz;GSE316724_batch2_rsem_gene-tpms.tsv.gz,GPL34284,GSE316724_family.soft.gz
+GSE318030,4,RNA-Seq,transcriptomic single cell,nuclear RNA,Homo sapiens,GSE318030_processed_data.tar.gz,GPL21697,GSE318030_family.soft.gz
+GSE319077,18,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE319077_raw_counts_withAnnotation.tsv.gz,GPL24676,GSE319077_family.soft.gz
+GSE319821,3,RNA-Seq,transcriptomic single cell,polyA RNA,Homo sapiens,GSE319821_RAW.tar,GPL34281,GSE319821_family.soft.gz
+GSE322511,8,RNA-Seq,transcriptomic,polyA RNA,Homo sapiens,GSE322511_output.tsv.gz,GPL34284,GSE322511_family.soft.gz
+GSE322851,45,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE322851_counts.txt.gz,GPL29480,GSE322851_family.soft.gz
+GSE323991,16,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE323991_RAW.tar,GPL18460,GSE323991_family.soft.gz
+GSE324211,4,RNA-Seq,transcriptomic single cell,total RNA,Homo sapiens,GSE324211_RAW.tar,GPL24676;GPL29480,GSE324211_family.soft.gz
+GSE328077,12,RNA-Seq,transcriptomic single cell,nuclear RNA,Homo sapiens,GSE328077_RAW.tar,GPL24676,GSE328077_family.soft.gz
+GSE328221,12,RNA-Seq,transcriptomic single cell,total RNA,Homo sapiens,GSE328221_RAW.tar,GPL20301,GSE328221_family.soft.gz
+GSE329848,18,RNA-Seq,transcriptomic,polyA RNA,Homo sapiens,GSE329848_salmon.merged.gene_tpm.tsv.gz,GPL24676,GSE329848_family.soft.gz
+GSE344273,6,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE344273_CACNA1C_gene_counts.csv.gz,GPL34281,GSE344273_family.soft.gz
+GSE346191,3,RNA-Seq,transcriptomic single cell,total RNA,Homo sapiens,GSE346191_RAW.tar;GSE346191_feature_reference.csv.gz,GPL24676,GSE346191_family.soft.gz
+GSE346441,2,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE346441_RAW.tar,GPL24676,GSE346441_family.soft.gz
+GSE348596,15,RNA-Seq,transcriptomic single cell,nuclear RNA,Homo sapiens,GSE348596_RAW.tar,GPL24676,GSE348596_family.soft.gz
+GSE350826,5,RNA-Seq,transcriptomic single cell,nuclear RNA,Homo sapiens,GSE350826_RAW.tar,GPL24676,GSE350826_family.soft.gz
+GSE351605,40,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE351605_normalized_counts.txt.gz,GPL9052,GSE351605_family.soft.gz
+GSE62731,4,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE62731_RAW.tar,GPL11154,GSE62731_family.soft.gz
+GSE64018,24,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE64018_FPKMnormalization.R.gz;GSE64018_adjfpkm_12asd_12ctl.txt.gz;GSE64018_countlevel_12asd_12ctl.txt.gz,GPL11154,GSE64018_family.soft.gz
+GSE67835,466,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE67835_RAW.tar,GPL15520;GPL18573,GSE67835_family.soft.gz
+GSE70935,18,RNA-Seq,transcriptomic,polyA RNA,Homo sapiens,GSE70935_RAW.tar,GPL11154,GSE70935_family.soft.gz
+GSE71058,22,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE71058_RNA_rawcounts_12samples_22alignments.txt.gz,GPL11154,GSE71058_family.soft.gz
+GSE72202,3,RNA-Seq,transcriptomic,polyA RNA,Homo sapiens,GSE72202_RAW.tar,GPL16791,GSE72202_family.soft.gz
+GSE72204,19,ChIP-Seq;RNA-Seq,genomic;transcriptomic,genomic DNA;polyA RNA;total RNA,Homo sapiens,GSE72204_RAW.tar,GPL16791;GPL17692,GSE72204_family.soft.gz
+GSE80338,16,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE80338_RAW.tar,GPL18460,GSE80338_family.soft.gz
+GSE86426,6,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE86426_fpkm_for_iPSC_NA_Neuron.txt.gz,GPL16791,GSE86426_family.soft.gz
+GSE89843,779,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE89843_Best_et_al_Cancer_Cell_2017_Table_S1_conversion_to_GEO.xlsx;GSE89843_TEP_Count_Matrix.txt.gz,GPL16791,GSE89843_family.soft.gz
+GSE94744,44,RNA-Seq,transcriptomic,total RNA,Homo sapiens,GSE94744_RAW.tar,GPL18460,GSE94744_family.soft.gz
+GSE99937,28,ChIP-Seq;RNA-Seq,genomic;transcriptomic,genomic DNA;total RNA,Homo sapiens,GSE99937_NKX2-1.binding.narrowpeaks.macs2.bed.gz;GSE99937_all.gene_counts.txt.gz,GPL16791,GSE99937_family.soft.gz

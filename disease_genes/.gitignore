@@ -1,0 +1,4 @@
+# Regenerable GEO downloads (re-fetched by geo_step1_screening.py stages)
+data/raw/geo_soft/
+data/raw/geo_suppl/
+__pycache__/

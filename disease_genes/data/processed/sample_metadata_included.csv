@@ -1,0 +1,244 @@
+accession,gsm,title,group,source,disease,diagnosis,group_char,condition,disease_state,patient_diagnosis,tissue,sample_type,library_strategy,library_source,characteristics_all
+GSE128300,GSM3670903,KK1-RNA,case,Resected brain sample,FCD,IIb,,,,,brain,,RNA-Seq,transcriptomic,diagnosis: IIb | disease: FCD | tissue: brain
+GSE128300,GSM3670904,KK3-RNA,case,Resected brain sample,FCD,IIb,,,,,brain,,RNA-Seq,transcriptomic,diagnosis: IIb | disease: FCD | tissue: brain
+GSE128300,GSM3670905,KK4-RNA,case,Resected brain sample,FCD,IIb,,,,,brain,,RNA-Seq,transcriptomic,diagnosis: IIb | disease: FCD | tissue: brain
+GSE128300,GSM3670906,KK5-RNA,case,Resected brain sample,FCD,IIb,,,,,brain,,RNA-Seq,transcriptomic,diagnosis: IIb | disease: FCD | tissue: brain
+GSE128300,GSM3670907,KK6-RNA,case,Resected brain sample,FCD,IIb,,,,,brain,,RNA-Seq,transcriptomic,diagnosis: IIb | disease: FCD | tissue: brain
+GSE128300,GSM3670908,KK7-RNA,case,Resected brain sample,FCD,IIa,,,,,brain,,RNA-Seq,transcriptomic,diagnosis: IIa | disease: FCD | tissue: brain
+GSE128300,GSM3670909,KK8-RNA,case,Resected brain sample,FCD,IIa,,,,,brain,,RNA-Seq,transcriptomic,diagnosis: IIa | disease: FCD | tissue: brain
+GSE128300,GSM3670910,KK9-RNA,case,Resected brain sample,FCD,IIa,,,,,brain,,RNA-Seq,transcriptomic,diagnosis: IIa | disease: FCD | tissue: brain
+GSE128300,GSM3670911,KK10-RNA,case,Resected brain sample,FCD,IIa,,,,,brain,,RNA-Seq,transcriptomic,diagnosis: IIa | disease: FCD | tissue: brain
+GSE128300,GSM3670912,KK11-RNA,case,Resected brain sample,FCD,IIa,,,,,brain,,RNA-Seq,transcriptomic,diagnosis: IIa | disease: FCD | tissue: brain
+GSE128300,GSM3670913,KK12-RNA,case,Resected brain sample,FCD,IIa,,,,,brain,,RNA-Seq,transcriptomic,diagnosis: IIa | disease: FCD | tissue: brain
+GSE128300,GSM3670914,KK13-RNA,case,Resected brain sample,FCD,Ia  X  Y N,,,,,brain,,RNA-Seq,transcriptomic,diagnosis: Ia  X  Y N | disease: FCD | tissue: brain
+GSE128300,GSM3670915,KK14-RNA,case,Resected brain sample,FCD,Ia  X  Y N,,,,,brain,,RNA-Seq,transcriptomic,diagnosis: Ia  X  Y N | disease: FCD | tissue: brain
+GSE128300,GSM3670916,KK15-RNA,case,Resected brain sample,FCD,Ia  X  Y N,,,,,brain,,RNA-Seq,transcriptomic,diagnosis: Ia  X  Y N | disease: FCD | tissue: brain
+GSE128300,GSM3670917,KK16-RNA,case,Resected brain sample,FCD,Ia  X  Y N,,,,,brain,,RNA-Seq,transcriptomic,diagnosis: Ia  X  Y N | disease: FCD | tissue: brain
+GSE128300,GSM3670918,KK17-RNA,control,Resected brain sample,Non-epilepsy,Non-epilepsy,,,,,brain,,RNA-Seq,transcriptomic,diagnosis: Non-epilepsy | disease: Non-epilepsy | tissue: brain
+GSE128300,GSM3670919,KK18-RNA,control,Resected brain sample,Non-epilepsy,Non-epilepsy,,,,,brain,,RNA-Seq,transcriptomic,diagnosis: Non-epilepsy | disease: Non-epilepsy | tissue: brain
+GSE128300,GSM3670920,KK19-RNA,control,Resected brain sample,Non-epilepsy,Non-epilepsy,,,,,brain,,RNA-Seq,transcriptomic,diagnosis: Non-epilepsy | disease: Non-epilepsy | tissue: brain
+GSE128300,GSM3670921,KK20-RNA,control,Resected brain sample,Non-epilepsy,Non-epilepsy,,,,,brain,,RNA-Seq,transcriptomic,diagnosis: Non-epilepsy | disease: Non-epilepsy | tissue: brain
+GSE128300,GSM3670922,KK21-RNA,control,Resected brain sample,Non-epilepsy,Non-epilepsy,,,,,brain,,RNA-Seq,transcriptomic,diagnosis: Non-epilepsy | disease: Non-epilepsy | tissue: brain
+GSE128300,GSM3670923,KK22-RNA,control,Resected brain sample,Non-epilepsy,Non-epilepsy,,,,,brain,,RNA-Seq,transcriptomic,diagnosis: Non-epilepsy | disease: Non-epilepsy | tissue: brain
+GSE128300,GSM3670924,KK23-RNA,case,Resected brain sample,HS - Epilepsy,HS - Epilepsy,,,,,brain,,RNA-Seq,transcriptomic,diagnosis: HS - Epilepsy | disease: HS - Epilepsy | tissue: brain
+GSE128300,GSM3670925,KK24-RNA,case,Resected brain sample,HS - Epilepsy,HS - Epilepsy,,,,,brain,,RNA-Seq,transcriptomic,diagnosis: HS - Epilepsy | disease: HS - Epilepsy | tissue: brain
+GSE128300,GSM3670926,KK25-RNA,case,Resected brain sample,HS - Epilepsy,HS - Epilepsy,,,,,brain,,RNA-Seq,transcriptomic,diagnosis: HS - Epilepsy | disease: HS - Epilepsy | tissue: brain
+GSE128300,GSM3670927,KK26-RNA,case,Resected brain sample,HS - Epilepsy,HS - Epilepsy,,,,,brain,,RNA-Seq,transcriptomic,diagnosis: HS - Epilepsy | disease: HS - Epilepsy | tissue: brain
+GSE128300,GSM3670928,KK27-RNA,case,Resected brain sample,HS - Epilepsy,HS - Epilepsy,,,,,brain,,RNA-Seq,transcriptomic,diagnosis: HS - Epilepsy | disease: HS - Epilepsy | tissue: brain
+GSE128300,GSM3670929,KK28-RNA,control,Resected brain sample,Non-epilepsy,Non-epilepsy,,,,,brain,,RNA-Seq,transcriptomic,diagnosis: Non-epilepsy | disease: Non-epilepsy | tissue: brain
+GSE128300,GSM3670930,KK29-RNA,control,Resected brain sample,Non-epilepsy,Non-epilepsy,,,,,brain,,RNA-Seq,transcriptomic,diagnosis: Non-epilepsy | disease: Non-epilepsy | tissue: brain
+GSE139914,GSM4148734,EpBB02,case,Brodmann Area 38,,Epilepsy,,,,,Brodmann Area 38,Post-mortem,RNA-Seq,transcriptomic,age (years): 27 | batch: 2 | brainbank: UMB BTB | diagnosis: Epilepsy | epilepsy duration (years): unknown | ethnicity: Non-Hispanic | hemisphere: L | pmi (hours): 24 | protocol: Protocol 1 | race: Black | rin: 7.3 | sample type: Post-mortem | sex: F | tissue: Brodmann Area 38
+GSE139914,GSM4148735,EpBB03,case,Brodmann Area 38,,Epilepsy,,,,,Brodmann Area 38,Post-mortem,RNA-Seq,transcriptomic,age (years): 28 | batch: 2 | brainbank: UMB BTB | diagnosis: Epilepsy | epilepsy duration (years): unknown | ethnicity: Hispanic | hemisphere: L | pmi (hours): 22 | protocol: Protocol 1 | race: White | rin: 8.2 | sample type: Post-mortem | sex: M | tissue: Brodmann Area 38
+GSE139914,GSM4148736,EpBB04,case,Brodmann Area 38,,Epilepsy,,,,,Brodmann Area 38,Post-mortem,RNA-Seq,transcriptomic,age (years): 48 | batch: 2 | brainbank: UMB BTB | diagnosis: Epilepsy | epilepsy duration (years): unknown | ethnicity: Non-Hispanic | hemisphere: L | pmi (hours): 10 | protocol: Protocol 1 | race: White | rin: 7.7 | sample type: Post-mortem | sex: M | tissue: Brodmann Area 38
+GSE139914,GSM4148737,EpBB05,case,Brodmann Area 38,,Epilepsy,,,,,Brodmann Area 38,Post-mortem,RNA-Seq,transcriptomic,age (years): 32 | batch: 2 | brainbank: UMB BTB | diagnosis: Epilepsy | epilepsy duration (years): unknown | ethnicity: Non-Hispanic | hemisphere: L | pmi (hours): 28 | protocol: Protocol 1 | race: White | rin: 6.4 | sample type: Post-mortem | sex: F | tissue: Brodmann Area 38
+GSE139914,GSM4148738,EpBB06,case,Brodmann Area 38,,Epilepsy,,,,,Brodmann Area 38,Post-mortem,RNA-Seq,transcriptomic,age (years): 27 | batch: 2 | brainbank: UMB BTB | diagnosis: Epilepsy | epilepsy duration (years): unknown | ethnicity: Non-Hispanic | hemisphere: L | pmi (hours): 30 | protocol: Protocol 1 | race: Black | rin: 6.1 | sample type: Post-mortem | sex: F | tissue: Brodmann Area 38
+GSE139914,GSM4148739,EpBB07,case,Brodmann Area 38,,Epilepsy,,,,,Brodmann Area 38,Post-mortem,RNA-Seq,transcriptomic,age (years): 24 | batch: 2 | brainbank: UMB BTB | diagnosis: Epilepsy | epilepsy duration (years): unknown | ethnicity: Non-Hispanic | hemisphere: L | pmi (hours): 39 | protocol: Protocol 1 | race: White | rin: 6 | sample type: Post-mortem | sex: M | tissue: Brodmann Area 38
+GSE139914,GSM4148740,EpBB08,case,Brodmann Area 38,,Epilepsy,,,,,Brodmann Area 38,Post-mortem,RNA-Seq,transcriptomic,age (years): 49 | batch: 2 | brainbank: UMB BTB | diagnosis: Epilepsy | epilepsy duration (years): unknown | ethnicity: Non-Hispanic | hemisphere: L | pmi (hours): 26 | protocol: Protocol 1 | race: White | rin: 8.1 | sample type: Post-mortem | sex: M | tissue: Brodmann Area 38
+GSE139914,GSM4148741,EpBB09,case,Brodmann Area 38,,Epilepsy,,,,,Brodmann Area 38,Post-mortem,RNA-Seq,transcriptomic,age (years): 33 | batch: 2 | brainbank: UMB BTB | diagnosis: Epilepsy | epilepsy duration (years): unknown | ethnicity: Non-Hispanic | hemisphere: L | pmi (hours): 25 | protocol: Protocol 1 | race: Black | rin: 6.8 | sample type: Post-mortem | sex: M | tissue: Brodmann Area 38
+GSE139914,GSM4148742,Tamm_1543,control,Brodmann Area 38,,Healthy,,,,,Brodmann Area 38,Post-mortem,RNA-Seq,transcriptomic,age (years): 50 | batch: 1 | brainbank: CTLab | diagnosis: Healthy | epilepsy duration (years): NA | ethnicity: Non-Hispanic | hemisphere: L | pmi (hours): 15 | protocol: Protocol 1 | race: White | rin: 7.7 | sample type: Post-mortem | sex: M | tissue: Brodmann Area 38
+GSE139914,GSM4148743,Tamm_1544,control,Brodmann Area 38,,Healthy,,,,,Brodmann Area 38,Post-mortem,RNA-Seq,transcriptomic,age (years): 29 | batch: 1 | brainbank: CTLab | diagnosis: Healthy | epilepsy duration (years): NA | ethnicity: Non-Hispanic | hemisphere: L | pmi (hours): 27 | protocol: Protocol 1 | race: White | rin: 6.1 | sample type: Post-mortem | sex: M | tissue: Brodmann Area 38
+GSE139914,GSM4148744,Tamm_1545,control,Brodmann Area 38,,Healthy,,,,,Brodmann Area 38,Post-mortem,RNA-Seq,transcriptomic,age (years): 36 | batch: 1 | brainbank: CTLab | diagnosis: Healthy | epilepsy duration (years): NA | ethnicity: Non-Hispanic | hemisphere: R | pmi (hours): 23 | protocol: Protocol 1 | race: White | rin: 7.3 | sample type: Post-mortem | sex: M | tissue: Brodmann Area 38
+GSE139914,GSM4148745,Tamm_1546,control,Brodmann Area 38,,Healthy,,,,,Brodmann Area 38,Post-mortem,RNA-Seq,transcriptomic,age (years): 34 | batch: 1 | brainbank: CTLab | diagnosis: Healthy | epilepsy duration (years): NA | ethnicity: Non-Hispanic | hemisphere: R | pmi (hours): 23 | protocol: Protocol 1 | race: White | rin: 5.6 | sample type: Post-mortem | sex: M | tissue: Brodmann Area 38
+GSE139914,GSM4148746,Tamm_1547,control,Brodmann Area 38,,Healthy,,,,,Brodmann Area 38,Post-mortem,RNA-Seq,transcriptomic,age (years): 48 | batch: 1 | brainbank: CTLab | diagnosis: Healthy | epilepsy duration (years): NA | ethnicity: Non-Hispanic | hemisphere: L | pmi (hours): 15 | protocol: Protocol 1 | race: White | rin: 7.4 | sample type: Post-mortem | sex: M | tissue: Brodmann Area 38
+GSE139914,GSM4148747,Tamm_1548,control,Brodmann Area 38,,Healthy,,,,,Brodmann Area 38,Post-mortem,RNA-Seq,transcriptomic,age (years): 40 | batch: 1 | brainbank: CTLab | diagnosis: Healthy | epilepsy duration (years): NA | ethnicity: Non-Hispanic | hemisphere: R | pmi (hours): 10 | protocol: Protocol 1 | race: White | rin: 5.2 | sample type: Post-mortem | sex: M | tissue: Brodmann Area 38
+GSE139914,GSM4148748,Tamm_1550,control,Brodmann Area 38,,Healthy,,,,,Brodmann Area 38,Post-mortem,RNA-Seq,transcriptomic,age (years): 19 | batch: 1 | brainbank: CTLab | diagnosis: Healthy | epilepsy duration (years): NA | ethnicity: Non-Hispanic | hemisphere: R | pmi (hours): 20 | protocol: Protocol 1 | race: White | rin: 7.1 | sample type: Post-mortem | sex: M | tissue: Brodmann Area 38
+GSE139914,GSM4148749,Tamm_1551,control,Brodmann Area 38,,Healthy,,,,,Brodmann Area 38,Post-mortem,RNA-Seq,transcriptomic,age (years): 41 | batch: 1 | brainbank: CTLab | diagnosis: Healthy | epilepsy duration (years): NA | ethnicity: Non-Hispanic | hemisphere: R | pmi (hours): 24 | protocol: Protocol 1 | race: White | rin: 6.6 | sample type: Post-mortem | sex: M | tissue: Brodmann Area 38
+GSE139914,GSM4148750,Tamm_1552,control,Brodmann Area 38,,Healthy,,,,,Brodmann Area 38,Post-mortem,RNA-Seq,transcriptomic,age (years): 45 | batch: 1 | brainbank: CTLab | diagnosis: Healthy | epilepsy duration (years): NA | ethnicity: Non-Hispanic | hemisphere: L | pmi (hours): 22 | protocol: Protocol 1 | race: White | rin: 7.1 | sample type: Post-mortem | sex: F | tissue: Brodmann Area 38
+GSE139914,GSM4148751,Tamm_1553,control,Brodmann Area 38,,Healthy,,,,,Brodmann Area 38,Post-mortem,RNA-Seq,transcriptomic,age (years): 20 | batch: 1 | brainbank: CTLab | diagnosis: Healthy | epilepsy duration (years): NA | ethnicity: Non-Hispanic | hemisphere: L | pmi (hours): 21 | protocol: Protocol 1 | race: White | rin: 7.9 | sample type: Post-mortem | sex: M | tissue: Brodmann Area 38
+GSE139914,GSM4148752,Tamm_1555,control,Brodmann Area 38,,Healthy,,,,,Brodmann Area 38,Post-mortem,RNA-Seq,transcriptomic,age (years): 31 | batch: 1 | brainbank: CTLab | diagnosis: Healthy | epilepsy duration (years): NA | ethnicity: Non-Hispanic | hemisphere: L | pmi (hours): 16 | protocol: Protocol 1 | race: White | rin: 5.7 | sample type: Post-mortem | sex: M | tissue: Brodmann Area 38
+GSE139914,GSM4148753,Tamm_1556,control,Brodmann Area 38,,Healthy,,,,,Brodmann Area 38,Post-mortem,RNA-Seq,transcriptomic,age (years): 46 | batch: 1 | brainbank: CTLab | diagnosis: Healthy | epilepsy duration (years): NA | ethnicity: Non-Hispanic | hemisphere: L | pmi (hours): 22 | protocol: Protocol 1 | race: White | rin: 6.9 | sample type: Post-mortem | sex: M | tissue: Brodmann Area 38
+GSE168375,GSM5137502,Peritumor_BC1,other,cerebral cortex,,,,,,peritumor,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: peritumor | sequencing batch: 2
+GSE168375,GSM5137503,Peritumor_BC3,other,cerebral cortex,,,,,,peritumor,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: peritumor | sequencing batch: 2
+GSE168375,GSM5137504,Epilepsy_BC4,case,cerebral cortex,,,,,,epilepsy,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: epilepsy | sequencing batch: 2
+GSE168375,GSM5137505,Control_BC5,control,cerebral cortex,,,,,,control,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: control | sequencing batch: 2
+GSE168375,GSM5137506,Epilepsy_BC6,case,cerebral cortex,,,,,,epilepsy,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: epilepsy | sequencing batch: 1
+GSE168375,GSM5137507,Epilepsy_BC12,case,cerebral cortex,,,,,,epilepsy,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: epilepsy | sequencing batch: 1
+GSE168375,GSM5137508,Epilepsy_BC13,case,cerebral cortex,,,,,,epilepsy,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: epilepsy | sequencing batch: 2
+GSE168375,GSM5137509,Epilepsy_BC15,case,cerebral cortex,,,,,,epilepsy,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: epilepsy | sequencing batch: 2
+GSE168375,GSM5137510,Epilepsy_BC16,case,cerebral cortex,,,,,,epilepsy,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: epilepsy | sequencing batch: 2
+GSE168375,GSM5137511,Control_BC17,control,cerebral cortex,,,,,,control,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: control | sequencing batch: 2
+GSE168375,GSM5137512,Epilepsy_BC18,case,cerebral cortex,,,,,,epilepsy,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: epilepsy | sequencing batch: 2
+GSE168375,GSM5137513,Peritumor_BC20,other,cerebral cortex,,,,,,peritumor,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: peritumor | sequencing batch: 2
+GSE168375,GSM5137514,Control_BC24,control,cerebral cortex,,,,,,control,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: control | sequencing batch: 2
+GSE168375,GSM5137515,Control_BC28,control,cerebral cortex,,,,,,control,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: control | sequencing batch: 2
+GSE168375,GSM5137516,Control_BC29,control,cerebral cortex,,,,,,control,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: control | sequencing batch: 2
+GSE168375,GSM5137517,Epilepsy_BC30,case,cerebral cortex,,,,,,epilepsy,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: epilepsy | sequencing batch: 2
+GSE168375,GSM5137518,Epilepsy_BC31,case,cerebral cortex,,,,,,epilepsy,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: epilepsy | sequencing batch: 2
+GSE168375,GSM5137519,Control_BC34,control,cerebral cortex,,,,,,control,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: control | sequencing batch: 2
+GSE168375,GSM5137520,Control_BC35,control,cerebral cortex,,,,,,control,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: control | sequencing batch: 2
+GSE168375,GSM5137521,Control_BC36,control,cerebral cortex,,,,,,control,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: control | sequencing batch: 2
+GSE168375,GSM5137522,Epilepsy_BC38,case,cerebral cortex,,,,,,epilepsy,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: epilepsy | sequencing batch: 2
+GSE168375,GSM5137523,Epilepsy_BC1_4,case,cerebral cortex,,,,,,epilepsy,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: epilepsy | sequencing batch: 4
+GSE168375,GSM5137524,Epilepsy_BC2_4,case,cerebral cortex,,,,,,epilepsy,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: epilepsy | sequencing batch: 4
+GSE168375,GSM5137525,Epilepsy_BC3_4,case,cerebral cortex,,,,,,epilepsy,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: epilepsy | sequencing batch: 4
+GSE168375,GSM5137526,Control_BC4_4,control,cerebral cortex,,,,,,control,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: control | sequencing batch: 4
+GSE168375,GSM5137527,Epilepsy_BC5_1,case,cerebral cortex,,,,,,epilepsy,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: epilepsy | sequencing batch: 1
+GSE168375,GSM5137528,Epilepsy_BC5_4,case,cerebral cortex,,,,,,epilepsy,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: epilepsy | sequencing batch: 4
+GSE168375,GSM5137529,Epilepsy_BC6_4,case,cerebral cortex,,,,,,epilepsy,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: epilepsy | sequencing batch: 4
+GSE168375,GSM5137530,Epilepsy_BC8_4,case,cerebral cortex,,,,,,epilepsy,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: epilepsy | sequencing batch: 4
+GSE168375,GSM5137531,Peritumor_BC10_4,other,cerebral cortex,,,,,,peritumor,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: peritumor | sequencing batch: 4
+GSE168375,GSM5137532,Control_BC11_4,control,cerebral cortex,,,,,,control,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: control | sequencing batch: 4
+GSE168375,GSM5137533,Epilepsy_BC12_4,case,cerebral cortex,,,,,,epilepsy,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: epilepsy | sequencing batch: 4
+GSE168375,GSM5137534,Epilepsy_BC13_4,case,cerebral cortex,,,,,,epilepsy,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: epilepsy | sequencing batch: 4
+GSE168375,GSM5137535,Epilepsy_BC14_4,case,cerebral cortex,,,,,,epilepsy,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: epilepsy | sequencing batch: 4
+GSE168375,GSM5137536,Peritumor_BC15_4,other,cerebral cortex,,,,,,peritumor,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: peritumor | sequencing batch: 4
+GSE168375,GSM5137537,Control_BC18_4,control,cerebral cortex,,,,,,control,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: control | sequencing batch: 4
+GSE168375,GSM5137538,Epilepsy_BC19_4,case,cerebral cortex,,,,,,epilepsy,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: epilepsy | sequencing batch: 4
+GSE168375,GSM5137539,Epilepsy_BC20_4,case,cerebral cortex,,,,,,epilepsy,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: epilepsy | sequencing batch: 4
+GSE168375,GSM5137540,Epilepsy_BC21_4,case,cerebral cortex,,,,,,epilepsy,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: epilepsy | sequencing batch: 4
+GSE168375,GSM5137541,Epilepsy_BC22_3,case,cerebral cortex,,,,,,epilepsy,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: epilepsy | sequencing batch: 3
+GSE168375,GSM5137542,Epilepsy_BC22_4,case,cerebral cortex,,,,,,epilepsy,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: epilepsy | sequencing batch: 4
+GSE168375,GSM5137543,Epilepsy_BC27_3,case,cerebral cortex,,,,,,epilepsy,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: epilepsy | sequencing batch: 3
+GSE168375,GSM5137544,Epilepsy_BC32_3,case,cerebral cortex,,,,,,epilepsy,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: epilepsy | sequencing batch: 3
+GSE168375,GSM5137545,Control_BC37_3,control,cerebral cortex,,,,,,control,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: control | sequencing batch: 3
+GSE168375,GSM5137546,Peritumor_BC39_3,other,cerebral cortex,,,,,,peritumor,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: peritumor | sequencing batch: 3
+GSE168375,GSM5137547,Epilepsy_BC41_4,case,cerebral cortex,,,,,,epilepsy,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: epilepsy | sequencing batch: 4
+GSE168375,GSM5137548,Epilepsy_BC44_4,case,cerebral cortex,,,,,,epilepsy,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: epilepsy | sequencing batch: 4
+GSE168375,GSM5137549,Epilepsy_BC45_4,case,cerebral cortex,,,,,,epilepsy,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: epilepsy | sequencing batch: 4
+GSE168375,GSM5137550,Epilepsy_BC46_4,case,cerebral cortex,,,,,,epilepsy,,,RNA-Seq,transcriptomic,cell type: astrocytes | patient diagnosis: epilepsy | sequencing batch: 4
+GSE186334,GSM5643898,Cortex_cytoplasm_control1 [Cx_cyt_C02-05],control,Cortex,,,,,,,Cortex,Postmortem controls,RNA-Seq,transcriptomic,fraction: Cytoplasm | sample type: Postmortem controls | tissue: Cortex
+GSE186334,GSM5643899,Cortex_cytoplasm_control3 [Cx_cyt_C05-93],control,Cortex,,,,,,,Cortex,Postmortem controls,RNA-Seq,transcriptomic,fraction: Cytoplasm | sample type: Postmortem controls | tissue: Cortex
+GSE186334,GSM5643900,Cortex_cytoplasm_control4 [Cx_cyt_S02-071],control,Cortex,,,,,,,Cortex,Postmortem controls,RNA-Seq,transcriptomic,fraction: Cytoplasm | sample type: Postmortem controls | tissue: Cortex
+GSE186334,GSM5643901,Cortex_cytoplasm_control5 [Cx_cyt_S12-002],control,Cortex,,,,,,,Cortex,Postmortem controls,RNA-Seq,transcriptomic,fraction: Cytoplasm | sample type: Postmortem controls | tissue: Cortex
+GSE186334,GSM5643902,Cortex_cytoplasm_control6 [Cx_cyt_S10-109],control,Cortex,,,,,,,Cortex,Postmortem controls,RNA-Seq,transcriptomic,fraction: Cytoplasm | sample type: Postmortem controls | tissue: Cortex
+GSE186334,GSM5643903,Cortex_cytoplasm_control7 [Cx_cyt_S11-028],control,Cortex,,,,,,,Cortex,Postmortem controls,RNA-Seq,transcriptomic,fraction: Cytoplasm | sample type: Postmortem controls | tissue: Cortex
+GSE186334,GSM5643904,Cortex_cytoplasm_mTLE non-HS1 [Cx_cyt_E06-13],case,Cortex,,,,,,,Cortex,mTLE non-HS,RNA-Seq,transcriptomic,fraction: Cytoplasm | sample type: mTLE non-HS | tissue: Cortex
+GSE186334,GSM5643905,Cortex_cytoplasm_mTLE non-HS2 [Cx_cyt_E05-35],case,Cortex,,,,,,,Cortex,mTLE non-HS,RNA-Seq,transcriptomic,fraction: Cytoplasm | sample type: mTLE non-HS | tissue: Cortex
+GSE186334,GSM5643906,Cortex_cytoplasm_mTLE non-HS3 [Cx_cyt_E05-33],case,Cortex,,,,,,,Cortex,mTLE non-HS,RNA-Seq,transcriptomic,fraction: Cytoplasm | sample type: mTLE non-HS | tissue: Cortex
+GSE186334,GSM5643907,Cortex_cytoplasm_mTLE non-HS6 [Cx_cyt_E07-21],case,Cortex,,,,,,,Cortex,mTLE non-HS,RNA-Seq,transcriptomic,fraction: Cytoplasm | sample type: mTLE non-HS | tissue: Cortex
+GSE186334,GSM5643908,Cortex_cytoplasm_mTLE non-HS7 [Cx_cyt_E07-24],case,Cortex,,,,,,,Cortex,mTLE non-HS,RNA-Seq,transcriptomic,fraction: Cytoplasm | sample type: mTLE non-HS | tissue: Cortex
+GSE186334,GSM5643909,Cortex_cytoplasm_mTLE non-HS8 [Cx_cyt_E11-18],case,Cortex,,,,,,,Cortex,mTLE non-HS,RNA-Seq,transcriptomic,fraction: Cytoplasm | sample type: mTLE non-HS | tissue: Cortex
+GSE186334,GSM5643910,Cortex_cytoplasm_mTLE+HS9 [Cx_cyt_E05-03],case,Cortex,,,,,,,Cortex,mTLE+HS,RNA-Seq,transcriptomic,fraction: Cytoplasm | sample type: mTLE+HS | tissue: Cortex
+GSE186334,GSM5643911,Cortex_cytoplasm_mTLE+HS10 [Cx_cyt_E06-21],case,Cortex,,,,,,,Cortex,mTLE+HS,RNA-Seq,transcriptomic,fraction: Cytoplasm | sample type: mTLE+HS | tissue: Cortex
+GSE186334,GSM5643912,Cortex_cytoplasm_mTLE+HS11 [Cx_cyt_E08-17],case,Cortex,,,,,,,Cortex,mTLE+HS,RNA-Seq,transcriptomic,fraction: Cytoplasm | sample type: mTLE+HS | tissue: Cortex
+GSE186334,GSM5643913,Cortex_cytoplasm_mTLE+HS12 [Cx_cyt_E06-19],case,Cortex,,,,,,,Cortex,mTLE+HS,RNA-Seq,transcriptomic,fraction: Cytoplasm | sample type: mTLE+HS | tissue: Cortex
+GSE186334,GSM5643914,Cortex_cytoplasm_mTLE+HS13 [Cx_cyt_E07-28],case,Cortex,,,,,,,Cortex,mTLE+HS,RNA-Seq,transcriptomic,fraction: Cytoplasm | sample type: mTLE+HS | tissue: Cortex
+GSE186334,GSM5643915,Cortex_cytoplasm_mTLE+HS14 [Cx_cyt_E11-17],case,Cortex,,,,,,,Cortex,mTLE+HS,RNA-Seq,transcriptomic,fraction: Cytoplasm | sample type: mTLE+HS | tissue: Cortex
+GSE186334,GSM5643916,Cortex_cytoplasm_mTLE non-HS15_post [Cx_cyt_E15-06-Post],case,Cortex,,,,,,,Cortex,mTLE non-HS,RNA-Seq,transcriptomic,fraction: Cytoplasm | sample type: mTLE non-HS | tissue: Cortex
+GSE186334,GSM5643917,Cortex_cytoplasm_mTLE non-HS15_pre [Cx_cyt_E15-06-Pre],case,Cortex,,,,,,,Cortex,mTLE non-HS,RNA-Seq,transcriptomic,fraction: Cytoplasm | sample type: mTLE non-HS | tissue: Cortex
+GSE186334,GSM5643918,Cortex_cytoplasm_mTLE non-HS16_post [Cx_cyt_E15-07-Post],case,Cortex,,,,,,,Cortex,mTLE non-HS,RNA-Seq,transcriptomic,fraction: Cytoplasm | sample type: mTLE non-HS | tissue: Cortex
+GSE186334,GSM5643919,Cortex_cytoplasm_mTLE non-HS16_pre [Cx_cyt_E15-07-Pre],case,Cortex,,,,,,,Cortex,mTLE non-HS,RNA-Seq,transcriptomic,fraction: Cytoplasm | sample type: mTLE non-HS | tissue: Cortex
+GSE186334,GSM5643920,Cortex_cytoplasm_mTLE non-HS17_post [Cx_cyt_015-02-Post],case,Cortex,,,,,,,Cortex,mTLE non-HS,RNA-Seq,transcriptomic,fraction: Cytoplasm | sample type: mTLE non-HS | tissue: Cortex
+GSE186334,GSM5643921,Cortex_cytoplasm_mTLE non-HS17_pre [Cx_cyt_015-02-Pre],case,Cortex,,,,,,,Cortex,mTLE non-HS,RNA-Seq,transcriptomic,fraction: Cytoplasm | sample type: mTLE non-HS | tissue: Cortex
+GSE186334,GSM5643922,Cortex_nucleus_control1 [Cx_nuc_C02-05],control,Cortex,,,,,,,Cortex,Postmortem controls,RNA-Seq,transcriptomic,fraction: Nucleus | sample type: Postmortem controls | tissue: Cortex
+GSE186334,GSM5643923,Cortex_nucleus_control3 [Cx_nuc_C05-93],control,Cortex,,,,,,,Cortex,Postmortem controls,RNA-Seq,transcriptomic,fraction: Nucleus | sample type: Postmortem controls | tissue: Cortex
+GSE186334,GSM5643924,Cortex_nucleus_control4 [Cx_nuc_S02-071],control,Cortex,,,,,,,Cortex,Postmortem controls,RNA-Seq,transcriptomic,fraction: Nucleus | sample type: Postmortem controls | tissue: Cortex
+GSE186334,GSM5643925,Cortex_nucleus_control5 [Cx_nuc_S12-002],control,Cortex,,,,,,,Cortex,Postmortem controls,RNA-Seq,transcriptomic,fraction: Nucleus | sample type: Postmortem controls | tissue: Cortex
+GSE186334,GSM5643926,Cortex_nucleus_control6 [Cx_nuc_S10-109],control,Cortex,,,,,,,Cortex,Postmortem controls,RNA-Seq,transcriptomic,fraction: Nucleus | sample type: Postmortem controls | tissue: Cortex
+GSE186334,GSM5643927,Cortex_nucleus_control7 [Cx_nuc_S11-028],control,Cortex,,,,,,,Cortex,Postmortem controls,RNA-Seq,transcriptomic,fraction: Nucleus | sample type: Postmortem controls | tissue: Cortex
+GSE186334,GSM5643928,Cortex_nucleus_mTLE non-HS1 [Cx_nuc_E06-13],case,Cortex,,,,,,,Cortex,mTLE non-HS,RNA-Seq,transcriptomic,fraction: Nucleus | sample type: mTLE non-HS | tissue: Cortex
+GSE186334,GSM5643929,Cortex_nucleus_mTLE non-HS2 [Cx_nuc_E05-35],case,Cortex,,,,,,,Cortex,mTLE non-HS,RNA-Seq,transcriptomic,fraction: Nucleus | sample type: mTLE non-HS | tissue: Cortex
+GSE186334,GSM5643930,Cortex_nucleus_mTLE non-HS3 [Cx_nuc_E05-33],case,Cortex,,,,,,,Cortex,mTLE non-HS,RNA-Seq,transcriptomic,fraction: Nucleus | sample type: mTLE non-HS | tissue: Cortex
+GSE186334,GSM5643931,Cortex_nucleus_mTLE non-HS6 [Cx_nuc_E07-21],case,Cortex,,,,,,,Cortex,mTLE non-HS,RNA-Seq,transcriptomic,fraction: Nucleus | sample type: mTLE non-HS | tissue: Cortex
+GSE186334,GSM5643932,Cortex_nucleus_mTLE non-HS7 [Cx_nuc_E07-24],case,Cortex,,,,,,,Cortex,mTLE non-HS,RNA-Seq,transcriptomic,fraction: Nucleus | sample type: mTLE non-HS | tissue: Cortex
+GSE186334,GSM5643933,Cortex_nucleus_mTLE non-HS8 [Cx_nuc_E11-18],case,Cortex,,,,,,,Cortex,mTLE non-HS,RNA-Seq,transcriptomic,fraction: Nucleus | sample type: mTLE non-HS | tissue: Cortex
+GSE186334,GSM5643934,Cortex_nucleus_mTLE+HS9 [Cx_nuc_E05-03],case,Cortex,,,,,,,Cortex,mTLE+HS,RNA-Seq,transcriptomic,fraction: Nucleus | sample type: mTLE+HS | tissue: Cortex
+GSE186334,GSM5643935,Cortex_nucleus_mTLE+HS10 [Cx_nuc_E06-21],case,Cortex,,,,,,,Cortex,mTLE+HS,RNA-Seq,transcriptomic,fraction: Nucleus | sample type: mTLE+HS | tissue: Cortex
+GSE186334,GSM5643936,Cortex_nucleus_mTLE+HS11 [Cx_nuc_E08-17],case,Cortex,,,,,,,Cortex,mTLE+HS,RNA-Seq,transcriptomic,fraction: Nucleus | sample type: mTLE+HS | tissue: Cortex
+GSE186334,GSM5643937,Cortex_nucleus_mTLE+HS12 [Cx_nuc_E06-19],case,Cortex,,,,,,,Cortex,mTLE+HS,RNA-Seq,transcriptomic,fraction: Nucleus | sample type: mTLE+HS | tissue: Cortex
+GSE186334,GSM5643938,Cortex_nucleus_mTLE+HS13 [Cx_nuc_E07-28],case,Cortex,,,,,,,Cortex,mTLE+HS,RNA-Seq,transcriptomic,fraction: Nucleus | sample type: mTLE+HS | tissue: Cortex
+GSE186334,GSM5643939,Cortex_nucleus_mTLE+HS14 [Cx_nuc_E11-17],case,Cortex,,,,,,,Cortex,mTLE+HS,RNA-Seq,transcriptomic,fraction: Nucleus | sample type: mTLE+HS | tissue: Cortex
+GSE186334,GSM5643940,Cortex_nucleus_mTLE non-HS15_post [Cx_nuc_E15-06-Post],case,Cortex,,,,,,,Cortex,mTLE non-HS,RNA-Seq,transcriptomic,fraction: Nucleus | sample type: mTLE non-HS | tissue: Cortex
+GSE186334,GSM5643941,Cortex_nucleus_mTLE non-HS15_pre [Cx_nuc_E15-06-Pre],case,Cortex,,,,,,,Cortex,mTLE non-HS,RNA-Seq,transcriptomic,fraction: Nucleus | sample type: mTLE non-HS | tissue: Cortex
+GSE186334,GSM5643942,Cortex_nucleus_mTLE non-HS16_post [Cx_nuc_E15-07-Post],case,Cortex,,,,,,,Cortex,mTLE non-HS,RNA-Seq,transcriptomic,fraction: Nucleus | sample type: mTLE non-HS | tissue: Cortex
+GSE186334,GSM5643943,Cortex_nucleus_mTLE non-HS16_pre [Cx_nuc_E15-07-Pre],case,Cortex,,,,,,,Cortex,mTLE non-HS,RNA-Seq,transcriptomic,fraction: Nucleus | sample type: mTLE non-HS | tissue: Cortex
+GSE186334,GSM5643944,Cortex_nucleus_mTLE non-HS17_post [Cx_nuc_015-02-Post],case,Cortex,,,,,,,Cortex,mTLE non-HS,RNA-Seq,transcriptomic,fraction: Nucleus | sample type: mTLE non-HS | tissue: Cortex
+GSE186334,GSM5643945,Cortex_nucleus_mTLE non-HS17_pre [Cx_nuc_015-02-Pre],case,Cortex,,,,,,,Cortex,mTLE non-HS,RNA-Seq,transcriptomic,fraction: Nucleus | sample type: mTLE non-HS | tissue: Cortex
+GSE186334,GSM5643946,Hippocampus_cytoplasm_control1 [Hip_cyt_C02-05],control,Hippocampus,,,,,,,Hippocampus,Postmortem controls,RNA-Seq,transcriptomic,fraction: Cytoplasm | sample type: Postmortem controls | tissue: Hippocampus
+GSE186334,GSM5643947,Hippocampus_cytoplasm_control2 [Hip_cyt_C04-05],control,Hippocampus,,,,,,,Hippocampus,Postmortem controls,RNA-Seq,transcriptomic,fraction: Cytoplasm | sample type: Postmortem controls | tissue: Hippocampus
+GSE186334,GSM5643948,Hippocampus_cytoplasm_control3 [Hip_cyt_C05-93],control,Hippocampus,,,,,,,Hippocampus,Postmortem controls,RNA-Seq,transcriptomic,fraction: Cytoplasm | sample type: Postmortem controls | tissue: Hippocampus
+GSE186334,GSM5643949,Hippocampus_cytoplasm_control8 [Hip_cyt_S09-007],control,Hippocampus,,,,,,,Hippocampus,Postmortem controls,RNA-Seq,transcriptomic,fraction: Cytoplasm | sample type: Postmortem controls | tissue: Hippocampus
+GSE186334,GSM5643950,Hippocampus_cytoplasm_control9 [Hip_cyt_S06-062],control,Hippocampus,,,,,,,Hippocampus,Postmortem controls,RNA-Seq,transcriptomic,fraction: Cytoplasm | sample type: Postmortem controls | tissue: Hippocampus
+GSE186334,GSM5643951,Hippocmapus_cytoplasm_mTLE non-HS1 [Hip_cyt_E06-13],case,Hippocampus,,,,,,,Hippocampus,mTLE non-HS,RNA-Seq,transcriptomic,fraction: Cytoplasm | sample type: mTLE non-HS | tissue: Hippocampus
+GSE186334,GSM5643952,Hippocampus_cytoplasm_mTLE non-HS2 [Hip_cyt_E05-35],case,Hippocampus,,,,,,,Hippocampus,mTLE non-HS,RNA-Seq,transcriptomic,fraction: Cytoplasm | sample type: mTLE non-HS | tissue: Hippocampus
+GSE186334,GSM5643953,Hippocampus_cytoplasm_mTLE non-HS3 [Hip_cyt_E05-33],case,Hippocampus,,,,,,,Hippocampus,mTLE non-HS,RNA-Seq,transcriptomic,fraction: Cytoplasm | sample type: mTLE non-HS | tissue: Hippocampus
+GSE186334,GSM5643954,Hippocampus_cytoplasm_mTLE non-HS4 [Hip_cyt_E13-12],case,Hippocampus,,,,,,,Hippocampus,mTLE non-HS,RNA-Seq,transcriptomic,fraction: Cytoplasm | sample type: mTLE non-HS | tissue: Hippocampus
+GSE186334,GSM5643955,Hippocampus_cytoplasm_mTLE non-HS5 [Hip_cyt_E14-07],case,Hippocampus,,,,,,,Hippocampus,mTLE non-HS,RNA-Seq,transcriptomic,fraction: Cytoplasm | sample type: mTLE non-HS | tissue: Hippocampus
+GSE186334,GSM5643956,Hippocampus_nucleus_control1 [Hip_nuc_C02-05],control,Hippocampus,,,,,,,Hippocampus,Postmortem controls,RNA-Seq,transcriptomic,fraction: Nucleus | sample type: Postmortem controls | tissue: Hippocampus
+GSE186334,GSM5643957,Hippocampus_nucleus_control2 [Hip_nuc_C04-05],control,Hippocampus,,,,,,,Hippocampus,Postmortem controls,RNA-Seq,transcriptomic,fraction: Nucleus | sample type: Postmortem controls | tissue: Hippocampus
+GSE186334,GSM5643958,Hippocampus_nucleus_control3 [Hip_nuc_C05-93],control,Hippocampus,,,,,,,Hippocampus,Postmortem controls,RNA-Seq,transcriptomic,fraction: Nucleus | sample type: Postmortem controls | tissue: Hippocampus
+GSE186334,GSM5643959,Hippocampus_nucleus_control8 [Hip_nuc_S09-007],control,Hippocampus,,,,,,,Hippocampus,Postmortem controls,RNA-Seq,transcriptomic,fraction: Nucleus | sample type: Postmortem controls | tissue: Hippocampus
+GSE186334,GSM5643960,Hippocampus_nucleus_control9 [Hip_nuc_S06-062],control,Hippocampus,,,,,,,Hippocampus,Postmortem controls,RNA-Seq,transcriptomic,fraction: Nucleus | sample type: Postmortem controls | tissue: Hippocampus
+GSE186334,GSM5643961,Hippocmapus_nucleus_mTLE non-HS1 [Hip_nuc_E06-13],case,Hippocampus,,,,,,,Hippocampus,mTLE non-HS,RNA-Seq,transcriptomic,fraction: Nucleus | sample type: mTLE non-HS | tissue: Hippocampus
+GSE186334,GSM5643962,Hippocampus_nucleus_mTLE non-HS2 [Hip_nuc_E05-35],case,Hippocampus,,,,,,,Hippocampus,mTLE non-HS,RNA-Seq,transcriptomic,fraction: Nucleus | sample type: mTLE non-HS | tissue: Hippocampus
+GSE186334,GSM5643963,Hippocampus_nucleus_mTLE non-HS3 [Hip_nuc_E05-33],case,Hippocampus,,,,,,,Hippocampus,mTLE non-HS,RNA-Seq,transcriptomic,fraction: Nucleus | sample type: mTLE non-HS | tissue: Hippocampus
+GSE186334,GSM5643964,Hippocampus_nucleus_mTLE non-HS4 [Hip_nuc_E13-12],case,Hippocampus,,,,,,,Hippocampus,mTLE non-HS,RNA-Seq,transcriptomic,fraction: Nucleus | sample type: mTLE non-HS | tissue: Hippocampus
+GSE186334,GSM5643965,Hippocampus_nucleus_mTLE non-HS5 [Hip_nuc_E14-07],case,Hippocampus,,,,,,,Hippocampus,mTLE non-HS,RNA-Seq,transcriptomic,fraction: Nucleus | sample type: mTLE non-HS | tissue: Hippocampus
+GSE213488,GSM6588019,FCD IIa sample 1 (gray matter),case,Frontal Lobe,,,,,FCD IIa,,Frontal Lobe,,RNA-Seq,transcriptomic,disease state: FCD IIa | tissue: Frontal Lobe
+GSE213488,GSM6588020,FCD IIa sample 3 (gray matter),case,Frontal Lobe,,,,,FCD IIa,,Frontal Lobe,,RNA-Seq,transcriptomic,disease state: FCD IIa | tissue: Frontal Lobe
+GSE213488,GSM6588021,FCD IIa sample 4 (gray matter),case,Frontal Lobe,,,,,FCD IIa,,Frontal Lobe,,RNA-Seq,transcriptomic,disease state: FCD IIa | tissue: Frontal Lobe
+GSE213488,GSM6588022,FCD IIa sample 6 (gray matter),case,Frontal Lobe,,,,,FCD IIa,,Frontal Lobe,,RNA-Seq,transcriptomic,disease state: FCD IIa | tissue: Frontal Lobe
+GSE213488,GSM6588023,FCD IIa sample 7 (gray matter),case,Frontal Lobe,,,,,FCD IIa,,Frontal Lobe,,RNA-Seq,transcriptomic,disease state: FCD IIa | tissue: Frontal Lobe
+GSE213488,GSM6588024,FCD IIa sample 8 (gray matter),case,Frontal Lobe,,,,,FCD IIa,,Frontal Lobe,,RNA-Seq,transcriptomic,disease state: FCD IIa | tissue: Frontal Lobe
+GSE213488,GSM6588025,FCD IIa sample 9 (gray matter),case,Frontal Lobe,,,,,FCD IIa,,Frontal Lobe,,RNA-Seq,transcriptomic,disease state: FCD IIa | tissue: Frontal Lobe
+GSE213488,GSM6588026,FCD IIb sample 13 (gray matter),case,Frontal Lobe,,,,,FCD IIb,,Frontal Lobe,,RNA-Seq,transcriptomic,disease state: FCD IIb | tissue: Frontal Lobe
+GSE213488,GSM6588027,FCD IIb sample 14 (gray matter),case,Frontal Lobe,,,,,FCD IIb,,Frontal Lobe,,RNA-Seq,transcriptomic,disease state: FCD IIb | tissue: Frontal Lobe
+GSE213488,GSM6588028,FCD IIb sample 15 (gray matter),case,Frontal Lobe,,,,,FCD IIb,,Frontal Lobe,,RNA-Seq,transcriptomic,disease state: FCD IIb | tissue: Frontal Lobe
+GSE213488,GSM6588029,FCD IIb sample 17 (gray matter),case,Frontal Lobe,,,,,FCD IIb,,Frontal Lobe,,RNA-Seq,transcriptomic,disease state: FCD IIb | tissue: Frontal Lobe
+GSE213488,GSM6588030,FCD IIb sample 18 (gray matter),case,Frontal Lobe,,,,,FCD IIb,,Frontal Lobe,,RNA-Seq,transcriptomic,disease state: FCD IIb | tissue: Frontal Lobe
+GSE213488,GSM6588031,FCD IIb sample 19 (gray matter),case,Frontal Lobe,,,,,FCD IIb,,Frontal Lobe,,RNA-Seq,transcriptomic,disease state: FCD IIb | tissue: Frontal Lobe
+GSE213488,GSM6588032,Control sample 26 (gray matter),control,Frontal Lobe,,,,,Control (autopsy),,Frontal Lobe,,RNA-Seq,transcriptomic,disease state: Control (autopsy) | tissue: Frontal Lobe
+GSE213488,GSM6588033,Control sample 27 (gray matter),control,Frontal Lobe,,,,,Control (autopsy),,Frontal Lobe,,RNA-Seq,transcriptomic,disease state: Control (autopsy) | tissue: Frontal Lobe
+GSE213488,GSM6588034,Control sample 28 (gray matter),control,Frontal Lobe,,,,,Control (autopsy),,Frontal Lobe,,RNA-Seq,transcriptomic,disease state: Control (autopsy) | tissue: Frontal Lobe
+GSE213488,GSM6588035,Control sample 29 (gray matter),control,Frontal Lobe,,,,,Control (autopsy),,Frontal Lobe,,RNA-Seq,transcriptomic,disease state: Control (autopsy) | tissue: Frontal Lobe
+GSE272142,GSM8394070,TLE1_DG,case,Temporal lobe,,,,,Temporal lobe epilepsy,,brain;Temporal lobe,,RNA-Seq,transcriptomic,disease state: Temporal lobe epilepsy | tissue: brain;Temporal lobe
+GSE272142,GSM8394071,TLE3_DG,case,Temporal lobe,,,,,Temporal lobe epilepsy,,brain;Temporal lobe,,RNA-Seq,transcriptomic,disease state: Temporal lobe epilepsy | tissue: brain;Temporal lobe
+GSE272142,GSM8394072,TLE5_DG,case,Temporal lobe,,,,,Temporal lobe epilepsy,,brain;Temporal lobe,,RNA-Seq,transcriptomic,disease state: Temporal lobe epilepsy | tissue: brain;Temporal lobe
+GSE272142,GSM8394073,TLE6_DG,case,Temporal lobe,,,,,Temporal lobe epilepsy,,brain;Temporal lobe,,RNA-Seq,transcriptomic,disease state: Temporal lobe epilepsy | tissue: brain;Temporal lobe
+GSE272142,GSM8394074,TLE7_DG,case,Temporal lobe,,,,,Temporal lobe epilepsy,,brain;Temporal lobe,,RNA-Seq,transcriptomic,disease state: Temporal lobe epilepsy | tissue: brain;Temporal lobe
+GSE272142,GSM8394075,TLE8_DG,case,Temporal lobe,,,,,Temporal lobe epilepsy,,brain;Temporal lobe,,RNA-Seq,transcriptomic,disease state: Temporal lobe epilepsy | tissue: brain;Temporal lobe
+GSE272142,GSM8394076,XY161222,control,Temporal lobe,,,,,control,,brain;Temporal lobe,,RNA-Seq,transcriptomic,disease state: control | tissue: brain;Temporal lobe
+GSE272142,GSM8394077,XY171205,control,Temporal lobe,,,,,control,,brain;Temporal lobe,,RNA-Seq,transcriptomic,disease state: control | tissue: brain;Temporal lobe
+GSE272142,GSM8394078,XY171229,control,Temporal lobe,,,,,control,,brain;Temporal lobe,,RNA-Seq,transcriptomic,disease state: control | tissue: brain;Temporal lobe
+GSE272142,GSM8394079,XY180413,control,Temporal lobe,,,,,control,,brain;Temporal lobe,,RNA-Seq,transcriptomic,disease state: control | tissue: brain;Temporal lobe
+GSE272142,GSM8394080,XYA0513A,control,Temporal lobe,,,,,control,,brain;Temporal lobe,,RNA-Seq,transcriptomic,disease state: control | tissue: brain;Temporal lobe
+GSE272142,GSM8394081,XYA0516B,control,Temporal lobe,,,,,control,,brain;Temporal lobe,,RNA-Seq,transcriptomic,disease state: control | tissue: brain;Temporal lobe
+GSE310367,GSM9294683,RE001,control,brain,,,Control,,,,brain,,RNA-Seq,transcriptomic,group: Control | tissue: brain
+GSE310367,GSM9294684,RE002,control,brain,,,Control,,,,brain,,RNA-Seq,transcriptomic,group: Control | tissue: brain
+GSE310367,GSM9294685,RE003,control,brain,,,Control,,,,brain,,RNA-Seq,transcriptomic,group: Control | tissue: brain
+GSE310367,GSM9294686,RE004,control,brain,,,Control,,,,brain,,RNA-Seq,transcriptomic,group: Control | tissue: brain
+GSE310367,GSM9294687,RE005,control,brain,,,Control,,,,brain,,RNA-Seq,transcriptomic,group: Control | tissue: brain
+GSE310367,GSM9294688,RE006,control,brain,,,Control,,,,brain,,RNA-Seq,transcriptomic,group: Control | tissue: brain
+GSE310367,GSM9294689,RE007,control,brain,,,Control,,,,brain,,RNA-Seq,transcriptomic,group: Control | tissue: brain
+GSE310367,GSM9294690,RE008,control,brain,,,Control,,,,brain,,RNA-Seq,transcriptomic,group: Control | tissue: brain
+GSE310367,GSM9294691,RE009,control,brain,,,Control,,,,brain,,RNA-Seq,transcriptomic,group: Control | tissue: brain
+GSE310367,GSM9294692,RE022,control,brain,,,Control,,,,brain,,RNA-Seq,transcriptomic,group: Control | tissue: brain
+GSE310367,GSM9294693,RE024,control,brain,,,Control,,,,brain,,RNA-Seq,transcriptomic,group: Control | tissue: brain
+GSE310367,GSM9294694,RE026,control,brain,,,Control,,,,brain,,RNA-Seq,transcriptomic,group: Control | tissue: brain
+GSE310367,GSM9294695,RE029,control,brain,,,Control,,,,brain,,RNA-Seq,transcriptomic,group: Control | tissue: brain
+GSE310367,GSM9294696,RE033,control,brain,,,Control,,,,brain,,RNA-Seq,transcriptomic,group: Control | tissue: brain
+GSE310367,GSM9294697,RE038,case,brain,,,PWE,,,,brain,,RNA-Seq,transcriptomic,group: PWE | tissue: brain
+GSE310367,GSM9294698,RE039,case,brain,,,PWE,,,,brain,,RNA-Seq,transcriptomic,group: PWE | tissue: brain
+GSE310367,GSM9294699,RE041,case,brain,,,PWE,,,,brain,,RNA-Seq,transcriptomic,group: PWE | tissue: brain
+GSE310367,GSM9294700,RE042,case,brain,,,PWE,,,,brain,,RNA-Seq,transcriptomic,group: PWE | tissue: brain
+GSE310367,GSM9294701,RE044,case,brain,,,PWE,,,,brain,,RNA-Seq,transcriptomic,group: PWE | tissue: brain
+GSE310367,GSM9294702,RE045,case,brain,,,PWE,,,,brain,,RNA-Seq,transcriptomic,group: PWE | tissue: brain
+GSE310367,GSM9294703,RE046,case,brain,,,PWE,,,,brain,,RNA-Seq,transcriptomic,group: PWE | tissue: brain
+GSE310367,GSM9294704,RE047,case,brain,,,PWE,,,,brain,,RNA-Seq,transcriptomic,group: PWE | tissue: brain
+GSE310367,GSM9294705,RE048,case,brain,,,PWE,,,,brain,,RNA-Seq,transcriptomic,group: PWE | tissue: brain
+GSE310367,GSM9294706,RE049,case,brain,,,PWE,,,,brain,,RNA-Seq,transcriptomic,group: PWE | tissue: brain
+GSE310367,GSM9294707,RE052,case,brain,,,RE,,,,brain,,RNA-Seq,transcriptomic,group: RE | tissue: brain
+GSE310367,GSM9294708,RE053,case,brain,,,RE,,,,brain,,RNA-Seq,transcriptomic,group: RE | tissue: brain
+GSE310367,GSM9294709,RE055,case,brain,,,RE,,,,brain,,RNA-Seq,transcriptomic,group: RE | tissue: brain
+GSE310367,GSM9294710,RE056,case,brain,,,RE,,,,brain,,RNA-Seq,transcriptomic,group: RE | tissue: brain
+GSE310367,GSM9294711,RE057,case,brain,,,RE,,,,brain,,RNA-Seq,transcriptomic,group: RE | tissue: brain
+GSE310367,GSM9294712,RE058,case,brain,,,RE,,,,brain,,RNA-Seq,transcriptomic,group: RE | tissue: brain
+GSE310367,GSM9294713,RE059,case,brain,,,RE,,,,brain,,RNA-Seq,transcriptomic,group: RE | tissue: brain
+GSE310367,GSM9294714,RE060,case,brain,,,RE,,,,brain,,RNA-Seq,transcriptomic,group: RE | tissue: brain
+GSE310367,GSM9294715,RE061,case,brain,,,RE,,,,brain,,RNA-Seq,transcriptomic,group: RE | tissue: brain
+GSE310367,GSM9294716,RE062,case,brain,,,RE,,,,brain,,RNA-Seq,transcriptomic,group: RE | tissue: brain
+GSE310367,GSM9294717,RE063,case,brain,,,RE,,,,brain,,RNA-Seq,transcriptomic,group: RE | tissue: brain
+GSE310367,GSM9294718,RE064,case,brain,,,RE,,,,brain,,RNA-Seq,transcriptomic,group: RE | tissue: brain
+GSE310367,GSM9294719,RE065,case,brain,,,RE,,,,brain,,RNA-Seq,transcriptomic,group: RE | tissue: brain
+GSE310367,GSM9294720,RE066,case,brain,,,RE,,,,brain,,RNA-Seq,transcriptomic,group: RE | tissue: brain
+GSE310367,GSM9294721,RE068,case,brain,,,RE,,,,brain,,RNA-Seq,transcriptomic,group: RE | tissue: brain
+GSE310367,GSM9294722,RE069,case,brain,,,RE,,,,brain,,RNA-Seq,transcriptomic,group: RE | tissue: brain
+GSE310367,GSM9294723,RE071,case,brain,,,RE,,,,brain,,RNA-Seq,transcriptomic,group: RE | tissue: brain
+GSE310367,GSM9294724,RE072,case,brain,,,RE,,,,brain,,RNA-Seq,transcriptomic,group: RE | tissue: brain
+GSE310367,GSM9294725,RE074,case,brain,,,RE,,,,brain,,RNA-Seq,transcriptomic,group: RE | tissue: brain
+GSE310367,GSM9294726,RE076,case,brain,,,RE,,,,brain,,RNA-Seq,transcriptomic,group: RE | tissue: brain
+GSE310367,GSM9294727,RE077,case,brain,,,RE,,,,brain,,RNA-Seq,transcriptomic,group: RE | tissue: brain
+GSE310367,GSM9294728,RE078,case,brain,,,RE,,,,brain,,RNA-Seq,transcriptomic,group: RE | tissue: brain
+GSE310367,GSM9294729,RE079,case,brain,,,RE,,,,brain,,RNA-Seq,transcriptomic,group: RE | tissue: brain
+GSE310367,GSM9294730,RE080,case,brain,,,RE,,,,brain,,RNA-Seq,transcriptomic,group: RE | tissue: brain
+GSE310367,GSM9294731,RE081,case,brain,,,RE,,,,brain,,RNA-Seq,transcriptomic,group: RE | tissue: brain

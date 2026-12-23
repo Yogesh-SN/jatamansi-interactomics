@@ -16,8 +16,10 @@ and the right targets for it.
 
 > Status as of 2026-12-23: compound collection, deduplication, SMILES
 > assignment and ADMET prioritisation are complete. The disease-gene
-> stage (stage 5) is **planned, not yet started**: the plan is to use
-> GEO datasets searched with the broad term "Epilepsy".
+> stage (stage 5) has **started**: GEO screening (step 1) of the broad
+> term "Epilepsy" is complete — 650 Series screened down to 7 human
+> bulk RNA-seq studies with audited raw integer counts (see
+> `disease_genes/`). Per-study DESeq2 (step 2) is next.
 > Target-prediction, network and docking stages are likewise
 > **planned, not yet started** — there are no
 > disease-gene, target, network or docking results in this repository
@@ -31,7 +33,7 @@ and the right targets for it.
 | 2 | Deduplication and SMILES assignment | `phytochemical_database/` | ✅ Complete |
 | 3 | BIMP compound retrieval and additions | `phytochemical_database/` | ✅ Complete |
 | 4 | ADMET prediction (ADMET-AI), tiering and ranking | `admet/` | ✅ Complete |
-| 5 | Disease-gene / disease-target identification (GEO datasets — broad term "Epilepsy" — DESeq2 differential expression on raw counts, cross-study recurrence ranking, STRING network, hub-gene prioritisation) | `disease_genes/` (planned) | ⬜ Planned — GEO search/screening not yet started (`network_string`, `cytoscape`) — see [draft pipeline](#planned-pipeline-disease-associated-target-identification--prioritisation-draft) below |
+| 5 | Disease-gene / disease-target identification (GEO datasets — broad term "Epilepsy" — DESeq2 differential expression on raw counts, cross-study recurrence ranking, STRING network, hub-gene prioritisation) | `disease_genes/` (`network_string`, `cytoscape` planned) | 🔶 In progress — step 1 GEO screening complete: 650 GSE → 7 included primary studies with raw integer counts; DESeq2 step 2 next — see [draft pipeline](#planned-pipeline-disease-associated-target-identification--prioritisation-draft) below |
 | 6 | Compound target prediction for prioritised compounds | — | ⬜ Planned |
 | 7 | PPI network (STRING), enrichment, Cytoscape network analysis | — | ⬜ Planned (`network_string`, `cytoscape`) |
 | 8 | Molecular docking of prioritised bioactives × prioritised targets | — | ⬜ **Ultimate goal** |
@@ -111,18 +113,25 @@ transparent starting defaults and can be re-cut from the ranked file.
 93 compounds had undefined stereochemistry in their source InChIKey and
 remain so.
 
-### 5. Disease genes — GEO, broad term "Epilepsy" (`disease_genes/`, planned)
+### 5. Disease genes — GEO, broad term "Epilepsy" (`disease_genes/`)
 
-Not yet started; there are no disease-keyword, ontology-harvest or
-disease-gene results in this repository (see activity log entry 019).
-
-**New plan:** search **GEO Datasets with the single broad term
-"Epilepsy"** (no ontology/keyword expansion), retrieve the relevant
-Series (GSE) datasets, screen them for biological relevance/suitability
-from their metadata, and analyse differential expression per study
-(see the [draft pipeline](#planned-pipeline-disease-associated-target-identification--prioritisation-draft)
-below). The `disease_genes/` directory will be recreated for this work
-when implementation starts.
+**Step 1 (screening) complete** (2026-12-23; see `disease_genes/README.md`):
+GEO Datasets searched with the single broad term "Epilepsy" (4,544 hits
+all entry types; 650 Series). Automated metadata screens (organism,
+assay, bulk vs single-cell, tissue class, epilepsy-vs-control heuristic)
+plus manual adjudication of all 111 human bulk-RNA-seq candidate series
+and a file-level audit of candidate count matrices give **7 included
+primary studies** — human, bulk RNA-seq, brain/grey-relevant,
+epilepsy-vs-control ≥3v3, with downloadable raw integer counts:
+GSE128300, GSE139914 (post-mortem BA38 subset), GSE168375 (immunopanned
+cortical astrocytes), GSE186334 (guide-mapped fraction tables),
+GSE213488 (FCD frontal grey matter), GSE272142, GSE310367 (per-sample
+count files). Notably rejected at audit: GSE256068 (log-like floats
+despite a "raw_data" filename) and GSE190451 (TPM-like floats).
+Remaining studies sit in labelled reserve lists (animal 356,
+single-cell 54, model-system 45, peripheral 15, …). Steps 2–4 of the
+draft pipeline below (per-study DESeq2 → recurrence ranking → STRING)
+are next.
 
 ## Repository layout
 
@@ -143,7 +152,10 @@ interactomics/
 │   │                          #   filter_ubiquitous.py, merge_admet_bimp.py
 │   ├── data/                  #   inputs and raw predictions
 │   └── output/                #   merged/ranked tables, shortlists, summary
-└── disease_genes/             # stage 5 (planned): GEO disease-gene analysis, broad term "Epilepsy" — not yet created
+└── disease_genes/             # stage 5: GEO disease-gene analysis, broad term "Epilepsy" (step-1 screening complete)
+    ├── scripts/               # geo_step1_screening.py (search/fetch-soft/screen/audit-counts/finalize)
+    ├── data/{raw,processed}/  # search snapshot, screening/master/reserve tables, count audit
+    └── reports/               # step1_summary.md
 ```
 
 Virtual environments (`.venv/`, `admet/.venv/`), `.env` files, Python
@@ -165,8 +177,13 @@ python main.py --plant "Nardostachys jatamansi"
 admet/.venv/bin/python admet/scripts/run_admet_ai.py
 admet/.venv/bin/python admet/scripts/analyze_admet.py
 
-# Disease genes (stage 5): planned GEO search with the broad term
-# "Epilepsy" — not yet implemented; no commands yet.
+# Disease genes (stage 5), step 1 GEO screening (see disease_genes/README.md):
+.venv/bin/python disease_genes/scripts/geo_step1_screening.py search
+.venv/bin/python disease_genes/scripts/geo_step1_screening.py fetch-soft
+.venv/bin/python disease_genes/scripts/geo_step1_screening.py screen
+# (then manual adjudication in disease_genes/data/processed/manual_review.csv)
+.venv/bin/python disease_genes/scripts/geo_step1_screening.py audit-counts
+.venv/bin/python disease_genes/scripts/geo_step1_screening.py finalize
 ```
 
 See `phytochemical_database/README.md` for per-stage options
@@ -197,11 +214,11 @@ python3 log_activity.py --stage <stage> --task "<short name>" \
 
 ## Planned pipeline: disease-associated target identification & prioritisation (DRAFT)
 
-> **Draft pipeline — planned, not yet started.** Step 1 is a GEO search
-> using the broad term "Epilepsy" (step 1 below). All steps are design
-> proposals. Thresholds and choices are starting proposals to be
-> revisited during implementation, not decisions already applied to
-> data. Intended homes: `disease_genes/` (GEO retrieval, DESeq2 analysis
+> **Draft pipeline — step 1 implemented (2026-12-23), steps 2–7 still
+> planned.** Step 1 (GEO search + screening, section 2.1) is implemented
+> in `disease_genes/` with the funnel 650 GSE → 7 included studies
+> (see `disease_genes/README.md`); steps below remain design proposals.
+> Intended homes: `disease_genes/` (GEO retrieval, DESeq2 analysis
 > and cross-study integration), `network_string/` (STRING networks) and
 > `cytoscape/` (visualisation/validation).
 
@@ -353,7 +370,7 @@ count (e.g. five).
 
 ### Condensed workflow
 
-1. GEO study retrieval and metadata screening — search GEO Datasets with the broad term "Epilepsy"; keep RNA-seq studies with available raw counts (`disease_genes/`)
+1. GEO study retrieval and metadata screening — search GEO Datasets with the broad term "Epilepsy"; keep RNA-seq studies with available raw counts (`disease_genes/`) ✅ implemented: 650 GSE → 7 included
 2. Per-study differential expression in R (`GEOquery`/`DESeq2` on raw counts; own-study normalisation; padj + |log2FC| + baseMean)
 3. Gene integration: identifier mapping, deduplication, cross-study recurrence ranking (direction-consistent)
 4. STRING PPI construction/expansion (API; configurable added nodes and confidence)
@@ -367,12 +384,12 @@ data management and network analysis; **R** for GEO differential expression;
 
 ## Roadmap to the ultimate goal
 
-1. **Disease genes / target prioritisation** — next: search GEO
-   Datasets with the broad term "Epilepsy", retrieve and screen the
-   GSE datasets, then implement the rest of the draft pipeline above
-   (per-study DESeq2 on raw counts → cross-study recurrence ranking →
-   STRING consensus network → MCC/DMNC consensus hubs); define the exact
-   gene set and evidence thresholds as it is built.
+1. **Disease genes / target prioritisation** — GEO screening done
+   (650 GSE → 7 included primary studies in `disease_genes/`); next:
+   implement the rest of the draft pipeline above (per-study DESeq2 on
+   raw counts → cross-study recurrence ranking → STRING consensus
+   network → MCC/DMNC consensus hubs); define the exact gene set and
+   evidence thresholds as it is built.
 2. **Target prediction** — predict targets for the prioritised compounds
    (current pool: the 73 Tier A, non-ubiquitous compounds).
 3. **Intersection & networks** — compound targets ∩ disease genes;

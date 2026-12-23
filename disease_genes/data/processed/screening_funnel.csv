@@ -1,0 +1,9 @@
+stage,n_after_stage,n_removed_at_stage
+S0_geo_search_all_entry_types,4544,
+S1_series_gse_epilepsy,650,
+human_only,294,356
+hts_expression_assay,155,139
+bulk_rnaseq_no_singlecell_final,101,54
+brain_tissue_model_ok,41,60
+contrast_ge3v3_ok,9,32
+raw_integer_counts_ok,7,2
