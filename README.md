@@ -14,12 +14,13 @@ selected compounds against epilepsy-relevant targets is the ultimate goal
 of the project; everything upstream exists to choose the right compounds
 and the right targets for it.
 
-> Status as of 2026-12-23: compound collection, deduplication, SMILES
+> Status as of 2026-12-24: compound collection, deduplication, SMILES
 > assignment and ADMET prioritisation are complete. The disease-gene
 > stage (stage 5) has **started**: GEO screening (step 1) of the broad
-> term "Epilepsy" is complete — 650 Series screened down to 7 human
-> bulk RNA-seq studies with audited raw integer counts (see
-> `disease_genes/`). Per-study DESeq2 (step 2) is next.
+> term "Epilepsy" is complete — 650 Series screened down to 36 bulk
+> RNA-seq studies (7 human, 20 mouse, 7 rat, 1 zebrafish, 1 *Xenopus*)
+> with audited raw integer counts (see `disease_genes/`). Per-study
+> DESeq2 (step 2) is next.
 > Target-prediction, network and docking stages are likewise
 > **planned, not yet started** — there are no
 > disease-gene, target, network or docking results in this repository
@@ -33,7 +34,7 @@ and the right targets for it.
 | 2 | Deduplication and SMILES assignment | `phytochemical_database/` | ✅ Complete |
 | 3 | BIMP compound retrieval and additions | `phytochemical_database/` | ✅ Complete |
 | 4 | ADMET prediction (ADMET-AI), tiering and ranking | `admet/` | ✅ Complete |
-| 5 | Disease-gene / disease-target identification (GEO datasets — broad term "Epilepsy" — DESeq2 differential expression on raw counts, cross-study recurrence ranking, STRING network, hub-gene prioritisation) | `disease_genes/` (`network_string`, `cytoscape` planned) | 🔶 In progress — step 1 GEO screening complete: 650 GSE → 7 included primary studies with raw integer counts; DESeq2 step 2 next — see [draft pipeline](#planned-pipeline-disease-associated-target-identification--prioritisation-draft) below |
+| 5 | Disease-gene / disease-target identification (GEO datasets — broad term "Epilepsy" — DESeq2 differential expression on raw counts, cross-study recurrence ranking, STRING network, hub-gene prioritisation) | `disease_genes/` (`network_string`, `cytoscape` planned) | 🔶 In progress — step 1 GEO screening complete: 650 GSE → 36 included primary studies (all single-organism species) with raw integer counts; DESeq2 step 2 next — see [draft pipeline](#planned-pipeline-disease-associated-target-identification--prioritisation-draft) below |
 | 6 | Compound target prediction for prioritised compounds | — | ⬜ Planned |
 | 7 | PPI network (STRING), enrichment, Cytoscape network analysis | — | ⬜ Planned (`network_string`, `cytoscape`) |
 | 8 | Molecular docking of prioritised bioactives × prioritised targets | — | ⬜ **Ultimate goal** |
@@ -115,23 +116,28 @@ remain so.
 
 ### 5. Disease genes — GEO, broad term "Epilepsy" (`disease_genes/`)
 
-**Step 1 (screening) complete** (2026-12-23; see `disease_genes/README.md`):
+**Step 1 (screening) complete** (2026-12-23, multi-species re-run
+2026-12-24; see `disease_genes/README.md`):
 GEO Datasets searched with the single broad term "Epilepsy" (4,544 hits
 all entry types; 650 Series). Automated metadata screens (organism,
 assay, bulk vs single-cell, tissue class, epilepsy-vs-control heuristic)
-plus manual adjudication of all 111 human bulk-RNA-seq candidate series
-and a file-level audit of candidate count matrices give **7 included
-primary studies** — human, bulk RNA-seq, brain/grey-relevant,
-epilepsy-vs-control ≥3v3, with downloadable raw integer counts:
-GSE128300, GSE139914 (post-mortem BA38 subset), GSE168375 (immunopanned
-cortical astrocytes), GSE186334 (guide-mapped fraction tables),
-GSE213488 (FCD frontal grey matter), GSE272142, GSE310367 (per-sample
-count files). Notably rejected at audit: GSE256068 (log-like floats
-despite a "raw_data" filename) and GSE190451 (TPM-like floats).
-Remaining studies sit in labelled reserve lists (animal 356,
-single-cell 54, model-system 45, peripheral 15, …). Steps 2–4 of the
-draft pipeline below (per-study DESeq2 → recurrence ranking → STRING)
-are next.
+plus manual adjudication of all human and animal queue series and a
+file-level audit of candidate count matrices give **36 included
+primary studies** — single-organism (human/mouse/rat/zebrafish/*Xenopus*),
+bulk RNA-seq, brain/neural tissue, epilepsy-vs-control ≥3v3, with
+downloadable raw integer counts. The 7 human studies are GSE128300,
+GSE139914 (post-mortem BA38 subset), GSE168375 (immunopanned cortical
+astrocytes), GSE186334 (guide-mapped fraction tables), GSE213488 (FCD
+frontal grey matter), GSE272142, GSE310367 (per-sample count files);
+the 29 animal studies (induced kainate/pilocarpine/PTZ/kindling models
+and genetic Scn1a/Scn1b/Scn2a/Kcnq2/Tsc1/Wwox models, etc.) are listed
+in `disease_genes/reports/step1_summary.md`. Notably rejected at audit:
+GSE256068 (log-like floats despite a "raw_data" filename) and GSE190451
+(TPM-like floats). Remaining studies sit in labelled reserve lists
+(single-cell 73, model-system 64, peripheral 26, mixed-organism 24, …).
+Steps 2–4 of the draft pipeline below (per-study DESeq2 → recurrence
+ranking → STRING) are next. DESeq2 remains per-study (never pooled
+across species/studies), with ortholog mapping to human downstream.
 
 ## Repository layout
 
@@ -216,7 +222,7 @@ python3 log_activity.py --stage <stage> --task "<short name>" \
 
 > **Draft pipeline — step 1 implemented (2026-12-23), steps 2–7 still
 > planned.** Step 1 (GEO search + screening, section 2.1) is implemented
-> in `disease_genes/` with the funnel 650 GSE → 7 included studies
+> in `disease_genes/` with the funnel 650 GSE → 36 included studies (7 human + 29 animal)
 > (see `disease_genes/README.md`); steps below remain design proposals.
 > Intended homes: `disease_genes/` (GEO retrieval, DESeq2 analysis
 > and cross-study integration), `network_string/` (STRING networks) and
@@ -262,8 +268,10 @@ Screen them in stages, recording the count kept/lost at each stage:
 3. Record metadata per study: accession, organism, tissue/brain
    region, experimental model, disease vs control definitions, sample
    size per group, and available covariates (batch, sex, age, pairing).
-   Prefer human brain-tissue studies; keep animal-model studies in a
-   separate stratum rather than mixing them with human results.
+   Human and animal-model brain studies are kept in one included set
+   (step 1 complete: 36 studies); DESeq2 is still run per study — never
+   pooled across species/studies — with ortholog mapping to human
+   genes downstream in the recurrence step.
 
 #### 2.2 Per-study DESeq2 analysis (each study independently)
 
@@ -370,7 +378,7 @@ count (e.g. five).
 
 ### Condensed workflow
 
-1. GEO study retrieval and metadata screening — search GEO Datasets with the broad term "Epilepsy"; keep RNA-seq studies with available raw counts (`disease_genes/`) ✅ implemented: 650 GSE → 7 included
+1. GEO study retrieval and metadata screening — search GEO Datasets with the broad term "Epilepsy"; keep RNA-seq studies with available raw counts (`disease_genes/`) ✅ implemented: 650 GSE → 36 included (7 human + 29 animal)
 2. Per-study differential expression in R (`GEOquery`/`DESeq2` on raw counts; own-study normalisation; padj + |log2FC| + baseMean)
 3. Gene integration: identifier mapping, deduplication, cross-study recurrence ranking (direction-consistent)
 4. STRING PPI construction/expansion (API; configurable added nodes and confidence)
@@ -385,7 +393,7 @@ data management and network analysis; **R** for GEO differential expression;
 ## Roadmap to the ultimate goal
 
 1. **Disease genes / target prioritisation** — GEO screening done
-   (650 GSE → 7 included primary studies in `disease_genes/`); next:
+   (650 GSE → 36 included primary studies in `disease_genes/`); next:
    implement the rest of the draft pipeline above (per-study DESeq2 on
    raw counts → cross-study recurrence ranking → STRING consensus
    network → MCC/DMNC consensus hubs); define the exact gene set and

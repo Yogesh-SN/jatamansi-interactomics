@@ -1,11 +1,12 @@
-"""GEO Step 1 screening: "Epilepsy" (GSE) -> human bulk RNA-seq studies
-with downloadable raw integer count matrices.
+"""GEO Step 1 screening: "Epilepsy" (GSE) -> bulk RNA-seq studies (any
+single organism: human, mouse, rat, Drosophila, zebrafish or other
+model) with downloadable raw integer count matrices.
 
 Pipeline stages (run in order):
   search        E-utilities esearch/esummary snapshot for
                 Epilepsy[All Fields] AND gse[Entry Type]
-  fetch-soft    Download GEO family SOFT for human + HTS-expression
-                candidates and parse a per-series index.
+  fetch-soft    Download GEO family SOFT for single-organism
+                HTS-expression candidates and parse a per-series index.
   screen        Automated screens (organism, assay, bulk/single-cell,
                 tissue class, epilepsy-vs-control heuristic) ->
                 geo_screening_automated.csv + manual_review_queue.csv
@@ -16,11 +17,16 @@ Pipeline stages (run in order):
                 table, included-primary list, reserve lists, funnel,
                 included-study sample metadata, and a summary report.
 
-A study is INCLUDE_PRIMARY only if ALL hold: human (sample-level),
-bulk RNA-seq samples, brain/grey-relevant tissue, >=3 epilepsy and
->=3 non-epileptic control samples in the analytic subset, and an
-audited raw integer count source (single matrix, per-sample count
-files, xlsx matrix, or guide-mapped per-contrast tables).
+A study is INCLUDE_PRIMARY only if ALL hold: a single organism
+(mixed-organism series excluded), bulk RNA-seq samples,
+brain/neural-relevant tissue (model cell systems and peripheral
+tissue excluded), >=3 epilepsy-model cases and >=3 matched controls
+(human non-epileptic controls, or animal vehicle/WT/sham/naive
+controls) in the analytic subset, and an audited raw integer count
+source (single matrix, per-sample count files, xlsx matrix, or
+guide-mapped per-contrast tables). Species is recorded per study
+(organism_class / taxon_esummary); studies are never pooled across
+species or studies downstream.
 Manual overrides live in data/processed/manual_review.csv (see
 screen stage output manual_review_queue.csv for the schema).
 
@@ -198,10 +204,15 @@ def label_heuristic(text: str) -> str:
         r"epilep|seizure disorder|dravet|west syndrome|infantile spasm|"
         r"lennox|status epilepticus|\btle\b|mtle|fcd\s*ii|focal cortical dysplasia|"
         r"tuberous sclerosis|\btsc\b|hippocampal sclerosis|drug-resistant epilepsy|"
-        r"refractory epilepsy|rasmussen|\bre\b|pwe\b", t))
+        r"refractory epilepsy|rasmussen|\bre\b|pwe\b|"
+        # animal epilepsy models: induced (chemical/electrical) and genetic
+        r"kainate|kainic|pilocarpine|\bpilo\d*|pentylenetetrazole|\bptz\b|kindl|"
+        r"flurothyl|hyperthermia[- ]induced seizure|4-aminopyridine|\b4ap\b|"
+        r"scn1a|scn2a|scn8a|cdkl5|stxbp1|gabrg2|mecp2|tsc1|tsc2|"
+        r"electroshock|maximum electroshock|\bmes\b.*seizure|seizure[- ]induced", t))
     ctrl_neg = bool(re.search(r"non[- ]?epilep|no epilepsy|without epilepsy|"
         r"non[- ]epileptic|healthy|unaffected|normal", t))
-    ctrl = bool(re.search(r"control", t)) or ctrl_neg
+    ctrl = bool(re.search(r"control|sham|vehicle|wild[- ]?type|\bwt\b|naive|naïve|saline", t)) or ctrl_neg
     if case and ctrl:
         # 'non-epileptic control', 'healthy control' etc. are controls;
         # plain 'epilepsy control' is ambiguous -> treat explicit negation first
@@ -218,7 +229,9 @@ def label_heuristic(text: str) -> str:
 BRAIN_RE = re.compile(
     r"brain|cerebr|hippocamp|cortex|temporal|frontal|parietal|occipital|"
     r"cerebell|amygdala|thalam|entorhinal|neocortex|grey matter|gray matter|"
-    r"dentate|brodmann|\bba\d{1,2}\b|resected|epileptic tissue|surgical specimen", re.I)
+    r"dentate|brodmann|\bba\d{1,2}\b|resected|epileptic tissue|surgical specimen|"
+    r"central nervous system|\bcns\b|\bheads?\b|neural|striatum|substantia nigra|"
+    r"hypothalam|brainstem|midbrain|forebrain|telencephalon", re.I)
 MODEL_RE = re.compile(
     r"organoid|spheroid|ipsc|induced pluripotent|embryonic stem|hesc|"
     r"cell line|neuroblastoma|immortalized|primary culture|in vitro|"
@@ -320,12 +333,27 @@ def load_snapshot() -> dict:
     return json.loads(files[-1].read_text(encoding="utf-8"))
 
 
-def human_hts_candidates(summaries: dict) -> list[dict]:
+ORGANISM_CLASS = {
+    "Homo sapiens": "human_only",
+    "Mus musculus": "mouse_only",
+    "Rattus norvegicus": "rat_only",
+    "Drosophila melanogaster": "drosophila_only",
+    "Danio rerio": "danio_only",
+}
+ELIGIBLE_ORGANISM_CLASSES = set(ORGANISM_CLASS.values()) | {"other_model_only"}
+
+
+def real_taxa(x: dict) -> set[str]:
+    """Taxonomic labels excluding the non-biological 'synthetic construct'."""
+    return {t.strip() for t in (x.get("taxon") or "").split(";") if t.strip()} - {"synthetic construct"}
+
+
+def eligible_hts_candidates(summaries: dict) -> list[dict]:
+    """Single-organism series (any species) with HTS expression profiling.
+    Mixed-organism (incl. human+model) series are excluded here."""
     out = []
     for uid, x in summaries.items():
-        taxa = {t.strip() for t in (x.get("taxon") or "").split(";") if t.strip()}
-        human_ok = taxa and taxa <= {"Homo sapiens", "synthetic construct"} and "Homo sapiens" in taxa
-        if human_ok and "Expression profiling by high throughput sequencing" in (x.get("gdstype") or ""):
+        if len(real_taxa(x)) == 1 and "Expression profiling by high throughput sequencing" in (x.get("gdstype") or ""):
             out.append(x)
     out.sort(key=lambda z: z.get("accession", ""))
     return out
@@ -334,8 +362,8 @@ def human_hts_candidates(summaries: dict) -> list[dict]:
 # ---------------------------------------------------------------- fetch-soft
 def stage_fetch_soft() -> None:
     snap = load_snapshot()
-    cands = human_hts_candidates(snap["esummary_result"])
-    print(f"human + HTS-expression candidates: {len(cands)}")
+    cands = eligible_hts_candidates(snap["esummary_result"])
+    print(f"single-organism + HTS-expression candidates: {len(cands)}")
     rows = []
     for i, x in enumerate(cands):
         acc = x["accession"]
@@ -411,17 +439,19 @@ def screen_series(acc: str, x: dict, soft: tuple[dict, list[dict]] | None) -> di
         "automated_decision": "", "automated_reason": "",
         "char_value_summary": "",
     }
-    # organism
-    if taxa == ["Homo sapiens"] or set(taxa) <= {"Homo sapiens", "synthetic construct"} and "Homo sapiens" in taxa:
-        row["organism_class"] = "human_only"
-    elif "Homo sapiens" in taxa:
+    # organism: any single real taxon is eligible (species-stratified
+    # downstream, one pooled INCLUDE_PRIMARY count); mixed-organism
+    # series (incl. human+model SuperSeries) are excluded.
+    real = [t for t in taxa if t != "synthetic construct"]
+    if len(real) == 1:
+        row["organism_class"] = ORGANISM_CLASS.get(real[0], "other_model_only")
+    elif "Homo sapiens" in real:
         row["organism_class"] = "mixed_with_human"
+    elif real:
+        row["organism_class"] = "mixed_organism"
     else:
         row["organism_class"] = "non_human"
-    if row["organism_class"] == "non_human":
-        row["automated_decision"], row["automated_reason"] = "EXCLUDE", "EXCL_NON_HUMAN"
-        return row
-    if row["organism_class"] == "mixed_with_human":
+    if row["organism_class"].startswith("mixed"):
         row["automated_decision"], row["automated_reason"] = "EXCLUDE", "EXCL_MIXED_ORGANISM"
         return row
     has_hts, areason = assay_reason(x.get("gdstype", ""))
@@ -514,12 +544,12 @@ def stage_screen() -> None:
     # strip private helper keys from master automated table
     master_fields = [k for k in rows_sorted[0].keys() if not k.startswith("_")]
     write_csv(PROC / "geo_screening_automated.csv", rows_sorted, master_fields)
-    # manual review queue: every human HTS series with >=3 bulk samples,
-    # plus any automated candidate / single-cell-evidence borderline case
+    # manual review queue: every single-organism HTS series with >=3 bulk
+    # samples, plus any automated candidate / single-cell-evidence borderline case
     queue = []
     for r in rows_sorted:
         nbulk = int(r["n_bulk_rnaseq_samples"] or 0)
-        if r["organism_class"] != "human_only":
+        if r["organism_class"] not in ELIGIBLE_ORGANISM_CLASSES:
             continue
         if r["assay_class"] != "hts_expression":
             continue
@@ -564,9 +594,23 @@ BAD_NAME_RE = re.compile(
 def sniff_numeric_lines(lines: list[str]) -> dict:
     """Stats over delimited data lines: integer/negative fractions of
     numeric cells after the first column."""
+    # drop leading comment lines (e.g. featureCounts "# Program: ..." preamble)
+    lines = list(lines)
+    while lines and lines[0].lstrip().startswith("#"):
+        lines.pop(0)
+    if not lines:
+        return {"delimiter": "", "header": [], "data_rows_sampled": 0, "numeric_cells": 0,
+                "integer_frac": 0.0, "negative_frac": 0.0, "ensg_frac_first_col": 0.0,
+                "count_col_int_frac": 0.0, "count_col_numeric": 0}
     delim = "\t" if "\t" in lines[0] else ("," if "," in lines[0] else " ")
     header = [c.strip().strip('"') for c in lines[0].split(delim)]
+    # columns that claim to be raw counts (used for matrices that also carry
+    # normalised columns alongside the integer Read_Count columns)
+    count_cols = {i for i, h in enumerate(header)
+                  if re.search(r"(?i)read_?count|raw_?count|_counts?$|^counts?$", h)
+                  and not re.search(r"(?i)tpm|fpkm|rpkm|cpm|normali[sz]ed", h)}
     num_cells = int_cells = neg_cells = 0
+    cc_num = cc_int = 0
     first_col = []
     nrows = 0
     for line in lines[1:]:
@@ -577,7 +621,7 @@ def sniff_numeric_lines(lines: list[str]) -> dict:
             continue
         nrows += 1
         first_col.append(cells[0])
-        for c in cells[1:]:
+        for j, c in enumerate(cells[1:], start=1):
             if c == "" or c == "-" or c.lower() == "na":
                 continue
             try:
@@ -585,17 +629,25 @@ def sniff_numeric_lines(lines: list[str]) -> dict:
             except ValueError:
                 continue
             num_cells += 1
-            if v == int(v):
+            is_int = (v == v and abs(v) != float("inf") and v == int(v))
+            if is_int:
                 int_cells += 1
             if v < 0:
                 neg_cells += 1
-    ensg = sum(1 for c in first_col if c.startswith("ENSG")) / max(len(first_col), 1)
+            if j in count_cols:
+                cc_num += 1
+                if is_int:
+                    cc_int += 1
+    gene_id_re = re.compile(r"^(ENSG|ENSMUSG|ENSRNOG|ENSDARD|ENSDARG|FBgn|WBGene)")
+    ensg = sum(1 for c in first_col if gene_id_re.match(c)) / max(len(first_col), 1)
     return {
         "delimiter": delim, "header": header, "data_rows_sampled": nrows,
         "numeric_cells": num_cells,
         "integer_frac": round(int_cells / num_cells, 4) if num_cells else 0.0,
         "negative_frac": round(neg_cells / num_cells, 4) if num_cells else 0.0,
         "ensg_frac_first_col": round(ensg, 4),
+        "count_col_int_frac": round(cc_int / cc_num, 4) if cc_num else 0.0,
+        "count_col_numeric": cc_num,
     }
 
 
@@ -655,6 +707,7 @@ def sniff_tar_url(url: str, acc: str) -> dict:
         return {"http_status": r.status_code}
     info: dict = {"member_count_sampled": 0, "member_kinds": Counter()}
     first_count_member = None
+    extra_count_members: list[tuple[str, list[str]]] = []
     try:
         tf = tarfile.open(fileobj=r.raw, mode="r|")
         for m in tf:
@@ -667,9 +720,12 @@ def sniff_tar_url(url: str, acc: str) -> dict:
                 info["member_kinds"]["10x_mtx_triplet"] += 1
             elif low.endswith((".fastq.gz", ".fq.gz", ".fastq", ".fq")):
                 info["member_kinds"]["fastq"] += 1
-            elif "count" in low and (low.endswith(".txt.gz") or low.endswith(".txt") or low.endswith(".csv.gz") or low.endswith(".csv")):
+            elif low.endswith((".txt.gz", ".txt", ".csv.gz", ".csv", ".tsv.gz", ".tsv", ".tab.gz", ".tab")):
+                # per-sample count files in GEO RAW.tars go by many names
+                # (GSM*_htseq-count_*.tab.gz, *ReadsPerGene.out.tab.gz, GSM*.txt.gz);
+                # sniff up to 3 text members and let the integer test decide
                 info["member_kinds"]["per_sample_counts"] += 1
-                if first_count_member is None:
+                if first_count_member is None or len(extra_count_members) < 2:
                     f = tf.extractfile(m)
                     if f is not None:
                         data_lines: list[str] = []
@@ -678,7 +734,10 @@ def sniff_tar_url(url: str, acc: str) -> dict:
                             data_lines.append(line.decode("utf-8", errors="ignore").rstrip("\n\r"))
                             if i + 1 >= 400:
                                 break
-                        first_count_member = (name, data_lines)
+                        if first_count_member is None:
+                            first_count_member = (name, data_lines)
+                        else:
+                            extra_count_members.append((name, data_lines))
             elif low.endswith((".h5", ".h5.gz", ".rds", ".rds.gz")):
                 info["member_kinds"]["singlecell_object"] += 1
             else:
@@ -692,16 +751,25 @@ def sniff_tar_url(url: str, acc: str) -> dict:
     finally:
         r.close()
     info["member_kinds"] = dict(info["member_kinds"])
-    if first_count_member is not None:
-        name, lines = first_count_member
+    candidates = ([first_count_member] if first_count_member else []) + extra_count_members
+    best = None
+    for name, lines in candidates:
+        if not lines:
+            continue
         # per-sample count files may have no header (gene \t count);
         # add a pseudo-header if the first line looks like data
         first = lines[0].split("\t")[0] if "\t" in lines[0] else lines[0].split(",")[0]
-        if first.startswith("ENSG") or re.fullmatch(r"[A-Z0-9\-_]+", first or ""):
+        if re.match(r"^(ENSG|ENSMUSG|ENSRNOG|ENSDARD|ENSDARG|FBgn|WBGene)", first) or re.fullmatch(r"[A-Za-z0-9\-_]+", first or ""):
             lines = ["gene\tcount"] + lines
         stats = sniff_numeric_lines(lines)
-        info["first_count_member"] = name
-        info["member_stats"] = stats
+        if stats["integer_frac"] >= 0.99 and stats["negative_frac"] == 0:
+            best = (name, stats)
+            break
+        if best is None:
+            best = (name, stats)
+    if best is not None:
+        info["first_count_member"] = best[0]
+        info["member_stats"] = best[1]
     return info
 
 
@@ -738,8 +806,12 @@ def audit_series(acc: str, supp_files: list[str]) -> dict:
             tried.append(f"{fn}: {stats}")
             continue
         tried.append(f"{fn}: int_frac={stats['integer_frac']} neg_frac={stats['negative_frac']} "
-                     f"rows={stats['data_rows_sampled']}")
+                     f"countcol_int={stats.get('count_col_int_frac','')} rows={stats['data_rows_sampled']}")
         int_frac, neg_frac = stats["integer_frac"], stats["negative_frac"]
+        # matrices carrying raw Read_Count columns beside normalised columns pass
+        # on the count columns alone (Step 2 loads only those columns)
+        if stats.get("count_col_int_frac", 0) >= 0.99 and stats.get("count_col_numeric", 0) >= 100:
+            int_frac = 1.0
         header = stats["header"]
         uniq_frac = len(set(header)) / max(len(header), 1)
         if int_frac >= 0.99 and neg_frac == 0 and stats["numeric_cells"] >= 100:
@@ -839,8 +911,8 @@ def stage_audit_counts() -> None:
 RESERVE_FILES = [
     ("EXCL_FASTQ_ONLY", "geo_reserve_fastq_only.csv"),
     ("EXCL_SINGLE_CELL", "geo_reserve_single_cell.csv"),
-    ("EXCL_NON_HUMAN", "geo_reserve_animal.csv"),
-    ("EXCL_MIXED_ORGANISM", "geo_reserve_animal.csv"),
+    ("EXCL_NON_HUMAN", "geo_reserve_mixed_organism.csv"),
+    ("EXCL_MIXED_ORGANISM", "geo_reserve_mixed_organism.csv"),
     ("EXCL_NONINTEGER_OR_NORMALIZED_ONLY", "geo_reserve_noninteger_only.csv"),
     ("EXCL_NO_COUNT_MATRIX", "geo_reserve_noninteger_only.csv"),
     ("EXCL_TPM_ONLY", "geo_reserve_noninteger_only.csv"),
@@ -968,7 +1040,7 @@ def stage_finalize() -> None:
     ]
     # recompute stage removals from final reasons in pipeline order
     order = [
-        ("human_only", lambda r: r["organism_class"] == "human_only"),
+        ("eligible_single_organism", lambda r: r["organism_class"] in ELIGIBLE_ORGANISM_CLASSES),
         ("hts_expression_assay", lambda r: r["final_reason"] not in
             ("EXCL_NON_HUMAN", "EXCL_MIXED_ORGANISM", "EXCL_METHYLATION_ASSAY",
              "EXCL_CHIP_BINDING_ASSAY", "EXCL_MICROARRAY", "EXCL_NONCODING_RNA_ONLY",
@@ -1017,14 +1089,14 @@ def stage_finalize() -> None:
     for f in funnel:
         lines.append(f"| {f['stage']} | {f['n_after_stage']} | {f['n_removed_at_stage']} |")
     lines.append("\n## Included primary studies\n")
-    lines.append("| GSE | Title | Case/control (analytic subset) | Count source | Stratum |")
-    lines.append("|---|---|---|---|---|")
+    lines.append("| GSE | Organism | Title | Case/control (analytic subset) | Count source | Stratum |")
+    lines.append("|---|---|---|---|---|---|")
     for r in included:
         srows = [s for s in sample_rows if s["accession"] == r["accession"]]
         nc = sum(1 for s in srows if s["group"] == "case")
         nt = sum(1 for s in srows if s["group"] == "control")
         a = audit.get(r["accession"], {})
-        lines.append(f"| {r['accession']} | {r['title'][:70]} | {nc} vs {nt} | "
+        lines.append(f"| {r['accession']} | {r['taxon_esummary']} | {r['title'][:70]} | {nc} vs {nt} | "
                      f"{a.get('chosen_file','')} ({a.get('audit_verdict','')}) | {r['analytic_stratum']} |")
     lines.append("\n## Exclusion reasons (all 650 GSE)\n")
     lines.append("| Reason | n |")
@@ -1037,7 +1109,7 @@ def stage_finalize() -> None:
     lines.append("- Automated labels are heuristic; borderline series were manually adjudicated in `manual_review.csv`.")
     lines.append("- Count audit sniffs up to ~600 rows of each candidate file; full-file integer checks are done in Step 2 when matrices are loaded.")
     lines.append("- Per-sample count files (tar) and guide-mapped tables are flagged in `audit_reason`/`analytic_stratum` for Step 2 handling.")
-    lines.append("- Reserve lists (`geo_reserve_*.csv`) retain FASTQ-only, single-cell, animal, model-system, peripheral and normalised-only studies with reason codes.")
+    lines.append("- Reserve lists (`geo_reserve_*.csv`) retain FASTQ-only, single-cell, mixed-organism, model-system, peripheral and normalised-only studies with reason codes. Included studies span species (see Organism column); DESeq2 is always per-study, with ortholog mapping to human downstream.")
     (REPORTS / "step1_summary.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(f"wrote {REPORTS / 'step1_summary.md'}; included={len(included)}")
 
