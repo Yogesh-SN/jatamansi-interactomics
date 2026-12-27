@@ -1,0 +1,501 @@
+accession,gsm,sample_id,source_column,group,condition,tag,strain,batch,time,hemisphere,sex,subject,mapping_note
+GSE112627,GSM3074527,GSM3074527,GSM3074527_htseq-count_on_data_P24_F1KOSz_1.tab.gz,case,case,P24,F1,,,,,,P24 129 genotype taken from internal tar filename per audit (GEO titles/characteristics swapped)
+GSE112627,GSM3074528,GSM3074528,GSM3074528_htseq-count_on_data_P24_F1KOSz_2.tab.gz,case,case,P24,F1,,,,,,P24 129 genotype taken from internal tar filename per audit (GEO titles/characteristics swapped)
+GSE112627,GSM3074529,GSM3074529,GSM3074529_htseq-count_on_data_P24_F1KOSz_3.tab.gz,case,case,P24,F1,,,,,,P24 129 genotype taken from internal tar filename per audit (GEO titles/characteristics swapped)
+GSE112627,GSM3074530,GSM3074530,GSM3074530_htseq-count_on_data_P24_F1KO_1.tab.gz,case,case,P24,F1,,,,,,P24 129 genotype taken from internal tar filename per audit (GEO titles/characteristics swapped)
+GSE112627,GSM3074531,GSM3074531,GSM3074531_htseq-count_on_data_P24_F1KO_3.tab.gz,case,case,P24,F1,,,,,,P24 129 genotype taken from internal tar filename per audit (GEO titles/characteristics swapped)
+GSE112627,GSM3074532,GSM3074532,GSM3074532_htseq-count_on_data_P24_F1WT_1.tab.gz,control,control,P24,F1,,,,,,P24 129 genotype taken from internal tar filename per audit (GEO titles/characteristics swapped)
+GSE112627,GSM3074533,GSM3074533,GSM3074533_htseq-count_on_data_P24_F1WT_2.tab.gz,control,control,P24,F1,,,,,,P24 129 genotype taken from internal tar filename per audit (GEO titles/characteristics swapped)
+GSE112627,GSM3074534,GSM3074534,GSM3074534_htseq-count_on_data_P24_F1WT_3.tab.gz,control,control,P24,F1,,,,,,P24 129 genotype taken from internal tar filename per audit (GEO titles/characteristics swapped)
+GSE112627,GSM3074535,GSM3074535,GSM3074535_htseq-count_on_data_P24_129WT_1.tab.gz,control,control,P24,129,,,,,,P24 129 genotype taken from internal tar filename per audit (GEO titles/characteristics swapped)
+GSE112627,GSM3074536,GSM3074536,GSM3074536_htseq-count_on_data_P24_129WT_2.tab.gz,control,control,P24,129,,,,,,P24 129 genotype taken from internal tar filename per audit (GEO titles/characteristics swapped)
+GSE112627,GSM3074537,GSM3074537,GSM3074537_htseq-count_on_data_P24_129WT_3.tab.gz,control,control,P24,129,,,,,,P24 129 genotype taken from internal tar filename per audit (GEO titles/characteristics swapped)
+GSE112627,GSM3074538,GSM3074538,GSM3074538_htseq-count_on_data_P24_129KO_1.tab.gz,case,case,P24,129,,,,,,P24 129 genotype taken from internal tar filename per audit (GEO titles/characteristics swapped)
+GSE112627,GSM3074539,GSM3074539,GSM3074539_htseq-count_on_data_P24_129KO_2.tab.gz,case,case,P24,129,,,,,,P24 129 genotype taken from internal tar filename per audit (GEO titles/characteristics swapped)
+GSE112627,GSM3074540,GSM3074540,GSM3074540_htseq-count_on_data_P24_129KO_3.tab.gz,case,case,P24,129,,,,,,P24 129 genotype taken from internal tar filename per audit (GEO titles/characteristics swapped)
+GSE112627,GSM3074541,GSM3074541,GSM3074541_htseq-count_on_data_P14_F1KO_1.tab.gz,case,case,P14,F1,,,,,,P24 129 genotype taken from internal tar filename per audit (GEO titles/characteristics swapped)
+GSE112627,GSM3074542,GSM3074542,GSM3074542_htseq-count_on_data_P14_F1KO_2.tab.gz,case,case,P14,F1,,,,,,P24 129 genotype taken from internal tar filename per audit (GEO titles/characteristics swapped)
+GSE112627,GSM3074543,GSM3074543,GSM3074543_htseq-count_on_data_P14_F1KO_3.tab.gz,case,case,P14,F1,,,,,,P24 129 genotype taken from internal tar filename per audit (GEO titles/characteristics swapped)
+GSE112627,GSM3074544,GSM3074544,GSM3074544_htseq-count_on_data_P14_F1WT_1.tab.gz,control,control,P14,F1,,,,,,P24 129 genotype taken from internal tar filename per audit (GEO titles/characteristics swapped)
+GSE112627,GSM3074545,GSM3074545,GSM3074545_htseq-count_on_data_P14_F1WT_2.tab.gz,control,control,P14,F1,,,,,,P24 129 genotype taken from internal tar filename per audit (GEO titles/characteristics swapped)
+GSE112627,GSM3074546,GSM3074546,GSM3074546_htseq-count_on_data_P14_F1WT_3.tab.gz,control,control,P14,F1,,,,,,P24 129 genotype taken from internal tar filename per audit (GEO titles/characteristics swapped)
+GSE112627,GSM3074547,GSM3074547,GSM3074547_htseq-count_on_data_P14_129KO_1.tab.gz,case,case,P14,129,,,,,,P24 129 genotype taken from internal tar filename per audit (GEO titles/characteristics swapped)
+GSE112627,GSM3074548,GSM3074548,GSM3074548_htseq-count_on_data_P14_129KO_2.tab.gz,case,case,P14,129,,,,,,P24 129 genotype taken from internal tar filename per audit (GEO titles/characteristics swapped)
+GSE112627,GSM3074549,GSM3074549,GSM3074549_htseq-count_on_data_P14_129KO_3.tab.gz,case,case,P14,129,,,,,,P24 129 genotype taken from internal tar filename per audit (GEO titles/characteristics swapped)
+GSE112627,GSM3074550,GSM3074550,GSM3074550_htseq-count_on_data_P14_129WT_1.tab.gz,control,control,P14,129,,,,,,P24 129 genotype taken from internal tar filename per audit (GEO titles/characteristics swapped)
+GSE112627,GSM3074551,GSM3074551,GSM3074551_htseq-count_on_data_P14_129WT_2.tab.gz,control,control,P14,129,,,,,,P24 129 genotype taken from internal tar filename per audit (GEO titles/characteristics swapped)
+GSE128300,GSM3670911,KK10-MRNA,KK10-MRNA,case,case,,,,,,,,
+GSE128300,GSM3670912,KK11-MRNA,KK11-MRNA,case,case,,,,,,,,
+GSE128300,GSM3670913,KK12-MRNA,KK12-MRNA,case,case,,,,,,,,
+GSE128300,GSM3670914,KK13-MRNA,KK13-MRNA,case,case,,,,,,,,
+GSE128300,GSM3670915,KK14-MRNA,KK14-MRNA,case,case,,,,,,,,
+GSE128300,GSM3670916,KK15-MRNA,KK15-MRNA,case,case,,,,,,,,
+GSE128300,GSM3670917,KK16-MRNA,KK16-MRNA,case,case,,,,,,,,
+GSE128300,GSM3670918,KK17-MRNA,KK17-MRNA,control,control,,,,,,,,
+GSE128300,GSM3670919,KK18-MRNA,KK18-MRNA,control,control,,,,,,,,
+GSE128300,GSM3670920,KK19-MRNA,KK19-MRNA,control,control,,,,,,,,
+GSE128300,GSM3670903,KK1-MRNA,KK1-MRNA,case,case,,,,,,,,
+GSE128300,GSM3670921,KK20-MRNA,KK20-MRNA,control,control,,,,,,,,
+GSE128300,GSM3670922,KK21-MRNA,KK21-MRNA,control,control,,,,,,,,
+GSE128300,GSM3670923,KK22-MRNA,KK22-MRNA,control,control,,,,,,,,
+GSE128300,GSM3670924,KK23-MRNA,KK23-MRNA,case,case,,,,,,,,
+GSE128300,GSM3670925,KK24-MRNA,KK24-MRNA,case,case,,,,,,,,
+GSE128300,GSM3670926,KK25-MRNA,KK25-MRNA,case,case,,,,,,,,
+GSE128300,GSM3670927,KK26-MRNA,KK26-MRNA,case,case,,,,,,,,
+GSE128300,GSM3670928,KK27-MRNA,KK27-MRNA,case,case,,,,,,,,
+GSE128300,GSM3670929,KK28-MRNA,KK28-MRNA,control,control,,,,,,,,
+GSE128300,GSM3670930,KK29-MRNA,KK29-MRNA,control,control,,,,,,,,
+GSE128300,GSM3670904,KK3-MRNA,KK3-MRNA,case,case,,,,,,,,
+GSE128300,GSM3670905,KK4-MRNA,KK4-MRNA,case,case,,,,,,,,
+GSE128300,GSM3670906,KK5-MRNA,KK5-MRNA,case,case,,,,,,,,
+GSE128300,GSM3670907,KK6-MRNA,KK6-MRNA,case,case,,,,,,,,
+GSE128300,GSM3670908,KK7-MRNA,KK7-MRNA,case,case,,,,,,,,
+GSE128300,GSM3670909,KK8-MRNA,KK8-MRNA,case,case,,,,,,,,
+GSE128300,GSM3670910,KK9-MRNA,KK9-MRNA,case,case,,,,,,,,
+GSE128573,GSM3680403,Sample_117645,Sample_117645,case,case,,,,,,,,matrix column mapped to GSM via GEO Sample_description
+GSE128573,GSM3680404,Sample_117646,Sample_117646,case,case,,,,,,,,matrix column mapped to GSM via GEO Sample_description
+GSE128573,GSM3680405,Sample_117647,Sample_117647,case,case,,,,,,,,matrix column mapped to GSM via GEO Sample_description
+GSE128573,GSM3680406,Sample_117648,Sample_117648,case,case,,,,,,,,matrix column mapped to GSM via GEO Sample_description
+GSE128573,GSM3680407,Sample_117649,Sample_117649,control,control,,,,,,,,matrix column mapped to GSM via GEO Sample_description
+GSE128573,GSM3680408,Sample_117650,Sample_117650,control,control,,,,,,,,matrix column mapped to GSM via GEO Sample_description
+GSE128573,GSM3680409,Sample_117651,Sample_117651,control,control,,,,,,,,matrix column mapped to GSM via GEO Sample_description
+GSE128573,GSM3680410,Sample_117652,Sample_117652,control,control,,,,,,,,matrix column mapped to GSM via GEO Sample_description
+GSE133554,GSM3911845,GSM3911845,GSM3911845_episgLacz4ReadsPerGene.out.tab.gz,case,case,,,,,,,,STAR ReadsPerGene column 2 (unstranded); N_* summary rows dropped
+GSE133554,GSM3911846,GSM3911846,GSM3911846_episgLacz5ReadsPerGene.out.tab.gz,case,case,,,,,,,,STAR ReadsPerGene column 2 (unstranded); N_* summary rows dropped
+GSE133554,GSM3911847,GSM3911847,GSM3911847_episgLacz6ReadsPerGene.out.tab.gz,case,case,,,,,,,,STAR ReadsPerGene column 2 (unstranded); N_* summary rows dropped
+GSE133554,GSM3911848,GSM3911848,GSM3911848_episgLacz7ReadsPerGene.out.tab.gz,case,case,,,,,,,,STAR ReadsPerGene column 2 (unstranded); N_* summary rows dropped
+GSE133554,GSM3911849,GSM3911849,GSM3911849_episgLacz8ReadsPerGene.out.tab.gz,case,case,,,,,,,,STAR ReadsPerGene column 2 (unstranded); N_* summary rows dropped
+GSE133554,GSM3911850,GSM3911850,GSM3911850_episgLacz9ReadsPerGene.out.tab.gz,case,case,,,,,,,,STAR ReadsPerGene column 2 (unstranded); N_* summary rows dropped
+GSE133554,GSM3911857,GSM3911857,GSM3911857_notepisgLacz13ReadsPerGene.out.tab.gz,control,control,,,,,,,,STAR ReadsPerGene column 2 (unstranded); N_* summary rows dropped
+GSE133554,GSM3911858,GSM3911858,GSM3911858_notepisgLacz14ReadsPerGene.out.tab.gz,control,control,,,,,,,,STAR ReadsPerGene column 2 (unstranded); N_* summary rows dropped
+GSE133554,GSM3911859,GSM3911859,GSM3911859_notepisgLacz15ReadsPerGene.out.tab.gz,control,control,,,,,,,,STAR ReadsPerGene column 2 (unstranded); N_* summary rows dropped
+GSE133554,GSM3911860,GSM3911860,GSM3911860_notepisgLacz16ReadsPerGene.out.tab.gz,control,control,,,,,,,,STAR ReadsPerGene column 2 (unstranded); N_* summary rows dropped
+GSE133554,GSM3911861,GSM3911861,GSM3911861_notepisgLacz23ReadsPerGene.out.tab.gz,control,control,,,,,,,,STAR ReadsPerGene column 2 (unstranded); N_* summary rows dropped
+GSE138100,GSM4099317,KRp_1,KRp_1,case,case,,,,,,,,
+GSE138100,GSM4099321,KRp_2,KRp_2,case,case,,,,,,,,
+GSE138100,GSM4099325,KRp_3,KRp_3,case,case,,,,,,,,
+GSE138100,GSM4099319,SRp_1,SRp_1,control,control,,,,,,,,
+GSE138100,GSM4099323,SRp_2,SRp_2,control,control,,,,,,,,
+GSE138100,GSM4099327,SRp_3,SRp_3,control,control,,,,,,,,
+GSE138370,GSM4106143,tg1,tg1_Aligned.sortedByCoord.out.bam,case,case,,,,,,,,
+GSE138370,GSM4106144,tg2,tg2_Aligned.sortedByCoord.out.bam,case,case,,,,,,,,
+GSE138370,GSM4106145,tg3,tg3_Aligned.sortedByCoord.out.bam,case,case,,,,,,,,
+GSE138370,GSM4106140,wt1,wt1_Aligned.sortedByCoord.out.bam,control,control,,,,,,,,
+GSE138370,GSM4106141,wt2,wt2_Aligned.sortedByCoord.out.bam,control,control,,,,,,,,
+GSE138370,GSM4106142,wt3,wt3_Aligned.sortedByCoord.out.bam,control,control,,,,,,,,
+GSE139914,GSM4148734,EpBB02,EpBB02,case,case,,,2,,,,,"batch is fully confounded with condition (cases batch 2, controls batch 1)"
+GSE139914,GSM4148735,EpBB03,EpBB03,case,case,,,2,,,,,"batch is fully confounded with condition (cases batch 2, controls batch 1)"
+GSE139914,GSM4148736,EpBB04,EpBB04,case,case,,,2,,,,,"batch is fully confounded with condition (cases batch 2, controls batch 1)"
+GSE139914,GSM4148737,EpBB05,EpBB05,case,case,,,2,,,,,"batch is fully confounded with condition (cases batch 2, controls batch 1)"
+GSE139914,GSM4148738,EpBB06,EpBB06,case,case,,,2,,,,,"batch is fully confounded with condition (cases batch 2, controls batch 1)"
+GSE139914,GSM4148739,EpBB07,EpBB07,case,case,,,2,,,,,"batch is fully confounded with condition (cases batch 2, controls batch 1)"
+GSE139914,GSM4148740,EpBB08,EpBB08,case,case,,,2,,,,,"batch is fully confounded with condition (cases batch 2, controls batch 1)"
+GSE139914,GSM4148741,EpBB09,EpBB09,case,case,,,2,,,,,"batch is fully confounded with condition (cases batch 2, controls batch 1)"
+GSE139914,GSM4148742,Tamm_1543,Tamm_1543,control,control,,,1,,,,,"batch is fully confounded with condition (cases batch 2, controls batch 1)"
+GSE139914,GSM4148743,Tamm_1544,Tamm_1544,control,control,,,1,,,,,"batch is fully confounded with condition (cases batch 2, controls batch 1)"
+GSE139914,GSM4148744,Tamm_1545,Tamm_1545,control,control,,,1,,,,,"batch is fully confounded with condition (cases batch 2, controls batch 1)"
+GSE139914,GSM4148745,Tamm_1546,Tamm_1546,control,control,,,1,,,,,"batch is fully confounded with condition (cases batch 2, controls batch 1)"
+GSE139914,GSM4148746,Tamm_1547,Tamm_1547,control,control,,,1,,,,,"batch is fully confounded with condition (cases batch 2, controls batch 1)"
+GSE139914,GSM4148747,Tamm_1548,Tamm_1548,control,control,,,1,,,,,"batch is fully confounded with condition (cases batch 2, controls batch 1)"
+GSE139914,GSM4148748,Tamm_1550,Tamm_1550,control,control,,,1,,,,,"batch is fully confounded with condition (cases batch 2, controls batch 1)"
+GSE139914,GSM4148749,Tamm_1551,Tamm_1551,control,control,,,1,,,,,"batch is fully confounded with condition (cases batch 2, controls batch 1)"
+GSE139914,GSM4148750,Tamm_1552,Tamm_1552,control,control,,,1,,,,,"batch is fully confounded with condition (cases batch 2, controls batch 1)"
+GSE139914,GSM4148751,Tamm_1553,Tamm_1553,control,control,,,1,,,,,"batch is fully confounded with condition (cases batch 2, controls batch 1)"
+GSE139914,GSM4148752,Tamm_1555,Tamm_1555,control,control,,,1,,,,,"batch is fully confounded with condition (cases batch 2, controls batch 1)"
+GSE139914,GSM4148753,Tamm_1556,Tamm_1556,control,control,,,1,,,,,"batch is fully confounded with condition (cases batch 2, controls batch 1)"
+GSE143555,GSM4261775,GSM4261775,GSM4261775_C4_12608counts.txt.gz,control,control,,,,,,,,
+GSE143555,GSM4261777,GSM4261777,GSM4261777_C5_12610counts.txt.gz,control,control,,,,,,,,
+GSE143555,GSM4261779,GSM4261779,GSM4261779_C6_12612counts.txt.gz,control,control,,,,,,,,
+GSE143555,GSM4261781,GSM4261781,GSM4261781_KA1_12614counts.txt.gz,case,case,,,,,,,,
+GSE143555,GSM4261783,GSM4261783,GSM4261783_KA2_12616counts.txt.gz,case,case,,,,,,,,
+GSE143555,GSM4261785,GSM4261785,GSM4261785_KA3_12618counts.txt.gz,case,case,,,,,,,,
+GSE153976,GSM4661290,KLp_1,KLp_1,case,case,,,,,,,,
+GSE153976,GSM4661294,KLp_2,KLp_2,case,case,,,,,,,,
+GSE153976,GSM4661297,KLp_3,KLp_3,case,case,,,,,,,,
+GSE153976,GSM4661292,SLp_1,SLp_1,control,control,,,,,,,,
+GSE153976,GSM4661295,SLp_2,SLp_2,control,control,,,,,,,,
+GSE153976,GSM4661299,SLp_3,SLp_3,control,control,,,,,,,,
+GSE164306,GSM5006079,GSM5006079,GSM5006079_16013-03.txt.gz,control,control,,,,,,,,
+GSE164306,GSM5006080,GSM5006080,GSM5006080_16013-05.txt.gz,control,control,,,,,,,,
+GSE164306,GSM5006081,GSM5006081,GSM5006081_16177-02.txt.gz,control,control,,,,,,,,
+GSE164306,GSM5006082,GSM5006082,GSM5006082_16177-04.txt.gz,control,control,,,,,,,,
+GSE164306,GSM5006091,GSM5006091,GSM5006091_16013-02.txt.gz,case,case,,,,,,,,
+GSE164306,GSM5006092,GSM5006092,GSM5006092_16013-04.txt.gz,case,case,,,,,,,,
+GSE164306,GSM5006093,GSM5006093,GSM5006093_16177-01.txt.gz,case,case,,,,,,,,
+GSE164306,GSM5006094,GSM5006094,GSM5006094_16177-03.txt.gz,case,case,,,,,,,,
+GSE168375,GSM5137504,GSM5137504,GSM5137504_BC4_2.counts.txt.gz,case,case,,,2,,,,,
+GSE168375,GSM5137505,GSM5137505,GSM5137505_BC5_2.counts.txt.gz,control,control,,,2,,,,,
+GSE168375,GSM5137506,GSM5137506,GSM5137506_BC6_1.counts.txt.gz,case,case,,,1,,,,,
+GSE168375,GSM5137507,GSM5137507,GSM5137507_BC12_1.counts.txt.gz,case,case,,,1,,,,,
+GSE168375,GSM5137508,GSM5137508,GSM5137508_BC13_2.counts.txt.gz,case,case,,,2,,,,,
+GSE168375,GSM5137509,GSM5137509,GSM5137509_BC15_2.counts.txt.gz,case,case,,,2,,,,,
+GSE168375,GSM5137510,GSM5137510,GSM5137510_BC16_2.counts.txt.gz,case,case,,,2,,,,,
+GSE168375,GSM5137511,GSM5137511,GSM5137511_BC17_2.counts.txt.gz,control,control,,,2,,,,,
+GSE168375,GSM5137512,GSM5137512,GSM5137512_BC18_2.counts.txt.gz,case,case,,,2,,,,,
+GSE168375,GSM5137514,GSM5137514,GSM5137514_BC24_2.counts.txt.gz,control,control,,,2,,,,,
+GSE168375,GSM5137515,GSM5137515,GSM5137515_BC28_2.counts.txt.gz,control,control,,,2,,,,,
+GSE168375,GSM5137516,GSM5137516,GSM5137516_BC29_2.counts.txt.gz,control,control,,,2,,,,,
+GSE168375,GSM5137517,GSM5137517,GSM5137517_BC30_2.counts.txt.gz,case,case,,,2,,,,,
+GSE168375,GSM5137518,GSM5137518,GSM5137518_BC31_2.counts.txt.gz,case,case,,,2,,,,,
+GSE168375,GSM5137519,GSM5137519,GSM5137519_BC34_2.counts.txt.gz,control,control,,,2,,,,,
+GSE168375,GSM5137520,GSM5137520,GSM5137520_BC35_2.counts.txt.gz,control,control,,,2,,,,,
+GSE168375,GSM5137521,GSM5137521,GSM5137521_BC36_2.counts.txt.gz,control,control,,,2,,,,,
+GSE168375,GSM5137522,GSM5137522,GSM5137522_BC38_2.counts.txt.gz,case,case,,,2,,,,,
+GSE168375,GSM5137523,GSM5137523,GSM5137523_BC1_4.counts.txt.gz,case,case,,,4,,,,,
+GSE168375,GSM5137524,GSM5137524,GSM5137524_BC2_4.counts.txt.gz,case,case,,,4,,,,,
+GSE168375,GSM5137525,GSM5137525,GSM5137525_BC3_4.counts.txt.gz,case,case,,,4,,,,,
+GSE168375,GSM5137526,GSM5137526,GSM5137526_BC4_4.counts.txt.gz,control,control,,,4,,,,,
+GSE168375,GSM5137527,GSM5137527,GSM5137527_BC5_1.counts.txt.gz,case,case,,,1,,,,,
+GSE168375,GSM5137528,GSM5137528,GSM5137528_BC5_4.counts.txt.gz,case,case,,,4,,,,,
+GSE168375,GSM5137529,GSM5137529,GSM5137529_BC6_4.counts.txt.gz,case,case,,,4,,,,,
+GSE168375,GSM5137530,GSM5137530,GSM5137530_BC8_4.counts.txt.gz,case,case,,,4,,,,,
+GSE168375,GSM5137532,GSM5137532,GSM5137532_BC11_4.counts.txt.gz,control,control,,,4,,,,,
+GSE168375,GSM5137533,GSM5137533,GSM5137533_BC12_4.counts.txt.gz,case,case,,,4,,,,,
+GSE168375,GSM5137534,GSM5137534,GSM5137534_BC13_4.counts.txt.gz,case,case,,,4,,,,,
+GSE168375,GSM5137535,GSM5137535,GSM5137535_BC14_4.counts.txt.gz,case,case,,,4,,,,,
+GSE168375,GSM5137537,GSM5137537,GSM5137537_BC18_4.counts.txt.gz,control,control,,,4,,,,,
+GSE168375,GSM5137538,GSM5137538,GSM5137538_BC19_4.counts.txt.gz,case,case,,,4,,,,,
+GSE168375,GSM5137539,GSM5137539,GSM5137539_BC20_4.counts.txt.gz,case,case,,,4,,,,,
+GSE168375,GSM5137540,GSM5137540,GSM5137540_BC21_4.counts.txt.gz,case,case,,,4,,,,,
+GSE168375,GSM5137541,GSM5137541,GSM5137541_BC22_3.counts.txt.gz,case,case,,,3,,,,,
+GSE168375,GSM5137542,GSM5137542,GSM5137542_BC22_4.counts.txt.gz,case,case,,,4,,,,,
+GSE168375,GSM5137543,GSM5137543,GSM5137543_BC27_3.counts.txt.gz,case,case,,,3,,,,,
+GSE168375,GSM5137544,GSM5137544,GSM5137544_BC32_3.counts.txt.gz,case,case,,,3,,,,,
+GSE168375,GSM5137545,GSM5137545,GSM5137545_BC37_3.counts.txt.gz,control,control,,,3,,,,,
+GSE168375,GSM5137547,GSM5137547,GSM5137547_BC41_4.counts.txt.gz,case,case,,,4,,,,,
+GSE168375,GSM5137548,GSM5137548,GSM5137548_BC44_4.counts.txt.gz,case,case,,,4,,,,,
+GSE168375,GSM5137549,GSM5137549,GSM5137549_BC45_4.counts.txt.gz,case,case,,,4,,,,,
+GSE168375,GSM5137550,GSM5137550,GSM5137550_BC46_4.counts.txt.gz,case,case,,,4,,,,,
+GSE169481,GSM5206921,Scn1a_9_F_Het_S153,Scn1a_9_F_Het_S153,case,case,,,,,,F,,MATRIX_1; duplicate 1-Mar/2-Mar rows summed within matrix
+GSE169481,GSM5206915,Scn1a_10_M_Het_S154,Scn1a_10_M_Het_S154,case,case,,,,,,M,,MATRIX_1; duplicate 1-Mar/2-Mar rows summed within matrix
+GSE169481,GSM5206916,Scn1a_11_M_Het_S155,Scn1a_11_M_Het_S155,case,case,,,,,,M,,MATRIX_1; duplicate 1-Mar/2-Mar rows summed within matrix
+GSE169481,GSM5206918,Scn1a_13_M_Het_S157,Scn1a_13_M_Het_S157,case,case,,,,,,M,,MATRIX_1; duplicate 1-Mar/2-Mar rows summed within matrix
+GSE169481,GSM5206917,Scn1a_12_M_WT_S156,Scn1a_12_M_WT_S156,control,control,,,,,,M,,MATRIX_1; duplicate 1-Mar/2-Mar rows summed within matrix
+GSE169481,GSM5206919,Scn1a_15_M_WT_S158,Scn1a_15_M_WT_S158,control,control,,,,,,M,,MATRIX_1; duplicate 1-Mar/2-Mar rows summed within matrix
+GSE169481,GSM5206920,Scn1a_16_M_WT_S159,Scn1a_16_M_WT_S159,control,control,,,,,,M,,MATRIX_1; duplicate 1-Mar/2-Mar rows summed within matrix
+GSE169481,GSM5206911,DSRR00_02_S1,DSRR00_02_S1,control,control,,,,,,M,,Merged on common gene IDs across MATRIX_1/MATRIX_2; duplicate 1-Mar/2-Mar rows summed within matrix
+GSE169481,GSM5206912,DSRR00_05_S2,DSRR00_05_S2,control,control,,,,,,M,,Merged on common gene IDs across MATRIX_1/MATRIX_2; duplicate 1-Mar/2-Mar rows summed within matrix
+GSE173311,GSM5265247,PBS-1,PBS-1,control,control,,,,,,,,
+GSE173311,GSM5265248,PBS-2,PBS-2,control,control,,,,,,,,
+GSE173311,GSM5265249,PBS-4,PBS-4,control,control,,,,,,,,
+GSE173311,GSM5265250,PTZ-1,PTZ-1,case,case,,,,,,,,
+GSE173311,GSM5265251,PTZ-2,PTZ-2,case,case,,,,,,,,
+GSE173311,GSM5265252,PTZ-4,PTZ-4,case,case,,,,,,,,
+GSE173885,GSM5282351,GSM5282351,GSM5282351_KM1.counts.txt.gz,case,case,,,,,,,,
+GSE173885,GSM5282352,GSM5282352,GSM5282352_KM2.counts.txt.gz,case,case,,,,,,,,
+GSE173885,GSM5282353,GSM5282353,GSM5282353_KM3.counts.txt.gz,case,case,,,,,,,,
+GSE173885,GSM5282358,GSM5282358,GSM5282358_W1.counts.txt.gz,control,control,,,,,,,,
+GSE173885,GSM5282359,GSM5282359,GSM5282359_W2.counts.txt.gz,control,control,,,,,,,,
+GSE173885,GSM5282360,GSM5282360,GSM5282360_W3.counts.txt.gz,control,control,,,,,,,,
+GSE173885,GSM5282361,GSM5282361,GSM5282361_W4.counts.txt.gz,control,control,,,,,,,,
+GSE186334,GSM5643902,Cx_cyt_S10-109,Cx_cyt_S10-109,control,control,,,,,,,,duplicate count-table column labels CTL/W0 assigned by guide-file order
+GSE186334,GSM5643900,Cx_cyt_S02-071,Cx_cyt_S02-071,control,control,,,,,,,,duplicate count-table column labels CTL/W0 assigned by guide-file order
+GSE186334,GSM5643899,Cx_cyt_C05-93,Cx_cyt_C05-93,control,control,,,,,,,,duplicate count-table column labels CTL/W0 assigned by guide-file order
+GSE186334,GSM5643898,Cx_cyt_C02-05,Cx_cyt_C02-05,control,control,,,,,,,,duplicate count-table column labels CTL/W0 assigned by guide-file order
+GSE186334,GSM5643903,Cx_cyt_S11-028,Cx_cyt_S11-028,control,control,,,,,,,,duplicate count-table column labels CTL/W0 assigned by guide-file order
+GSE186334,GSM5643901,Cx_cyt_S12-002,Cx_cyt_S12-002,control,control,,,,,,,,duplicate count-table column labels CTL/W0 assigned by guide-file order
+GSE186334,GSM5643909,Cx_cyt_E11-18,Cx_cyt_E11-18,case,case,,,,,,,,duplicate count-table column labels CTL/W0 assigned by guide-file order
+GSE186334,GSM5643907,Cx_cyt_E07-21,Cx_cyt_E07-21,case,case,,,,,,,,duplicate count-table column labels CTL/W0 assigned by guide-file order
+GSE186334,GSM5643908,Cx_cyt_E07-24,Cx_cyt_E07-24,case,case,,,,,,,,duplicate count-table column labels CTL/W0 assigned by guide-file order
+GSE186334,GSM5643906,Cx_cyt_E05-33,Cx_cyt_E05-33,case,case,,,,,,,,duplicate count-table column labels CTL/W0 assigned by guide-file order
+GSE186334,GSM5643904,Cx_cyt_E06-13,Cx_cyt_E06-13,case,case,,,,,,,,duplicate count-table column labels CTL/W0 assigned by guide-file order
+GSE186334,GSM5643905,Cx_cyt_E05-35,Cx_cyt_E05-35,case,case,,,,,,,,duplicate count-table column labels CTL/W0 assigned by guide-file order
+GSE198756,GSM5956375,IGF106020,IGF106020,case,case,,,,,,,,
+GSE198756,GSM5956376,IGF106026,IGF106026,case,case,,,,,,,,
+GSE198756,GSM5956377,IGF106030,IGF106030,case,case,,,,,,,,
+GSE198756,GSM5956378,IGF106032,IGF106032,case,case,,,,,,,,
+GSE198756,GSM5956379,IGF106036,IGF106036,case,case,,,,,,,,
+GSE198756,GSM5956380,IGF106041,IGF106041,case,case,,,,,,,,
+GSE198756,GSM5956381,IGF106044,IGF106044,case,case,,,,,,,,
+GSE198756,GSM5956382,IGF106049,IGF106049,case,case,,,,,,,,
+GSE198756,GSM5956360,IGF106043,IGF106043,control,control,,,,,,,,
+GSE198756,GSM5956361,IGF106023,IGF106023,control,control,,,,,,,,
+GSE198756,GSM5956362,IGF106025,IGF106025,control,control,,,,,,,,
+GSE198756,GSM5956363,IGF106027,IGF106027,control,control,,,,,,,,
+GSE198756,GSM5956364,IGF106035,IGF106035,control,control,,,,,,,,
+GSE198756,GSM5956365,IGF106037,IGF106037,control,control,,,,,,,,
+GSE198756,GSM5956366,IGF106039,IGF106039,control,control,,,,,,,,
+GSE198756,GSM5956367,IGF106050,IGF106050,control,control,,,,,,,,
+GSE213393,GSM6585454,Sample_38DI,Sample_38DI,case,case,,,,Day3,,,,
+GSE213393,GSM6585456,Sample_30DI,Sample_30DI,case,case,,,,Day3,,,,
+GSE213393,GSM6585458,Sample_29DI,Sample_29DI,control,control,,,,Day3,,,,
+GSE213393,GSM6585460,Sample_37DI,Sample_37DI,control,control,,,,Day3,,,,
+GSE213393,GSM6585462,Sample_44DI,Sample_44DI,case,case,,,,Day3,,,,
+GSE213393,GSM6585464,Sample_42DI,Sample_42DI,case,case,,,,Day3,,,,
+GSE213393,GSM6585466,Sample_18DI,Sample_18DI,control,control,,,,Day3,,,,
+GSE213393,GSM6585468,Sample_41DI,Sample_41DI,control,control,,,,Day3,,,,
+GSE213393,GSM6585470,Sample_23DI,Sample_23DI,case,case,,,,Day7,,,,
+GSE213393,GSM6585472,Sample_26DI,Sample_26DI,case,case,,,,Day7,,,,
+GSE213393,GSM6585474,Sample_89DI,Sample_89DI,control,control,,,,Day7,,,,
+GSE213393,GSM6585476,Sample_33DI,Sample_33DI,control,control,,,,Day7,,,,
+GSE213393,GSM6585478,Sample_21DI,Sample_21DI,case,case,,,,Day7,,,,
+GSE213393,GSM6585480,Sample_35DI,Sample_35DI,case,case,,,,Day7,,,,
+GSE213393,GSM6585482,Sample_20DI,Sample_20DI,control,control,,,,Day7,,,,
+GSE213393,GSM6585484,Sample_34DI,Sample_34DI,control,control,,,,Day7,,,,
+GSE213393,GSM6585486,Sample_27DI,Sample_27DI,case,case,,,,Day14,,,,
+GSE213393,GSM6585488,Sample_36DI,Sample_36DI,case,case,,,,Day14,,,,
+GSE213393,GSM6585490,Sample_24DI,Sample_24DI,control,control,,,,Day14,,,,
+GSE213393,GSM6585492,Sample_28DI,Sample_28DI,control,control,,,,Day14,,,,
+GSE213393,GSM6585494,Sample_14DI,Sample_14DI,case,case,,,,Day14,,,,
+GSE213393,GSM6585496,Sample_40DI,Sample_40DI,case,case,,,,Day14,,,,
+GSE213393,GSM6585498,Sample_39DI,Sample_39DI,control,control,,,,Day14,,,,
+GSE213393,GSM6585500,Sample_31DI,Sample_31DI,control,control,,,,Day14,,,,
+GSE213488,GSM6588019,s1,s1,case,case,,,,,,,,
+GSE213488,GSM6588020,s3,s3,case,case,,,,,,,,
+GSE213488,GSM6588021,s4,s4,case,case,,,,,,,,
+GSE213488,GSM6588022,s6,s6,case,case,,,,,,,,
+GSE213488,GSM6588023,s7,s7,case,case,,,,,,,,
+GSE213488,GSM6588024,s8,s8,case,case,,,,,,,,
+GSE213488,GSM6588025,s9,s9,case,case,,,,,,,,
+GSE213488,GSM6588026,s13,s13,case,case,,,,,,,,
+GSE213488,GSM6588027,s14,s14,case,case,,,,,,,,
+GSE213488,GSM6588028,s15,s15,case,case,,,,,,,,
+GSE213488,GSM6588029,s17,s17,case,case,,,,,,,,
+GSE213488,GSM6588030,s18,s18,case,case,,,,,,,,
+GSE213488,GSM6588031,s19,s19,case,case,,,,,,,,
+GSE213488,GSM6588032,s26,s26,control,control,,,,,,,,
+GSE213488,GSM6588033,s27,s27,control,control,,,,,,,,
+GSE213488,GSM6588034,s28,s28,control,control,,,,,,,,
+GSE213488,GSM6588035,s29,s29,control,control,,,,,,,,
+GSE215425,GSM6636874,HPC_WT_WT_M3,HPC_WT/WT_M3,control,control,,,,,,M,,
+GSE215425,GSM6636875,HPC_WT_WT_M2,HPC_WT/WT_M2,control,control,,,,,,M,,
+GSE215425,GSM6636876,HPC_WT_WT_M1,HPC_WT/WT_M1,control,control,,,,,,M,,
+GSE215425,GSM6636877,HPC_WT_WT_F5,HPC_WT/WT_F5,control,control,,,,,,F,,
+GSE215425,GSM6636878,HPC_WT_WT_F4,HPC_WT/WT_F4,control,control,,,,,,F,,
+GSE215425,GSM6636879,HPC_P47T_P47T_M7,HPC_P47T/P47T_M7,case,case,,,,,,M,,
+GSE215425,GSM6636880,HPC_P47T_P47T_M6,HPC_P47T/P47T_M6,case,case,,,,,,M,,
+GSE215425,GSM6636881,HPC_P47T_P47T_F9,HPC_P47T/P47T_F9,case,case,,,,,,F,,
+GSE215425,GSM6636882,HPC_P47T_P47T_F8,HPC_P47T/P47T_F8,case,case,,,,,,F,,
+GSE215425,GSM6636883,HPC_P47T_P47T_F10,HPC_P47T/P47T_F10,case,case,,,,,,F,,
+GSE223740,GSM6979422,a8_10_H_Con,a8_10_H_Con,case,case,,,,,contra,,a8_10,
+GSE223740,GSM6979423,a8_17_H_Con,a8_17_H_Con,case,case,,,,,contra,,a8_17,
+GSE223740,GSM6979424,a9_17_H_Con,a9_17_H_Con,case,case,,,,,contra,,a9_17,
+GSE223740,GSM6979425,a9_18_H_Con,a9_18_H_Con,case,case,,,,,contra,,a9_18,
+GSE223740,GSM6979426,a9_19_H_Con,a9_19_H_Con,case,case,,,,,contra,,a9_19,
+GSE223740,GSM6979437,a8_15_H_Con,a8_15_H_Con,control,control,,,,,contra,,a8_15,
+GSE223740,GSM6979438,a8_16_H_Con,a8_16_H_Con,control,control,,,,,contra,,a8_16,
+GSE223740,GSM6979439,a9_9_H_Con,a9_9_H_Con,control,control,,,,,contra,,a9_9,
+GSE223740,GSM6979440,a9_10_H_Con,a9_10_H_Con,control,control,,,,,contra,,a9_10,
+GSE223740,GSM6979441,a9_11_H_Con,a9_11_H_Con,control,control,,,,,contra,,a9_11,
+GSE223740,GSM6979442,a8_10_H_Ipsi,a8_10_H_Ipsi,case,case,,,,,ipsi,,a8_10,
+GSE223740,GSM6979443,a9_17_H_Ipsi,a9_17_H_Ipsi,case,case,,,,,ipsi,,a9_17,
+GSE223740,GSM6979444,a9_18_H_Ipsi,a9_18_H_Ipsi,case,case,,,,,ipsi,,a9_18,
+GSE223740,GSM6979445,a9_19_H_Ipsi,a9_19_H_Ipsi,case,case,,,,,ipsi,,a9_19,
+GSE223740,GSM6979454,a8_15_H_Ipsi,a8_15_H_Ipsi,control,control,,,,,ipsi,,a8_15,
+GSE223740,GSM6979455,a8_16_H_Ipsi,a8_16_H_Ipsi,control,control,,,,,ipsi,,a8_16,
+GSE223740,GSM6979456,a9_9_H_Ipsi,a9_9_H_Ipsi,control,control,,,,,ipsi,,a9_9,
+GSE223740,GSM6979457,a9_10_H_Ipsi,a9_10_H_Ipsi,control,control,,,,,ipsi,,a9_10,
+GSE223740,GSM6979458,a9_11_H_Ipsi,a9_11_H_Ipsi,control,control,,,,,ipsi,,a9_11,
+GSE241219,GSM7719614,102,102,case,case,,,,36h,,,,numeric matrix column mapped to GSM via GEO Sample_description
+GSE241219,GSM7719620,104,104,case,case,,,,72h,,,,numeric matrix column mapped to GSM via GEO Sample_description
+GSE241219,GSM7719600,109,109,control,control,,,,12h,,,,numeric matrix column mapped to GSM via GEO Sample_description
+GSE241219,GSM7719601,111,111,control,control,,,,12h,,,,numeric matrix column mapped to GSM via GEO Sample_description
+GSE241219,GSM7719609,113,113,control,control,,,,36h,,,,numeric matrix column mapped to GSM via GEO Sample_description
+GSE241219,GSM7719597,115,115,case,case,,,,6h,,,,numeric matrix column mapped to GSM via GEO Sample_description
+GSE241219,GSM7719598,116,116,case,case,,,,6h,,,,numeric matrix column mapped to GSM via GEO Sample_description
+GSE241219,GSM7719613,117,117,case,case,,,,36h,,,,numeric matrix column mapped to GSM via GEO Sample_description
+GSE241219,GSM7719612,118,118,case,case,,,,36h,,,,numeric matrix column mapped to GSM via GEO Sample_description
+GSE241219,GSM7719619,119,119,case,case,,,,72h,,,,numeric matrix column mapped to GSM via GEO Sample_description
+GSE241219,GSM7719618,120,120,case,case,,,,72h,,,,numeric matrix column mapped to GSM via GEO Sample_description
+GSE241219,GSM7719610,121,121,control,control,,,,36h,,,,numeric matrix column mapped to GSM via GEO Sample_description
+GSE241219,GSM7719611,122,122,control,control,,,,36h,,,,numeric matrix column mapped to GSM via GEO Sample_description
+GSE241219,GSM7719603,162,162,case,case,,,,12h,,,,numeric matrix column mapped to GSM via GEO Sample_description
+GSE241219,GSM7719602,163,163,control,control,,,,12h,,,,numeric matrix column mapped to GSM via GEO Sample_description
+GSE241219,GSM7719615,167,167,control,control,,,,72h,,,,numeric matrix column mapped to GSM via GEO Sample_description
+GSE241219,GSM7719616,168,168,control,control,,,,72h,,,,numeric matrix column mapped to GSM via GEO Sample_description
+GSE241219,GSM7719617,169,169,control,control,,,,72h,,,,numeric matrix column mapped to GSM via GEO Sample_description
+GSE241219,GSM7719599,92,92,case,case,,,,6h,,,,numeric matrix column mapped to GSM via GEO Sample_description
+GSE241219,GSM7719604,94,94,case,case,,,,12h,,,,numeric matrix column mapped to GSM via GEO Sample_description
+GSE241219,GSM7719605,96,96,case,case,,,,12h,,,,numeric matrix column mapped to GSM via GEO Sample_description
+GSE241219,GSM7719606,97,97,case,case,,,,24h,,,,numeric matrix column mapped to GSM via GEO Sample_description
+GSE241219,GSM7719607,98,98,case,case,,,,24h,,,,numeric matrix column mapped to GSM via GEO Sample_description
+GSE241219,GSM7719608,99,99,case,case,,,,24h,,,,numeric matrix column mapped to GSM via GEO Sample_description
+GSE246519,GSM7870047,B437,B437_Read_Count,control,control,,,,,,,,
+GSE246519,GSM7870048,B441,B441_Read_Count,control,control,,,,,,,,
+GSE246519,GSM7870049,B442,B442_Read_Count,control,control,,,,,,,,
+GSE246519,GSM7870054,B150,B150_Read_Count,case,case,,,,,,,,
+GSE246519,GSM7870055,B153,B153_Read_Count,case,case,,,,,,,,
+GSE246519,GSM7870056,WTSE131C,WTSE131C_Read_Count,case,case,,,,,,,,
+GSE264537,GSM8219665,KC890RL,KC890RL.WT.SD,control,control,,,,,,,,no external animal IDs; positional within-genotype mapping only
+GSE264537,GSM8219666,KC894RLL,KC894RLL.WT.SD,control,control,,,,,,,,no external animal IDs; positional within-genotype mapping only
+GSE264537,GSM8219667,KC897RR,KC897RR.WT.SD,control,control,,,,,,,,no external animal IDs; positional within-genotype mapping only
+GSE264537,GSM8219668,KC900RLL,KC900RLL.WT.SD,control,control,,,,,,,,no external animal IDs; positional within-genotype mapping only
+GSE264537,GSM8219669,KC872RL,KC872RL.KO.SD,case,case,,,,,,,,no external animal IDs; positional within-genotype mapping only
+GSE264537,GSM8219670,KC873RR,KC873RR.KO.SD,case,case,,,,,,,,no external animal IDs; positional within-genotype mapping only
+GSE264537,GSM8219671,KC888LL,KC888LL.KO.SD,case,case,,,,,,,,no external animal IDs; positional within-genotype mapping only
+GSE264537,GSM8219672,KC893RL,KC893RL.KO.SD,case,case,,,,,,,,no external animal IDs; positional within-genotype mapping only
+GSE272142,GSM8394070,TLE1_DG,TLE1_DG,case,case,,,,,,,,
+GSE272142,GSM8394071,TLE3_DG,TLE3_DG,case,case,,,,,,,,
+GSE272142,GSM8394072,TLE5_DG,TLE5_DG,case,case,,,,,,,,
+GSE272142,GSM8394073,TLE6_DG,TLE6_DG,case,case,,,,,,,,
+GSE272142,GSM8394074,TLE7_DG,TLE7_DG,case,case,,,,,,,,
+GSE272142,GSM8394075,TLE8_DG,TLE8_DG,case,case,,,,,,,,
+GSE272142,GSM8394076,XY161222,XY161222,control,control,,,,,,,,
+GSE272142,GSM8394077,XY171205,XY171205,control,control,,,,,,,,
+GSE272142,GSM8394078,XY171229,XY171229,control,control,,,,,,,,
+GSE272142,GSM8394079,XY180413,XY180413,control,control,,,,,,,,
+GSE272142,GSM8394080,XYA0513A,XYA0513A,control,control,,,,,,,,
+GSE272142,GSM8394081,XYA0516B,XYA0516B,control,control,,,,,,,,
+GSE275235,GSM8473248,WT1,WT1,control,control,,,,,,,,
+GSE275235,GSM8473249,WT2,WT2,control,control,,,,,,,,
+GSE275235,GSM8473250,WT3,WT3,control,control,,,,,,,,
+GSE275235,GSM8473257,DM1,DM1,case,case,,,,,,,,
+GSE275235,GSM8473258,DM2,DM2,case,case,,,,,,,,
+GSE275235,GSM8473259,DM3,DM3,case,case,,,,,,,,
+GSE287823,GSM8752003,S1,S1,control,control,,,,,,,,S# mapped to GSM via GEO library_name from audited SOFT metadata
+GSE287823,GSM8752004,S4,S4,control,control,,,,,,,,S# mapped to GSM via GEO library_name from audited SOFT metadata
+GSE287823,GSM8752005,S5,S5,control,control,,,,,,,,S# mapped to GSM via GEO library_name from audited SOFT metadata
+GSE287823,GSM8752006,S6,S6,control,control,,,,,,,,S# mapped to GSM via GEO library_name from audited SOFT metadata
+GSE287823,GSM8752007,S13,S13,case,case,,,,,,,,S# mapped to GSM via GEO library_name from audited SOFT metadata
+GSE287823,GSM8752008,S14,S14,case,case,,,,,,,,S# mapped to GSM via GEO library_name from audited SOFT metadata
+GSE287823,GSM8752009,S16,S16,case,case,,,,,,,,S# mapped to GSM via GEO library_name from audited SOFT metadata
+GSE287823,GSM8752010,S17,S17,case,case,,,,,,,,S# mapped to GSM via GEO library_name from audited SOFT metadata
+GSE299376,GSM9038220,CAG_GFP1,CAG_GFP1,case,case,,,,,,,,library_name mapped to GSM from GEO SOFT metadata
+GSE299376,GSM9038221,CAG_GFP2,CAG_GFP2,case,case,,,,,,,,library_name mapped to GSM from GEO SOFT metadata
+GSE299376,GSM9038222,CAGPC1,CAGPC1,case,case,,,,,,,,library_name mapped to GSM from GEO SOFT metadata
+GSE299376,GSM9038223,CAGPC2,CAGPC2,case,case,,,,,,,,library_name mapped to GSM from GEO SOFT metadata
+GSE299376,GSM9038224,CAGSC1,CAGSC1,control,control,,,,,,,,library_name mapped to GSM from GEO SOFT metadata
+GSE299376,GSM9038225,CAGSC2,CAGSC2,control,control,,,,,,,,library_name mapped to GSM from GEO SOFT metadata
+GSE299376,GSM9038226,CAGSC3,CAGSC3,control,control,,,,,,,,library_name mapped to GSM from GEO SOFT metadata
+GSE310367,GSM9294683,GSM9294683,GSM9294683_RE001.counts.rev.txt.gz,control,control,,,,,,,,
+GSE310367,GSM9294684,GSM9294684,GSM9294684_RE002.counts.rev.txt.gz,control,control,,,,,,,,
+GSE310367,GSM9294685,GSM9294685,GSM9294685_RE003.counts.rev.txt.gz,control,control,,,,,,,,
+GSE310367,GSM9294686,GSM9294686,GSM9294686_RE004.counts.rev.txt.gz,control,control,,,,,,,,
+GSE310367,GSM9294687,GSM9294687,GSM9294687_RE005.counts.rev.txt.gz,control,control,,,,,,,,
+GSE310367,GSM9294688,GSM9294688,GSM9294688_RE006.counts.rev.txt.gz,control,control,,,,,,,,
+GSE310367,GSM9294689,GSM9294689,GSM9294689_RE007.counts.rev.txt.gz,control,control,,,,,,,,
+GSE310367,GSM9294690,GSM9294690,GSM9294690_Sample_85.counts.rev.txt.gz,control,control,,,,,,,,GEO title RE008 has internal library name Sample_85
+GSE310367,GSM9294691,GSM9294691,GSM9294691_RE009.counts.rev.txt.gz,control,control,,,,,,,,
+GSE310367,GSM9294692,GSM9294692,GSM9294692_RE022.counts.rev.txt.gz,control,control,,,,,,,,
+GSE310367,GSM9294693,GSM9294693,GSM9294693_RE024.counts.rev.txt.gz,control,control,,,,,,,,
+GSE310367,GSM9294694,GSM9294694,GSM9294694_RE026.counts.rev.txt.gz,control,control,,,,,,,,
+GSE310367,GSM9294695,GSM9294695,GSM9294695_RE029.counts.rev.txt.gz,control,control,,,,,,,,
+GSE310367,GSM9294696,GSM9294696,GSM9294696_RE033.counts.rev.txt.gz,control,control,,,,,,,,
+GSE310367,GSM9294697,GSM9294697,GSM9294697_RE038.counts.rev.txt.gz,case,case,,,,,,,,
+GSE310367,GSM9294698,GSM9294698,GSM9294698_RE039.counts.rev.txt.gz,case,case,,,,,,,,
+GSE310367,GSM9294699,GSM9294699,GSM9294699_RE041.counts.rev.txt.gz,case,case,,,,,,,,
+GSE310367,GSM9294700,GSM9294700,GSM9294700_RE042.counts.rev.txt.gz,case,case,,,,,,,,
+GSE310367,GSM9294701,GSM9294701,GSM9294701_Sample_86.counts.rev.txt.gz,case,case,,,,,,,,GEO title RE044 has internal library name Sample_86
+GSE310367,GSM9294702,GSM9294702,GSM9294702_RE045.counts.rev.txt.gz,case,case,,,,,,,,
+GSE310367,GSM9294703,GSM9294703,GSM9294703_RE046.counts.rev.txt.gz,case,case,,,,,,,,
+GSE310367,GSM9294704,GSM9294704,GSM9294704_RE047.counts.rev.txt.gz,case,case,,,,,,,,
+GSE310367,GSM9294705,GSM9294705,GSM9294705_RE048.counts.rev.txt.gz,case,case,,,,,,,,
+GSE310367,GSM9294706,GSM9294706,GSM9294706_RE049.counts.rev.txt.gz,case,case,,,,,,,,
+GSE310367,GSM9294707,GSM9294707,GSM9294707_RE052.counts.rev.txt.gz,case,case,,,,,,,,
+GSE310367,GSM9294708,GSM9294708,GSM9294708_RE053.counts.rev.txt.gz,case,case,,,,,,,,
+GSE310367,GSM9294709,GSM9294709,GSM9294709_RE055.counts.rev.txt.gz,case,case,,,,,,,,
+GSE310367,GSM9294710,GSM9294710,GSM9294710_RE056.counts.rev.txt.gz,case,case,,,,,,,,
+GSE310367,GSM9294711,GSM9294711,GSM9294711_RE057.counts.rev.txt.gz,case,case,,,,,,,,
+GSE310367,GSM9294712,GSM9294712,GSM9294712_RE058.counts.rev.txt.gz,case,case,,,,,,,,
+GSE310367,GSM9294713,GSM9294713,GSM9294713_RE059.counts.rev.txt.gz,case,case,,,,,,,,
+GSE310367,GSM9294714,GSM9294714,GSM9294714_RE060.counts.rev.txt.gz,case,case,,,,,,,,
+GSE310367,GSM9294715,GSM9294715,GSM9294715_Sample_87.counts.rev.txt.gz,case,case,,,,,,,,GEO title RE061 has internal library name Sample_87
+GSE310367,GSM9294716,GSM9294716,GSM9294716_RE062.counts.rev.txt.gz,case,case,,,,,,,,
+GSE310367,GSM9294717,GSM9294717,GSM9294717_RE063.counts.rev.txt.gz,case,case,,,,,,,,
+GSE310367,GSM9294718,GSM9294718,GSM9294718_Sample_88.counts.rev.txt.gz,case,case,,,,,,,,GEO title RE064 has internal library name Sample_88
+GSE310367,GSM9294719,GSM9294719,GSM9294719_RE065.counts.rev.txt.gz,case,case,,,,,,,,
+GSE310367,GSM9294720,GSM9294720,GSM9294720_RE066.counts.rev.txt.gz,case,case,,,,,,,,
+GSE310367,GSM9294721,GSM9294721,GSM9294721_RE068-2.counts.rev.txt.gz,case,case,,,,,,,,
+GSE310367,GSM9294722,GSM9294722,GSM9294722_RE069.counts.rev.txt.gz,case,case,,,,,,,,
+GSE310367,GSM9294723,GSM9294723,GSM9294723_RE071.counts.rev.txt.gz,case,case,,,,,,,,
+GSE310367,GSM9294724,GSM9294724,GSM9294724_RE072.counts.rev.txt.gz,case,case,,,,,,,,
+GSE310367,GSM9294725,GSM9294725,GSM9294725_RE074.counts.rev.txt.gz,case,case,,,,,,,,
+GSE310367,GSM9294726,GSM9294726,GSM9294726_RE076.counts.rev.txt.gz,case,case,,,,,,,,
+GSE310367,GSM9294727,GSM9294727,GSM9294727_RE077.counts.rev.txt.gz,case,case,,,,,,,,
+GSE310367,GSM9294728,GSM9294728,GSM9294728_RE078.counts.rev.txt.gz,case,case,,,,,,,,
+GSE310367,GSM9294729,GSM9294729,GSM9294729_RE079.counts.rev.txt.gz,case,case,,,,,,,,
+GSE310367,GSM9294730,GSM9294730,GSM9294730_RE080.counts.rev.txt.gz,case,case,,,,,,,,
+GSE310367,GSM9294731,GSM9294731,GSM9294731_RE081.counts.rev.txt.gz,case,case,,,,,,,,
+GSE312492,GSM9347298,Control_1,Control_1,control,control,,,,,,,,
+GSE312492,GSM9347299,Control_2,Control_2,control,control,,,,,,,,
+GSE312492,GSM9347300,Control_3,Control_3,control,control,,,,,,,,
+GSE312492,GSM9347301,Control_4,Control_4,control,control,,,,,,,,
+GSE312492,GSM9347302,Control_5,Control_5,control,control,,,,,,,,
+GSE312492,GSM9347303,Eef1a2_1,Eef1a2_1,case,case,,,,,,,,
+GSE312492,GSM9347304,Eef1a2_2,Eef1a2_2,case,case,,,,,,,,
+GSE312492,GSM9347305,Eef1a2_3,Eef1a2_3,case,case,,,,,,,,
+GSE312492,GSM9347306,Eef1a2_4,Eef1a2_4,case,case,,,,,,,,
+GSE312492,GSM9347307,Eef1a2_5,Eef1a2_5,case,case,,,,,,,,
+GSE319769,GSM9526033,iaka3_1,iaka3_1,case,case,,,,Day3,,,,
+GSE319769,GSM9526034,iaka3_2,iaka3_2,case,case,,,,Day3,,,,
+GSE319769,GSM9526035,iaka3_3,iaka3_3,case,case,,,,Day3,,,,
+GSE319769,GSM9526036,iaka3_4,iaka3_4,case,case,,,,Day3,,,,
+GSE319769,GSM9526037,iaka3_5,iaka3_5,case,case,,,,Day3,,,,
+GSE319769,GSM9526038,iaka3_7,iaka3_7,case,case,,,,Day3,,,,
+GSE319769,GSM9526039,iasl3_2,iasl3_2,control,control,,,,Day3,,,,
+GSE319769,GSM9526040,iasl3_3,iasl3_3,control,control,,,,Day3,,,,
+GSE319769,GSM9526041,iasl3_4,iasl3_4,control,control,,,,Day3,,,,
+GSE319769,GSM9526042,iasl3_5,iasl3_5,control,control,,,,Day3,,,,
+GSE319769,GSM9526043,iasl3_6,iasl3_6,control,control,,,,Day3,,,,
+GSE319769,GSM9526044,iasl3_7,iasl3_7,control,control,,,,Day3,,,,
+GSE319769,GSM9526045,iaka7_2,iaka7_2,case,case,,,,Day7,,,,
+GSE319769,GSM9526046,iaka7_3,iaka7_3,case,case,,,,Day7,,,,
+GSE319769,GSM9526047,iaka7_4,iaka7_4,case,case,,,,Day7,,,,
+GSE319769,GSM9526048,iaka7_5,iaka7_5,case,case,,,,Day7,,,,
+GSE319769,GSM9526049,iaka7_6,iaka7_6,case,case,,,,Day7,,,,
+GSE319769,GSM9526050,iaka7_7,iaka7_7,case,case,,,,Day7,,,,
+GSE319769,GSM9526051,iasl7_1,iasl7_1,control,control,,,,Day7,,,,
+GSE319769,GSM9526052,iasl7_2,iasl7_2,control,control,,,,Day7,,,,
+GSE319769,GSM9526053,iasl7_3,iasl7_3,control,control,,,,Day7,,,,
+GSE319769,GSM9526054,iasl7_4,iasl7_4,control,control,,,,Day7,,,,
+GSE319769,GSM9526055,iasl7_5,iasl7_5,control,control,,,,Day7,,,,
+GSE319769,GSM9526056,iasl7_6,iasl7_6,control,control,,,,Day7,,,,
+GSE319769,GSM9526057,iaka14_1,iaka14_1,case,case,,,,Day14,,,,
+GSE319769,GSM9526058,iaka14_2,iaka14_2,case,case,,,,Day14,,,,
+GSE319769,GSM9526059,iaka14_3,iaka14_3,case,case,,,,Day14,,,,
+GSE319769,GSM9526060,iaka14_5,iaka14_5,case,case,,,,Day14,,,,
+GSE319769,GSM9526061,iaka14_7,iaka14_7,case,case,,,,Day14,,,,
+GSE319769,GSM9526062,iaka14_9,iaka14_9,case,case,,,,Day14,,,,
+GSE319769,GSM9526063,iasl14_1,iasl14_1,control,control,,,,Day14,,,,
+GSE319769,GSM9526064,iasl14_2,iasl14_2,control,control,,,,Day14,,,,
+GSE319769,GSM9526065,iasl14_3,iasl14_3,control,control,,,,Day14,,,,
+GSE319769,GSM9526066,iasl14_4,iasl14_4,control,control,,,,Day14,,,,
+GSE319769,GSM9526067,iasl14_5,iasl14_5,control,control,,,,Day14,,,,
+GSE319769,GSM9526068,iasl14_6,iasl14_6,control,control,,,,Day14,,,,
+GSE328106,GSM9672469,sample_141-1,sample_141-1,case,case,,,,,,,,count column sample_<library> mapped via GEO library_name
+GSE328106,GSM9672470,sample_Astro7,sample_Astro7,case,case,,,,,,,,count column sample_<library> mapped via GEO library_name
+GSE328106,GSM9672472,sample_146-2,sample_146-2,case,case,,,,,,,,count column sample_<library> mapped via GEO library_name
+GSE328106,GSM9672474,sample_Astro6,sample_Astro6,case,case,,,,,,,,count column sample_<library> mapped via GEO library_name
+GSE328106,GSM9672476,sample_143-1,sample_143-1,control,control,,,,,,,,count column sample_<library> mapped via GEO library_name
+GSE328106,GSM9672477,sample_143-3,sample_143-3,control,control,,,,,,,,count column sample_<library> mapped via GEO library_name
+GSE328106,GSM9672479,sample_141-2,sample_141-2,case,case,,,,,,,,count column sample_<library> mapped via GEO library_name
+GSE328106,GSM9672486,sample_146-1,sample_146-1,case,case,,,,,,,,count column sample_<library> mapped via GEO library_name
+GSE328106,GSM9672488,sample_143-9,sample_143-9,control,control,,,,,,,,count column sample_<library> mapped via GEO library_name
+GSE328106,GSM9672489,sample_141-4,sample_141-4,case,case,,,,,,,,count column sample_<library> mapped via GEO library_name
+GSE328106,GSM9672490,sample_143-2,sample_143-2,control,control,,,,,,,,count column sample_<library> mapped via GEO library_name
+GSE349370,GSM10092607,WT_3,WT_3,control,control,,,,,,M,,
+GSE349370,GSM10092608,WT_7,WT_7,control,control,,,,,,F,,
+GSE349370,GSM10092609,WT_9,WT_9,control,control,,,,,,M,,
+GSE349370,GSM10092610,WT_11,WT_11,control,control,,,,,,M,,
+GSE349370,GSM10092611,WT_12,WT_12,control,control,,,,,,F,,
+GSE349370,GSM10092602,HOM_1,HOM_1,case,case,,,,,,M,,
+GSE349370,GSM10092603,HOM_2,HOM_2,case,case,,,,,,F,,
+GSE349370,GSM10092604,HOM_4,HOM_4,case,case,,,,,,F,,
+GSE349370,GSM10092605,HOM_5,HOM_5,case,case,,,,,,F,,
+GSE349370,GSM10092606,HOM_10,HOM_10,case,case,,,,,,M,,
+GSE50079,GSM1213661,CTRL_FC094_2,CTRL_FC094_2,control,control,,,,,,,,matrix column mapped to GSM via GEO Sample_description
+GSE50079,GSM1213664,CTRL_FC094_5,CTRL_FC094_5,control,control,,,,,,,,matrix column mapped to GSM via GEO Sample_description
+GSE50079,GSM1213667,CTRL_FC094_8,CTRL_FC094_8,control,control,,,,,,,,matrix column mapped to GSM via GEO Sample_description
+GSE50079,GSM1213660,PILO_FC094_1,PILO_FC094_1,case,case,,,,,,,,matrix column mapped to GSM via GEO Sample_description
+GSE50079,GSM1213663,PILO_FC094_4,PILO_FC094_4,case,case,,,,,,,,matrix column mapped to GSM via GEO Sample_description
+GSE50079,GSM1213666,PILO_FC094_7,PILO_FC094_7,case,case,,,,,,,,matrix column mapped to GSM via GEO Sample_description
+GSE75120,GSM1943613,MRNA_RID_1_SHM,MRNA_RID_1_SHM,control,control,,,,,,,,
+GSE75120,GSM1943614,MRNA_RID_2_SHM,MRNA_RID_2_SHM,control,control,,,,,,,,
+GSE75120,GSM1943615,MRNA_RID_3_SHM,MRNA_RID_3_SHM,control,control,,,,,,,,
+GSE75120,GSM1943616,MRNA_RID_4_SHM,MRNA_RID_4_SHM,control,control,,,,,,,,
+GSE75120,GSM1943617,MRNA_RID_5_SHM,MRNA_RID_5_SHM,control,control,,,,,,,,
+GSE75120,GSM1943618,MRNA_RID_6_TRM,MRNA_RID_6_TRM,case,case,,,,,,,,
+GSE75120,GSM1943619,MRNA_RID_7_TRM,MRNA_RID_7_TRM,case,case,,,,,,,,
+GSE75120,GSM1943620,MRNA_RID_8_TRM,MRNA_RID_8_TRM,case,case,,,,,,,,
+GSE75120,GSM1943621,MRNA_RID_9_TRM,MRNA_RID_9_TRM,case,case,,,,,,,,
+GSE75120,GSM1943622,MRNA_RID_10_TRM,MRNA_RID_10_TRM,case,case,,,,,,,,
+GSE75402,GSM1954464,MRNA_RID_1_C,MRNA_RID_1_C,control,control,,,,,,,,
+GSE75402,GSM1954465,MRNA_RID_2_C,MRNA_RID_2_C,control,control,,,,,,,,
+GSE75402,GSM1954466,MRNA_RID_3_C,MRNA_RID_3_C,control,control,,,,,,,,
+GSE75402,GSM1954467,MRNA_RID_4_C,MRNA_RID_4_C,control,control,,,,,,,,
+GSE75402,GSM1954468,MRNA_RID_5_C,MRNA_RID_5_C,control,control,,,,,,,,
+GSE75402,GSM1954469,MRNA_RID_6_E,MRNA_RID_6_E,case,case,,,,,,,,
+GSE75402,GSM1954470,MRNA_RID_7_E,MRNA_RID_7_E,case,case,,,,,,,,
+GSE75402,GSM1954471,MRNA_RID_8_E,MRNA_RID_8_E,case,case,,,,,,,,
+GSE75402,GSM1954472,MRNA_RID_9_E,MRNA_RID_9_E,case,case,,,,,,,,
+GSE75402,GSM1954473,MRNA_RID_10_E,MRNA_RID_10_E,case,case,,,,,,,,

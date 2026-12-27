@@ -1,0 +1,36 @@
+accession,organism,n_rows_input,n_rows_prepared,duplicate_rows_collapsed,n_samples,n_case,n_control,integer_valid,total_counts,notes
+GSE112627,Mus musculus,24421,24421,0,25,14,11,True,394782377,25 per-GSM htseq-count files; counts integer; 14 case (KO) vs 11 control (WT).
+GSE128300,Homo sapiens,63677,63677,0,28,20,8,True,725838373,
+GSE128573,Mus musculus,23159,23159,0,8,4,4,True,576483395,
+GSE133554,Mus musculus,55454,55450,0,11,6,5,True,234366103,17 tar members present; 11 analytic sgLacZ GSMs selected.
+GSE138100,Mus musculus,53379,53379,0,6,3,3,True,153497301,
+GSE138370,Mus musculus,54838,54838,0,6,3,3,True,254898463,
+GSE139914,Homo sapiens,19776,19776,0,20,8,12,True,462572057,Header has 47 sample names; data rows have gene + 47 counts.
+GSE143555,Rattus norvegicus,32667,32667,0,6,3,3,True,375725738,
+GSE153976,Mus musculus,53379,53379,0,6,3,3,True,172555696,
+GSE164306,Mus musculus,55385,55385,0,8,4,4,True,448780399,
+GSE168375,Homo sapiens,58307,58307,0,43,31,12,True,1398798038,49 tar members; 31 cases + 12 controls selected; batches 1-4 recorded from characteristics.
+GSE169481,Mus musculus,48406,23669,4,9,4,5,True,224736867,4 HT cases vs 5 WT controls; intersection of matrices used.
+GSE173311,Mus musculus,53470,53470,0,6,3,3,True,97824991,
+GSE173885,Rattus norvegicus,32895,32895,0,7,3,4,True,197319769,
+GSE186334,Homo sapiens,63111,63111,0,12,6,6,True,190903589,Guide file order defines six CTL and six W0 sample columns.
+GSE198756,Rattus norvegicus,32586,32586,0,16,8,8,True,581515763,
+GSE213393,Mus musculus,55357,55357,0,24,12,12,True,528840787,
+GSE213488,Homo sapiens,58399,58399,0,17,13,4,True,143448524,
+GSE215425,Mus musculus,55010,55010,0,10,5,5,True,430432228,
+GSE223740,Mus musculus,21975,21975,0,19,9,10,True,869175154,
+GSE241219,Mus musculus,18647,18647,0,24,15,9,True,365477168,24 numeric sample columns mapped via GEO descriptions; 15 treated vs 9 untreated.
+GSE246519,Mus musculus,45777,45777,0,6,3,3,True,433843041,Only *_Read_Count columns used; Gene_ID is Entrez-like with Gene_Symbol annotation.
+GSE264537,Mus musculus,49315,49315,0,8,4,4,True,130908879,
+GSE272142,Homo sapiens,83076,83076,0,12,6,6,True,776755641,
+GSE275235,Danio rerio,27253,27253,0,6,3,3,True,203309611,
+GSE287823,Rattus norvegicus,17455,17455,0,8,4,4,True,298948423,
+GSE299376,Mus musculus,43346,43346,0,7,4,3,True,179159111,
+GSE310367,Homo sapiens,60591,60591,0,49,35,14,True,861777382,
+GSE312492,Xenopus laevis,26807,26807,0,10,5,5,True,426577144,
+GSE319769,Mus musculus,56416,56416,0,36,18,18,True,2151088771,
+GSE328106,Mus musculus,24411,24411,0,11,7,4,True,2099707632,
+GSE349370,Mus musculus,40177,40177,0,10,5,5,True,284275864,
+GSE50079,Rattus norvegicus,31786,31786,0,6,3,3,True,120369345,
+GSE75120,Rattus norvegicus,32043,32043,0,10,5,5,True,363642308,
+GSE75402,Rattus norvegicus,32042,32042,0,10,5,5,True,310214514,

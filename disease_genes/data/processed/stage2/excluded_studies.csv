@@ -1,0 +1,2 @@
+accession,reason,detail
+GSE329414,COUNT_FILE_INTEGRITY_FAILURE,Submitted count file is byte-identical to GSE328106 and maps to GSE328106 library/sample names rather than GSE329414 GSMs; no alternate processed count file available. Excluded rather than fabricate sample mapping.
