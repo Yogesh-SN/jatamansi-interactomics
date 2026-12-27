@@ -1,0 +1,3 @@
+"GSE","organism","original_gene_id","human_ortholog","symbol","direction","rank","log2FC_shrunk","log2FC_MLE","padj","baseMean","n_case","n_control","model_class"
+"GSE213393","Mus musculus","ENSMUSG00000021647.8","ENSG00000164326","CARTPT","up",4,7.17015188448387,7.3495896841635,5.7018916296221e-20,2018.0522992394,12,12,"condition_plus_time"
+"GSE186334","Homo sapiens","ENSG00000164326","ENSG00000164326","CARTPT","down",3,-2.34302820349973,-2.48001033940803,1.54657440761376e-06,182.261060853104,6,6,"condition_only"

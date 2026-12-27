@@ -1,0 +1,3 @@
+"direction","n_studies","n_input_rows","n_unique_symbols","n_recurrent_k2","n_rra_score_lt_0_05","n_rra_score_lt_0_005","n_mixed_direction","rra_package_version","universe_N_source"
+"up",27,91,81,8,26,8,1,"1.2.1","n_passing_expression_baseMean10 (deseq2_qc.csv)"
+"down",29,73,69,4,18,4,1,"1.2.1","n_passing_expression_baseMean10 (deseq2_qc.csv)"
