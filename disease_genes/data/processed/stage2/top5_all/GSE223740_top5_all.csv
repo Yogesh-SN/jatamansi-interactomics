@@ -1,0 +1,2 @@
+"GSE","organism","original_gene_id","human_ortholog","symbol","direction","rank","log2FC_shrunk","log2FC_MLE","padj","baseMean","n_case","n_control","model_class"
+"GSE223740","Mus musculus","ENSMUSG00000063767","","","up",1,4.91449715974215,5.62915092980252,0.00232367308934489,70.1503007891366,9,10,"condition_plus_hemisphere"

@@ -1,0 +1,5 @@
+"GSE","organism","original_gene_id","human_ortholog","symbol","direction","rank","log2FC_shrunk","log2FC_MLE","padj","baseMean","n_case","n_control","model_class"
+"GSE128573","Mus musculus","A930011O12Rik","","","up",1,1.59795197731486,1.70720901497839,3.68562284385436e-05,756.564722433185,4,4,"condition_only"
+"GSE128573","Mus musculus","Miat","","","up",2,1.02642690601089,1.11294521093555,0.000478272928337187,2543.09933714907,4,4,"condition_only"
+"GSE128573","Mus musculus","1500015O10Rik","","","down",1,-3.5950626946382,-3.90539393192949,0.000533801476202483,35.4025349621873,4,4,"condition_only"
+"GSE128573","Mus musculus","Scn1b","ENSG00000105711","SCN1B","down",2,-3.49800682874851,-3.51474026189552,4.1100736647664e-91,3474.2250125674,4,4,"condition_only"

@@ -60,7 +60,7 @@ disease_genes/
 │   ├── build_id_maps.py            # Step 2: stable-ID + human ortholog mapping
 │   └── run_deseq2.R                # Step 2: DESeq2, top-5, collision log, volcano plots
 ├── data/
-│   ├── raw/                        # GEO SOFT/supplementary downloads + references (large/local)
+│   ├── raw/                        # GEO search snapshot; raw downloads/references removed after processing
 │   └── processed/
 │       ├── geo_*.csv, manual_review.csv, count_audit.csv, sample_metadata_included.csv
 │       └── stage2/                 # Step 2 inputs, mappings and result tables
@@ -129,8 +129,9 @@ Reliability rules:
   one-to-one ortholog remain unmapped.
 - **Ambiguity/unmappable IDs**: conversion ambiguities and failures are
   recorded in `stage2/id_mapping_issues.csv`; per-study summaries and
-  full row-level mappings are in `stage2/id_mapping_summary.csv`,
-  `stage2/maps/<GSE>.tsv.gz` and `stage2/id_map_all.tsv.gz`.
+  full row-level mappings are in `stage2/id_mapping_summary.csv` and
+  `stage2/maps/<GSE>.tsv.gz` (the combined `id_map_all.tsv.gz` convenience
+  table is regenerable from `build_id_maps.py` and is kept local/untracked).
 
 Across the 35 prepared studies there are **1,480,052** prepared gene rows.
 After mapping, genes with a reliable human ortholog enter the cross-species
@@ -174,8 +175,12 @@ Thresholds are fixed at `baseMean >= 10`, `padj < 0.005`, and shrunken
 
 ### 4. Top-5 table columns
 
-Each `stage2/top5/<GSE>_top5.csv` and the combined
-`stage2/top5_genes.csv` use exactly these columns:
+Each `stage2/top5_all/<GSE>_top5_all.csv` and the combined
+`stage2/top5_genes_all.csv` use exactly these columns. The current
+`stage2/top5_genes_all.csv` contains all **277** selected rows (including
+entries without a reliable human ortholog); the filtered downstream table
+`stage2/top5_genes_human_symbol.csv` contains the **164** rows that have a
+reliable human ortholog plus a human symbol.
 
 | Column | Meaning |
 |---|---|
@@ -218,8 +223,12 @@ Plots are diagnostic visualisations; the tables are authoritative.
 
 - **35/35** full DESeq2 result tables produced.
 - **35/35** per-study top-5 tables and **35 PDF + 35 PNG** volcano plots.
-- Combined `stage2/top5_genes.csv`: **277 rows** from **32 contributing
+- Combined `stage2/top5_genes_all.csv`: **277 rows** from **32 contributing
   studies** — **142 up**, **135 down**.
+- Filtered `stage2/top5_genes_human_symbol.csv`: **164 rows** with a reliable
+  human ortholog and human symbol (for cross-study RRA); one additional
+  reliable-ortholog row (`GSE128300` `ENSG00000236494`) lacks a human symbol
+  and remains only in the full 277-row table.
 - **3 studies contributed no top genes** under strict thresholds:
   GSE112627, GSE75120, GSE75402.
 - **165/277** top-gene rows have a reliable human ortholog; **112/277** lack
@@ -290,15 +299,20 @@ among those passing `baseMean >= 10` (before the LFC threshold).
 | `prepare_qc.csv` | row/sample/group counts and loader QC per study |
 | `excluded_studies.csv` | GSE329414 exclusion evidence |
 | `maps/<GSE>.tsv.gz` | per-study row-level stable-ID and human ortholog mapping |
-| `id_map_all.tsv.gz` | all 1,480,052 mapping rows combined across studies |
-| `id_mapping_summary.csv` | per-study conversion/ortholog counts and status breakdown |
 | `id_mapping_issues.csv` | conversion/ortholog issue counts with example IDs |
-| `deseq2/<GSE>_full_results.tsv.gz` | full DESeq2 results for all tested genes per study |
-| `top5/<GSE>_top5.csv` | per-study selected top-5 up + top-5 down table |
-| `top5_genes.csv` | combined 277-row top-gene table across studies |
+| `deseq2/<GSE>_full_results.tsv.gz` | full DESeq2 results for all tested genes per study (large local output, gitignored) |
+| `top5_all/<GSE>_top5_all.csv` | per-study selected top-5 up + top-5 down table (all 277 entries across studies) |
+| `top5_genes_all.csv` | combined 277-row top-gene table across studies |
+| `top5_genes_human_symbol.csv` | filtered combined 164-row table with reliable human ortholog + human symbol |
 | `deseq2_qc.csv` | per-study sample sizes, design, pass counts, selected counts, mapping counts |
 | `ortholog_collisions.csv` | any same-study/same-direction human-symbol collisions dropped |
-| `volcano/<GSE>_volcano.{pdf,png}` | per-study volcano plots |
+| `volcano/<GSE>_volcano.{pdf,png}` | per-study volcano plots (kept local, gitignored) |
+
+Large local Step-2 outputs (`annotations/`, `counts/`, `maps/`, `deseq2/`,
+`volcano/` and regenerable `id_map_all.tsv.gz`) are intentionally gitignored;
+the committed outputs are scripts plus compact tables/manifests/summaries.
+Raw GEO and reference caches under `data/raw/` were removed after Step 2
+completion and can be re-downloaded/regenerated when rerunning the pipeline.
 
 ## Study-specific caveats to carry forward
 
@@ -361,7 +375,8 @@ Rscript disease_genes/scripts/run_deseq2.R
 `run_deseq2.R` optionally accepts one or more accessions to rerun only those
 studies (for example `Rscript disease_genes/scripts/run_deseq2.R GSE138100`);
 with no arguments it runs all 35 studies in `design_manifest.csv` and
-collates `top5_genes.csv`, `deseq2_qc.csv` and `ortholog_collisions.csv`.
+collates `top5_genes_all.csv`, `top5_genes_human_symbol.csv`,
+`deseq2_qc.csv` and `ortholog_collisions.csv`.
 Step 2 Python scripts require `pandas` (and `requests`/`openpyxl` for GEO
 metadata helpers); Step 2 R packages are `DESeq2`, `apeglm` and `ggplot2`.
 

@@ -1,0 +1,3 @@
+"GSE","organism","original_gene_id","human_ortholog","symbol","direction","rank","log2FC_shrunk","log2FC_MLE","padj","baseMean","n_case","n_control","model_class"
+"GSE169481","Mus musculus","Otof","ENSG00000115155","OTOF","down",1,-1.70006096769023,-1.78006866151897,8.4223648282562e-08,526.23566307422,4,5,"condition_plus_sex"
+"GSE169481","Mus musculus","Tmie","ENSG00000181585","TMIE","down",2,-1.01425818541123,-1.08337366231114,4.93468443537005e-05,117.13189374616,4,5,"condition_plus_sex"

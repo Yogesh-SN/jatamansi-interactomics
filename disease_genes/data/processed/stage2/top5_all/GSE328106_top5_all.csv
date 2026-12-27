@@ -1,0 +1,4 @@
+"GSE","organism","original_gene_id","human_ortholog","symbol","direction","rank","log2FC_shrunk","log2FC_MLE","padj","baseMean","n_case","n_control","model_class"
+"GSE328106","Mus musculus","Esr1","ENSG00000091831","ESR1","up",1,4.47204025658254,4.48311405098153,1.84944528836971e-172,1958.86059270194,7,4,"condition_only"
+"GSE328106","Mus musculus","A630020A06","","","up",2,2.41770443996486,2.48690318120756,8.88328155833407e-14,75.7355838856163,7,4,"condition_only"
+"GSE328106","Mus musculus","Aldh7a1","ENSG00000164904","ALDH7A1","down",1,-1.81174227656878,-1.84826225202848,9.56142015338257e-32,18398.7715567066,7,4,"condition_only"
