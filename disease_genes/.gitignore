@@ -1,4 +1,13 @@
-# Regenerable GEO downloads (re-fetched by geo_step1_screening.py stages)
+# Regenerable GEO downloads and reference caches
 data/raw/geo_soft/
 data/raw/geo_suppl/
+data/raw/references/
 __pycache__/
+
+# Large local Stage-2 matrices/results (kept on disk, not committed)
+data/processed/stage2/annotations/
+data/processed/stage2/counts/
+data/processed/stage2/maps/
+data/processed/stage2/deseq2/
+data/processed/stage2/volcano/
+data/processed/stage2/id_map_all.tsv.gz
